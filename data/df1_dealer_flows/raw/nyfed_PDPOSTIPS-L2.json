@@ -1,0 +1,626 @@
+{
+  "pd": {
+    "timeseries": [
+      {
+        "asofdate": "2024-07-03",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12858"
+      },
+      {
+        "asofdate": "2024-07-10",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12523"
+      },
+      {
+        "asofdate": "2024-07-17",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9976"
+      },
+      {
+        "asofdate": "2024-07-24",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8802"
+      },
+      {
+        "asofdate": "2024-07-31",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12606"
+      },
+      {
+        "asofdate": "2024-08-07",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12322"
+      },
+      {
+        "asofdate": "2024-08-14",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11955"
+      },
+      {
+        "asofdate": "2024-08-21",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11168"
+      },
+      {
+        "asofdate": "2024-08-28",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11823"
+      },
+      {
+        "asofdate": "2024-09-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11280"
+      },
+      {
+        "asofdate": "2024-09-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9431"
+      },
+      {
+        "asofdate": "2024-09-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11244"
+      },
+      {
+        "asofdate": "2024-09-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11405"
+      },
+      {
+        "asofdate": "2024-10-02",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11399"
+      },
+      {
+        "asofdate": "2024-10-09",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9845"
+      },
+      {
+        "asofdate": "2024-10-16",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8978"
+      },
+      {
+        "asofdate": "2024-10-23",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "6061"
+      },
+      {
+        "asofdate": "2024-10-30",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "6144"
+      },
+      {
+        "asofdate": "2024-11-06",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "10449"
+      },
+      {
+        "asofdate": "2024-11-13",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "10482"
+      },
+      {
+        "asofdate": "2024-11-20",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9227"
+      },
+      {
+        "asofdate": "2024-11-27",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9736"
+      },
+      {
+        "asofdate": "2024-12-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8974"
+      },
+      {
+        "asofdate": "2024-12-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9976"
+      },
+      {
+        "asofdate": "2024-12-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9070"
+      },
+      {
+        "asofdate": "2024-12-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9371"
+      },
+      {
+        "asofdate": "2025-01-01",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9492"
+      },
+      {
+        "asofdate": "2025-01-08",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8976"
+      },
+      {
+        "asofdate": "2025-01-15",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8997"
+      },
+      {
+        "asofdate": "2025-01-22",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "9466"
+      },
+      {
+        "asofdate": "2025-01-29",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "8783"
+      },
+      {
+        "asofdate": "2025-02-05",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "14538"
+      },
+      {
+        "asofdate": "2025-02-12",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "15239"
+      },
+      {
+        "asofdate": "2025-02-19",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "14666"
+      },
+      {
+        "asofdate": "2025-02-26",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "14864"
+      },
+      {
+        "asofdate": "2025-03-05",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "14393"
+      },
+      {
+        "asofdate": "2025-03-12",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12703"
+      },
+      {
+        "asofdate": "2025-03-19",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11742"
+      },
+      {
+        "asofdate": "2025-03-26",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "10888"
+      },
+      {
+        "asofdate": "2025-04-02",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11465"
+      },
+      {
+        "asofdate": "2025-04-09",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "11348"
+      },
+      {
+        "asofdate": "2025-04-16",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "12732"
+      },
+      {
+        "asofdate": "2025-04-23",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "13133"
+      },
+      {
+        "asofdate": "2025-04-30",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "16386"
+      },
+      {
+        "asofdate": "2025-05-07",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "17353"
+      },
+      {
+        "asofdate": "2025-05-14",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18615"
+      },
+      {
+        "asofdate": "2025-05-21",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18711"
+      },
+      {
+        "asofdate": "2025-05-28",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18804"
+      },
+      {
+        "asofdate": "2025-06-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18712"
+      },
+      {
+        "asofdate": "2025-06-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21278"
+      },
+      {
+        "asofdate": "2025-06-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "16536"
+      },
+      {
+        "asofdate": "2025-06-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19982"
+      },
+      {
+        "asofdate": "2025-07-02",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21375"
+      },
+      {
+        "asofdate": "2025-07-09",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21412"
+      },
+      {
+        "asofdate": "2025-07-16",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19499"
+      },
+      {
+        "asofdate": "2025-07-23",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19745"
+      },
+      {
+        "asofdate": "2025-07-30",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20905"
+      },
+      {
+        "asofdate": "2025-08-06",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23214"
+      },
+      {
+        "asofdate": "2025-08-13",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24541"
+      },
+      {
+        "asofdate": "2025-08-20",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "25006"
+      },
+      {
+        "asofdate": "2025-08-27",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "25071"
+      },
+      {
+        "asofdate": "2025-09-03",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "25390"
+      },
+      {
+        "asofdate": "2025-09-10",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22901"
+      },
+      {
+        "asofdate": "2025-09-17",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18981"
+      },
+      {
+        "asofdate": "2025-09-24",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19122"
+      },
+      {
+        "asofdate": "2025-10-01",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18990"
+      },
+      {
+        "asofdate": "2025-10-08",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20240"
+      },
+      {
+        "asofdate": "2025-10-15",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20770"
+      },
+      {
+        "asofdate": "2025-10-22",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19498"
+      },
+      {
+        "asofdate": "2025-10-29",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20030"
+      },
+      {
+        "asofdate": "2025-11-05",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22642"
+      },
+      {
+        "asofdate": "2025-11-12",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22475"
+      },
+      {
+        "asofdate": "2025-11-19",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22180"
+      },
+      {
+        "asofdate": "2025-11-26",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22993"
+      },
+      {
+        "asofdate": "2025-12-03",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23073"
+      },
+      {
+        "asofdate": "2025-12-10",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23554"
+      },
+      {
+        "asofdate": "2025-12-17",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22289"
+      },
+      {
+        "asofdate": "2025-12-24",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "16047"
+      },
+      {
+        "asofdate": "2025-12-31",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "18789"
+      },
+      {
+        "asofdate": "2026-01-07",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19147"
+      },
+      {
+        "asofdate": "2026-01-14",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21998"
+      },
+      {
+        "asofdate": "2026-01-21",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23945"
+      },
+      {
+        "asofdate": "2026-01-28",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23514"
+      },
+      {
+        "asofdate": "2026-02-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "25099"
+      },
+      {
+        "asofdate": "2026-02-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24861"
+      },
+      {
+        "asofdate": "2026-02-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23399"
+      },
+      {
+        "asofdate": "2026-02-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23924"
+      },
+      {
+        "asofdate": "2026-03-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24924"
+      },
+      {
+        "asofdate": "2026-03-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24583"
+      },
+      {
+        "asofdate": "2026-03-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23689"
+      },
+      {
+        "asofdate": "2026-03-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23124"
+      },
+      {
+        "asofdate": "2026-04-01",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23619"
+      },
+      {
+        "asofdate": "2026-04-08",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23847"
+      },
+      {
+        "asofdate": "2026-04-15",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22874"
+      },
+      {
+        "asofdate": "2026-04-22",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23760"
+      },
+      {
+        "asofdate": "2026-04-29",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24380"
+      },
+      {
+        "asofdate": "2026-05-06",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "27024"
+      },
+      {
+        "asofdate": "2026-05-13",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24373"
+      },
+      {
+        "asofdate": "2026-05-20",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24354"
+      },
+      {
+        "asofdate": "2026-05-27",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23515"
+      },
+      {
+        "asofdate": "2026-06-03",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21259"
+      },
+      {
+        "asofdate": "2026-06-10",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21956"
+      },
+      {
+        "asofdate": "2026-06-17",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23511"
+      },
+      {
+        "asofdate": "2026-06-24",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22744"
+      },
+      {
+        "asofdate": "2026-07-01",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21291"
+      },
+      {
+        "asofdate": "2026-07-08",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22822"
+      },
+      {
+        "asofdate": "2026-07-15",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21505"
+      },
+      {
+        "asofdate": "2026-07-22",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19129"
+      },
+      {
+        "asofdate": "2026-07-29",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20128"
+      },
+      {
+        "asofdate": "2026-08-05",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "22061"
+      },
+      {
+        "asofdate": "2026-08-12",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21047"
+      },
+      {
+        "asofdate": "2026-08-19",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20222"
+      },
+      {
+        "asofdate": "2026-08-26",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19880"
+      },
+      {
+        "asofdate": "2026-09-02",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19067"
+      },
+      {
+        "asofdate": "2026-09-09",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "19934"
+      },
+      {
+        "asofdate": "2026-09-16",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "20289"
+      },
+      {
+        "asofdate": "2026-09-23",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "21248"
+      },
+      {
+        "asofdate": "2026-09-30",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23328"
+      },
+      {
+        "asofdate": "2026-10-07",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24842"
+      },
+      {
+        "asofdate": "2026-10-14",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "24802"
+      },
+      {
+        "asofdate": "2026-10-21",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "23230"
+      },
+      {
+        "asofdate": "2026-10-28",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "25606"
+      },
+      {
+        "asofdate": "2026-11-04",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "28492"
+      },
+      {
+        "asofdate": "2026-11-11",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "27330"
+      }
+    ]
+  }
+}

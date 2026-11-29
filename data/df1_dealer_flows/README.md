@@ -80,11 +80,13 @@ Reported-only accounting identities (never stop the build or drop a week) and da
 | `max_abs_diff` | Maximum absolute discrepancy or gap observed |
 | `worst_asof` | As-of date of the largest discrepancy or first flagged event |
 
-### Known open point: the Treasury position identity does not close
+### The Treasury position total includes TIPS
 
-`PDPOSGST-TOT` exceeds the sum of bills, FRNs and the seven coupon buckets in every week of SBN2024, by about
-$23bn to $41bn (for example $22.8bn on 3 July 2024 and $32.3bn on 2 July 2025). The cause has not been found; a
-missing component (TIPS are the first candidate) is likely. No scored line uses this identity.
+`PDPOSGST-TOT` is labelled "excluding TIPS" in the New York Fed catalogue, but it is not. It exceeds the sum of
+bills, FRNs and the seven coupon buckets by $17.8bn to $41.1bn a week, and that gap equals the sum of the four
+TIPS position buckets (`PDPOSTIPS-L2`, `-G2`, `-G6L11`, `-G11`) to the dollar in all 124 weeks from 3 July 2024 to
+11 November 2026. Identity 2 is kept as registered and will always show the gap; Identity 3 (added 29 November,
+after registration) adds the TIPS buckets and closes. No scored line uses either.
 
 ### Status at landing (29 November 2026)
 

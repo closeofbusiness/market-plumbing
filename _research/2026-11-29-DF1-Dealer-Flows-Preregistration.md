@@ -188,3 +188,10 @@ under a new name, reported beside this one.
 - C2 and C3 read as a change in inventory value, not as buying.
 - A single published result: four fire bits and a Brier score.
 - Credences: T1 45% (was 55%, because of the added level condition), T2 25% (was 30%).
+
+## Note added 29 November, after registration (no scored rule changed)
+
+The Treasury position total `PDPOSGST-TOT` includes TIPS despite its catalogue label: the gap to the nine nominal
+parts equals the four TIPS position buckets to the dollar in all 124 weeks to 11 November. The script now also
+reports an Identity 3 with the TIPS buckets added. Identity 2, the scored lines and the credences are unchanged.
+

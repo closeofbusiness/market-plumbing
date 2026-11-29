@@ -59,7 +59,17 @@ ust_pos_chg_PDPOSGSC-G11L21,primary,PDPOSGSC-G11L21 Treasury position change ($M
 ust_pos_chg_PDPOSGSC-G11L21,secondary,PDPOSGSC-G11L21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
 ust_pos_chg_PDPOSGSC-G21,primary,PDPOSGSC-G21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
 ust_pos_chg_PDPOSGSC-G21,secondary,PDPOSGSC-G21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-L2,primary,PDPOSTIPS-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-L2,secondary,PDPOSTIPS-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G2,primary,PDPOSTIPS-G2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G2,secondary,PDPOSTIPS-G2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G6L11,primary,PDPOSTIPS-G6L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G6L11,secondary,PDPOSTIPS-G6L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G11,primary,PDPOSTIPS-G11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
+ust_pos_chg_PDPOSTIPS-G11,secondary,PDPOSTIPS-G11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
 identity_1_ust_trading,primary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",,none,0,,identity_reported_only,PENDING
 identity_1_ust_trading,secondary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",,none,0,,identity_reported_only,PENDING
 identity_2_ust_positions,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",,none,0,,identity_reported_only,PENDING
 identity_2_ust_positions,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",,none,0,,identity_reported_only,PENDING
+identity_3_ust_positions_incl_tips,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",,none,0,,identity_reported_only,PENDING
+identity_3_ust_positions_incl_tips,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",,none,0,,identity_reported_only,PENDING

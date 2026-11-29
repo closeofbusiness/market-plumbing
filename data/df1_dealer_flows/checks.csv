@@ -1,9 +1,10 @@
 check_id,category,status,detail,value,tolerance,n_checked,n_within_tolerance,max_abs_diff,worst_asof
 identity_1_ust_trading,identity_reported_only,REPORTED_OK,PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT,0.000,2.0,124,124,0.000,2024-07-03
 identity_2_ust_positions,identity_reported_only,REPORTED_EXCEEDS_TOLERANCE,PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets,41145.000,9.0,124,0,41145.000,2026-11-04
+identity_3_ust_positions_incl_tips,identity_reported_only,REPORTED_OK,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration)",0.000,13.0,124,124,0.000,2024-07-03
 data_window_coverage,data_check,OK,cap=2026-11-11; weeks=124; first=2024-07-03; last=2026-11-11; yardstick_end=2026-11-11; secondary=ABSENT; primary=ABSENT,124,,124,124,,
 data_gaps_over_8d,data_check,OK,none,0,8,123,123,7,
 data_short_weeks_lt3_sessions,data_check,OK,none,0,3,124,124,,
-data_suppressed_and_missing,data_check,OK,suppressed_star=0; missing_or_null=0,0,,3224,3224,,
+data_suppressed_and_missing,data_check,OK,suppressed_star=0; missing_or_null=0,0,,3720,3720,,
 data_par_curve_coverage,data_check,OK,par_dates=726; covers_all_spans=True,726,,124,124,,
 data_auction_months_coverage,data_check,OK,"months_checked=2024-07..2026-11 (n=29); fallback_used=2026-10,2026-11; yardstick_auction_weeks=28",28,,29,29,,

@@ -227,7 +227,17 @@ UST_POS_PART_KEYS = (
     "PDPOSGSC-G11L21",
     "PDPOSGSC-G21",
 )
-UST_POS_ALL_KEYS = ("PDPOSGST-TOT",) + UST_POS_PART_KEYS
+# TIPS position buckets. Despite its catalogue label ("excluding TIPS"), PDPOSGST-TOT equals the
+# nine nominal parts plus these four buckets to the dollar in all 124 weeks 3 Jul 2024 - 11 Nov 2026
+# (supervisor check, 29 Nov, data capped at 11 Nov). Identity 3 reports that closure; Identity 2
+# stays as pre-registered.
+UST_TIPS_POS_KEYS = (
+    "PDPOSTIPS-L2",
+    "PDPOSTIPS-G2",
+    "PDPOSTIPS-G6L11",
+    "PDPOSTIPS-G11",
+)
+UST_POS_ALL_KEYS = ("PDPOSGST-TOT",) + UST_POS_PART_KEYS + UST_TIPS_POS_KEYS
 
 NYFED_KEYS: Tuple[str, ...] = (
     # Treasury trading (with others, total, inter-dealer brokers for identity & report)
@@ -265,6 +275,12 @@ IDENTITIES: Tuple[Tuple[str, str, Tuple[str, ...], str], ...] = (
         "PDPOSGST-TOT",
         UST_POS_PART_KEYS,
         "PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets",
+    ),
+    (
+        "identity_3_ust_positions_incl_tips",
+        "PDPOSGST-TOT",
+        UST_POS_PART_KEYS + UST_TIPS_POS_KEYS,
+        "PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration)",
     ),
 )
 
