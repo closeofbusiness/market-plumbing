@@ -1,9 +1,10 @@
 # What did the primary dealers do in the November 2026 sell-off? Pre-registration (DF1)
 
-Version 2, written 29 November 2026. No New York Fed primary dealer statistic for an as-of date after 19 August 2026
+Version 3, written 29 November 2026 (version 2 was committed at 10:38 CET the same day, 727ae13). No New York Fed primary dealer statistic for an as-of date after 19 August 2026
 had been read by the author when this was written; the project's files hold primary-dealer values to 19 August 2026
-only. A draft (version 1) was attacked by Grok under a blind rule and checked by Gemini Neon against the Bank's series
-catalogue; their findings, checked by the supervisor at source, are summarised at the end. The commit time of this file
+only. Version 1 was attacked by Grok under a blind rule and checked by Gemini Neon against the Bank's series catalogue;
+version 2 was attacked again by Grok and read by Neon as a builder would read it. Their findings, checked by the
+supervisor, are summarised at the end. The commit time of this file
 is the evidence that it came before the data. The week that matters (to 25 November) is published on Thursday
 3 December 2026 at about 4:15 p.m. ET.
 
@@ -52,9 +53,9 @@ not used, because their catalogue descriptions are wrong):
 | Treasury positions | PDPOSGST-TOT; PDPOSGS-B; PDPOSGS-BFRN; PDPOSGSC-L2, -G2L3, -G3L6, -G6L7, -G7L11, -G11L21, -G21 | net |
 
 `PDTRGST-TOT` is not used: the catalogue describes it as TIPS trading, the same text as `PDTIPSTOT`.
-The build must assert, on every week before the scored weeks, that PDGSWOEXTTOT equals PDGSIDBEXT plus PDGSWOEXT
-(within $1 million) and that the Treasury position buckets plus bills and FRNs equal PDPOSGST-TOT; if either fails, the
-build stops and reports it. It never stops silently.
+Two identities are REPORTED, never used to stop the build or to drop a week: PDGSWOEXTTOT against PDGSIDBEXT plus
+PDGSWOEXT, and PDPOSGST-TOT against bills (PDPOSGS-B), FRNs (PDPOSGS-BFRN) and the seven coupon buckets. Tolerance is
+$1 million times the number of parts. No scored line depends on either identity.
 
 ## Weeks and auctions
 
@@ -66,70 +67,97 @@ build stops and reports it. It never stops silently.
   on 25 November (Treasury's tentative schedule for Q4 2026). The 20-year bond was auctioned on 18 November and the
   10-year TIPS on 19 November. Dealers' auction awards enter their positions on the auction day, so **no net Treasury
   position line carries a verdict.** They are reported, by bucket, with percentiles.
+- The 2-, 5- and 7-year notes of November settle on 30 November, in the next report week, so fails on those new
+  notes are not in the primary week.
 
 **Primary window:** the report week ending 25 November. **Secondary window:** the week ending 18 November.
 
-## Measures and yardstick
+## Definitions fixed before the data
 
-- **Trading:** the week's sum divided by its number of bond-market sessions (SIFMA full closes removed; early closes
-  count as a session). Then the ratio of that per-session figure to the mean per-session figure of the 13 report weeks
-  before it.
-- **Fails:** the week's sum (to deliver plus to receive, reported separately as well) as a ratio to the mean of the 13
-  weeks before it. No session adjustment: fails are summed over calendar days.
-- **Corporate positions:** the change, Wednesday to Wednesday, in the sum of the four investment-grade buckets
-  (commercial paper excluded); the same for below investment grade.
-- **Yardstick:** every report week in SBN2024 that has 13 earlier weeks, up to and including the week ending
-  11 November 2026. For Treasury trading the yardstick is narrowed to weeks that contain the 2-, 5- and 7-year
-  auctions of their month (about 24 weeks), so that the primary week is compared with like weeks; the full yardstick
-  is reported beside it with no verdict.
-- **Score:** percentile of the window's value among the yardstick values (share less than or equal). High at or above
-  the 90th, Low at or below the 10th. A rank, not a p-value; with about 24 auction weeks the 90th percentile means
-  roughly the top three.
-- **Scoring needs the rows.** Before the 25 November week is in the file, every primary line records PENDING.
+- **Report weeks** are the as-of dates the API publishes, in order. The "week ending 11 November" is the latest as-of
+  date on or before 11 November 2026, whatever its label. A report week's span is the day after the previous as-of
+  date to its own as-of date.
+- **Sessions** in a report week are the weekdays in its span on which Treasury's Daily Treasury Par Yield Curve has a
+  row (Treasury publishes none on bond-market full closes and does publish on early closes, so an early close counts
+  as a session). A week with fewer than three sessions is dropped from every yardstick; a scored week with fewer than
+  three is NO READING.
+- **Baseline.** For a report week w, the baseline is the mean of the 13 report weeks w-14 to w-2 (one week skipped).
+  For the primary week (25 November) that is the 13 weeks ending 11 November, so the week ending 18 November, which
+  is part of the episode, is never in a baseline. If any of those 13 weeks is missing, null or dropped, or two
+  consecutive as-of dates among w-14 to w are more than 8 days apart, week w is dropped (yardstick) or NO READING
+  (scored).
+- **Trading per session** = the week's sum divided by its sessions. **Trading ratio** = per-session value divided by
+  the baseline mean of per-session values. **Fails** = the week's sum (no session adjustment; fails are summed over
+  calendar days); **fails ratio** = that sum divided by the baseline mean of sums.
+- **Corporate position change** = the change from the previous as-of date in the sum of the four buckets, each read
+  as a level. Investment grade: PDPOSCSBND-L13 (13 months or less), -G13 (over 13 months to 5 years), -G5L10 (over 5 to
+  10 years), -G10 (over 10 years); the catalogue descriptions give these four ranges, which cover all maturities
+  without overlap. Below investment grade: the four -BEL keys with the same ranges. Commercial paper is excluded. A
+  null in any bucket makes that week's change missing (dropped or NO READING), never zero.
+- **Yardsticks.** All: every report week with a computable value from the start of SBN2024 to the week ending
+  11 November 2026. Auction weeks (T1 only): the report weeks whose span contains both the 2-year note and the 5-year
+  note auction of their month, by auction date (FiscalData auctions_query, actual results; for a month not yet in
+  that file, Treasury's tentative schedule). From July 2024 to September 2026 that is one week in every month
+  (supervisor's count from FiscalData, 29 November); the primary week also holds the 7-year auction, which about two
+  in three of the yardstick weeks do not, a bias toward firing that is stated here and not corrected.
+- **Percentile** of a value x = (number of yardstick values less than or equal to x) / (number of yardstick values),
+  the scored week excluded, no interpolation. High means at or above 0.90.
+- **Scoring needs the rows.** Before the week ending 25 November is in the file, every scored line records PENDING;
+  the script scores once, when it is.
 
-## Predictions
+## Scored lines
 
-Credence is the author's, written before the data.
+Credence is the author's, written before the data. A line fires only if every condition in its rule holds.
 
-| id | measure (window) | rule | prediction | credence |
-|---|---|---|---|---|
-| T1 | Treasury trading with others, per-session ratio (primary; auction-week yardstick) | High | fires | 55% |
-| T2 | Treasury fails, to deliver plus to receive, ratio (primary) | High | fires | 30% |
-| C1 | corporate trading with others, per-session ratio (primary) | High | fires | 45% |
-| C2 | investment-grade corporate positions, change (primary) | High (dealers took bonds onto inventory) | fires | 35% |
-| C3 | below-investment-grade corporate positions, change (primary) | High | fires | 35% |
-| T1s | Treasury trading with others, per-session ratio (secondary) | High | does not fire | 60% |
+| id | rule (primary week, ending 25 November) | prediction | credence |
+|---|---|---|---|
+| T1 | Treasury trading with others (PDGSWOEXT): the trading ratio is High on the auction-week yardstick AND the per-session level is High on the same yardstick | fires | 45% |
+| T2 | Treasury fails (PDFTD-USTET + PDFTR-USTET): the fails ratio of the sum is High on the all-weeks yardstick AND at least one leg's own fails ratio is High | fires | 25% |
+| C2 | investment-grade corporate positions: the change is High on the all-weeks yardstick | fires | 35% |
+| C3 | below-investment-grade corporate positions: the change is High on the all-weeks yardstick | fires | 35% |
 
-- **C2 and C3 work against the fair-value effect:** if corporate prices fell in the sell-off, a net long inventory is
-  marked down, which pushes the change toward Low. A High therefore means dealers added bonds by more than the
-  mark-down.
-- **"Fires" on T1 or C1 says trading was unusually heavy, not who bought.** With no buy/sell split, the report cannot
-  say whether dealers bought from or sold to others.
-- **Reported, no verdict:** every Treasury position bucket (change and percentile); Treasury trading total and with
-  inter-dealer brokers; fails to deliver and to receive separately; corporate fails (PDFTD-CS, PDFTR-CS); the full
-  (all-weeks) yardstick for T1; and both windows for every line.
+- **C2 and C3** are changes in a fair-value stock. A rise in corporate bond prices marks a net long up with no buying,
+  and a fall marks it down, so a High is "inventory value rose unusually", which includes both. The author does not
+  know which way corporate prices moved in the week.
+- **The published result** is each line's fire bit, and the Brier score of the four credences against those bits. No
+  line is quoted without the other three.
+
+## Reported, no verdict
+
+- Treasury trading with others in the secondary week (18 November), on both yardsticks (was T1s; it is not scored
+  because "does not fire" is the easy side of a 90th-percentile rule).
+- Corporate trading with others (PDWOCS, including commercial paper), both weeks (was C1; commercial paper can drive
+  it).
+- Every Treasury position bucket, change and percentile; Treasury trading total and with inter-dealer brokers; fails
+  to deliver and to receive separately; corporate fails (PDFTD-CS, PDFTR-CS); T1 on the all-weeks yardstick; both
+  windows for every line; the two identities.
 
 ## What each outcome would mean
 
-- **T1 and C1 fire, C2 or C3 fires:** dealers' cash-bond trading was heavy and they added corporate bonds, a measured
-  sign that dealer balance sheets took some of the selling. It does not name the sellers.
-- **T2 fires:** settlement strain in Treasuries in the crash week, the first free reading of that in this project.
-- **Nothing fires:** the primary dealers' weekly reports show no unusual cash-bond activity in the crash week. That
-  bounds the dealer side, it does not say no one sold.
+- **T1 fires:** dealers' Treasury trading with others was unusually heavy for an auction week. Not who bought.
+- **T2 fires:** settlement strain in secondary-market Treasuries in the week of 19 to 25 November, the first free
+  reading of that in this project.
+- **C2 or C3 fires:** the value of dealers' corporate inventory rose unusually; with prices falling that would mean
+  buying, with prices rising it need not.
+- **Nothing fires:** the primary dealers' weekly reports show no unusual Treasury trading, fails or corporate
+  inventory change in the crash week. That bounds the dealer side; it does not say no one sold.
 
 ## Known weaknesses, stated before the data
 
-- **Weekly, Wednesday to Wednesday.** The primary week holds three sessions after the crash (23 to 25 November), so a
-  reversal can hide 19 to 20 November.
+- **Weekly, Wednesday to Wednesday.** The primary week holds three sessions after the crash (23 to 25 November). For
+  the corporate position lines a reversal can hide 19 to 20 November; for trading and fails, which are gross sums, a
+  reversal adds to the total instead.
 - **Primary dealers only.** Non-primary dealers and principal trading firms are not covered; neither are stocks.
-- **About 120 weeks of history in one form structure,** and about 24 auction weeks for T1. Ranks are coarse.
+- **About 120 weeks of history in one form structure,** and about 28 auction weeks for T1. Ranks are coarse.
 - **Trading is gross and unsigned; "others" is not "customers".**
 - **One episode.**
 - **The as-of date of the week ending 11 November** (a bond-market holiday) is read from the API, not assumed.
+- **Exchangeability.** The ratio design assumes the crash week's ratio to its baseline is comparable with earlier
+  weeks' ratios to theirs. Holiday weeks and auction clusters inside a baseline make that only approximate.
 
 ## Not to be changed after the data
 
-The measures, windows, yardsticks, rules and predictions are fixed from this version. Any later change is a new test,
+The measures, windows, yardsticks, rules and predictions are fixed from version 3. Any later change is a new test,
 under a new name, reported beside this one.
 
 ## Changes from version 1 (after the attack and the catalogue check)
@@ -146,3 +174,17 @@ under a new name, reported beside this one.
 - "Dealers sold to customers" removed: there is no buy/sell split, and "others" includes other dealers and the
   New York Fed.
 - Release: Thursdays about 4:15 p.m. ET, at least an eight-day lag (New York Fed and Board pages).
+
+## Changes from version 2 (after Grok's second attack and Neon's builder read)
+
+- T1s and C1 moved to reported, no verdict (an easy "does not fire"; commercial paper inside corporate trading).
+- The baseline skips one week, so the week ending 18 November is never in the primary baseline.
+- T1 needs both the ratio and the per-session level to be High; T2 needs the sum and at least one leg.
+- Sessions are defined by Treasury's daily par curve; holidays, missing weeks, gaps and the 11 November as-of date have
+  written rules; the percentile is defined exactly.
+- Auction weeks are the weeks holding the 2-year and 5-year auctions, by actual date; the 7-year often falls in the
+  next week, so requiring all three would have left about ten weeks.
+- The identities are reported, never used to stop the build.
+- C2 and C3 read as a change in inventory value, not as buying.
+- A single published result: four fire bits and a Brier score.
+- Credences: T1 45% (was 55%, because of the added level condition), T2 25% (was 30%).
