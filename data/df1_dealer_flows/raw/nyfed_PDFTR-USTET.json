@@ -1,0 +1,626 @@
+{
+  "pd": {
+    "timeseries": [
+      {
+        "asofdate": "2024-07-03",
+        "keyid": "PDFTR-USTET",
+        "value": "124567"
+      },
+      {
+        "asofdate": "2024-07-10",
+        "keyid": "PDFTR-USTET",
+        "value": "69440"
+      },
+      {
+        "asofdate": "2024-07-17",
+        "keyid": "PDFTR-USTET",
+        "value": "71784"
+      },
+      {
+        "asofdate": "2024-07-24",
+        "keyid": "PDFTR-USTET",
+        "value": "79842"
+      },
+      {
+        "asofdate": "2024-07-31",
+        "keyid": "PDFTR-USTET",
+        "value": "65101"
+      },
+      {
+        "asofdate": "2024-08-07",
+        "keyid": "PDFTR-USTET",
+        "value": "80954"
+      },
+      {
+        "asofdate": "2024-08-14",
+        "keyid": "PDFTR-USTET",
+        "value": "98035"
+      },
+      {
+        "asofdate": "2024-08-21",
+        "keyid": "PDFTR-USTET",
+        "value": "82450"
+      },
+      {
+        "asofdate": "2024-08-28",
+        "keyid": "PDFTR-USTET",
+        "value": "106158"
+      },
+      {
+        "asofdate": "2024-09-04",
+        "keyid": "PDFTR-USTET",
+        "value": "135305"
+      },
+      {
+        "asofdate": "2024-09-11",
+        "keyid": "PDFTR-USTET",
+        "value": "108379"
+      },
+      {
+        "asofdate": "2024-09-18",
+        "keyid": "PDFTR-USTET",
+        "value": "99232"
+      },
+      {
+        "asofdate": "2024-09-25",
+        "keyid": "PDFTR-USTET",
+        "value": "194530"
+      },
+      {
+        "asofdate": "2024-10-02",
+        "keyid": "PDFTR-USTET",
+        "value": "194934"
+      },
+      {
+        "asofdate": "2024-10-09",
+        "keyid": "PDFTR-USTET",
+        "value": "90159"
+      },
+      {
+        "asofdate": "2024-10-16",
+        "keyid": "PDFTR-USTET",
+        "value": "102493"
+      },
+      {
+        "asofdate": "2024-10-23",
+        "keyid": "PDFTR-USTET",
+        "value": "109851"
+      },
+      {
+        "asofdate": "2024-10-30",
+        "keyid": "PDFTR-USTET",
+        "value": "152585"
+      },
+      {
+        "asofdate": "2024-11-06",
+        "keyid": "PDFTR-USTET",
+        "value": "92388"
+      },
+      {
+        "asofdate": "2024-11-13",
+        "keyid": "PDFTR-USTET",
+        "value": "98776"
+      },
+      {
+        "asofdate": "2024-11-20",
+        "keyid": "PDFTR-USTET",
+        "value": "117917"
+      },
+      {
+        "asofdate": "2024-11-27",
+        "keyid": "PDFTR-USTET",
+        "value": "110547"
+      },
+      {
+        "asofdate": "2024-12-04",
+        "keyid": "PDFTR-USTET",
+        "value": "110206"
+      },
+      {
+        "asofdate": "2024-12-11",
+        "keyid": "PDFTR-USTET",
+        "value": "83803"
+      },
+      {
+        "asofdate": "2024-12-18",
+        "keyid": "PDFTR-USTET",
+        "value": "82988"
+      },
+      {
+        "asofdate": "2024-12-25",
+        "keyid": "PDFTR-USTET",
+        "value": "200953"
+      },
+      {
+        "asofdate": "2025-01-01",
+        "keyid": "PDFTR-USTET",
+        "value": "189128"
+      },
+      {
+        "asofdate": "2025-01-08",
+        "keyid": "PDFTR-USTET",
+        "value": "83963"
+      },
+      {
+        "asofdate": "2025-01-15",
+        "keyid": "PDFTR-USTET",
+        "value": "81256"
+      },
+      {
+        "asofdate": "2025-01-22",
+        "keyid": "PDFTR-USTET",
+        "value": "86315"
+      },
+      {
+        "asofdate": "2025-01-29",
+        "keyid": "PDFTR-USTET",
+        "value": "70939"
+      },
+      {
+        "asofdate": "2025-02-05",
+        "keyid": "PDFTR-USTET",
+        "value": "69913"
+      },
+      {
+        "asofdate": "2025-02-12",
+        "keyid": "PDFTR-USTET",
+        "value": "60092"
+      },
+      {
+        "asofdate": "2025-02-19",
+        "keyid": "PDFTR-USTET",
+        "value": "88000"
+      },
+      {
+        "asofdate": "2025-02-26",
+        "keyid": "PDFTR-USTET",
+        "value": "65225"
+      },
+      {
+        "asofdate": "2025-03-05",
+        "keyid": "PDFTR-USTET",
+        "value": "107276"
+      },
+      {
+        "asofdate": "2025-03-12",
+        "keyid": "PDFTR-USTET",
+        "value": "69782"
+      },
+      {
+        "asofdate": "2025-03-19",
+        "keyid": "PDFTR-USTET",
+        "value": "81467"
+      },
+      {
+        "asofdate": "2025-03-26",
+        "keyid": "PDFTR-USTET",
+        "value": "70165"
+      },
+      {
+        "asofdate": "2025-04-02",
+        "keyid": "PDFTR-USTET",
+        "value": "102240"
+      },
+      {
+        "asofdate": "2025-04-09",
+        "keyid": "PDFTR-USTET",
+        "value": "92116"
+      },
+      {
+        "asofdate": "2025-04-16",
+        "keyid": "PDFTR-USTET",
+        "value": "98854"
+      },
+      {
+        "asofdate": "2025-04-23",
+        "keyid": "PDFTR-USTET",
+        "value": "78527"
+      },
+      {
+        "asofdate": "2025-04-30",
+        "keyid": "PDFTR-USTET",
+        "value": "57888"
+      },
+      {
+        "asofdate": "2025-05-07",
+        "keyid": "PDFTR-USTET",
+        "value": "85206"
+      },
+      {
+        "asofdate": "2025-05-14",
+        "keyid": "PDFTR-USTET",
+        "value": "65939"
+      },
+      {
+        "asofdate": "2025-05-21",
+        "keyid": "PDFTR-USTET",
+        "value": "79028"
+      },
+      {
+        "asofdate": "2025-05-28",
+        "keyid": "PDFTR-USTET",
+        "value": "60922"
+      },
+      {
+        "asofdate": "2025-06-04",
+        "keyid": "PDFTR-USTET",
+        "value": "73120"
+      },
+      {
+        "asofdate": "2025-06-11",
+        "keyid": "PDFTR-USTET",
+        "value": "89648"
+      },
+      {
+        "asofdate": "2025-06-18",
+        "keyid": "PDFTR-USTET",
+        "value": "63483"
+      },
+      {
+        "asofdate": "2025-06-25",
+        "keyid": "PDFTR-USTET",
+        "value": "70568"
+      },
+      {
+        "asofdate": "2025-07-02",
+        "keyid": "PDFTR-USTET",
+        "value": "87942"
+      },
+      {
+        "asofdate": "2025-07-09",
+        "keyid": "PDFTR-USTET",
+        "value": "77087"
+      },
+      {
+        "asofdate": "2025-07-16",
+        "keyid": "PDFTR-USTET",
+        "value": "78605"
+      },
+      {
+        "asofdate": "2025-07-23",
+        "keyid": "PDFTR-USTET",
+        "value": "88575"
+      },
+      {
+        "asofdate": "2025-07-30",
+        "keyid": "PDFTR-USTET",
+        "value": "66683"
+      },
+      {
+        "asofdate": "2025-08-06",
+        "keyid": "PDFTR-USTET",
+        "value": "103613"
+      },
+      {
+        "asofdate": "2025-08-13",
+        "keyid": "PDFTR-USTET",
+        "value": "101931"
+      },
+      {
+        "asofdate": "2025-08-20",
+        "keyid": "PDFTR-USTET",
+        "value": "72615"
+      },
+      {
+        "asofdate": "2025-08-27",
+        "keyid": "PDFTR-USTET",
+        "value": "77934"
+      },
+      {
+        "asofdate": "2025-09-03",
+        "keyid": "PDFTR-USTET",
+        "value": "135007"
+      },
+      {
+        "asofdate": "2025-09-10",
+        "keyid": "PDFTR-USTET",
+        "value": "120615"
+      },
+      {
+        "asofdate": "2025-09-17",
+        "keyid": "PDFTR-USTET",
+        "value": "108106"
+      },
+      {
+        "asofdate": "2025-09-24",
+        "keyid": "PDFTR-USTET",
+        "value": "165186"
+      },
+      {
+        "asofdate": "2025-10-01",
+        "keyid": "PDFTR-USTET",
+        "value": "129165"
+      },
+      {
+        "asofdate": "2025-10-08",
+        "keyid": "PDFTR-USTET",
+        "value": "127603"
+      },
+      {
+        "asofdate": "2025-10-15",
+        "keyid": "PDFTR-USTET",
+        "value": "89349"
+      },
+      {
+        "asofdate": "2025-10-22",
+        "keyid": "PDFTR-USTET",
+        "value": "93996"
+      },
+      {
+        "asofdate": "2025-10-29",
+        "keyid": "PDFTR-USTET",
+        "value": "124495"
+      },
+      {
+        "asofdate": "2025-11-05",
+        "keyid": "PDFTR-USTET",
+        "value": "104582"
+      },
+      {
+        "asofdate": "2025-11-12",
+        "keyid": "PDFTR-USTET",
+        "value": "132845"
+      },
+      {
+        "asofdate": "2025-11-19",
+        "keyid": "PDFTR-USTET",
+        "value": "105271"
+      },
+      {
+        "asofdate": "2025-11-26",
+        "keyid": "PDFTR-USTET",
+        "value": "95889"
+      },
+      {
+        "asofdate": "2025-12-03",
+        "keyid": "PDFTR-USTET",
+        "value": "120814"
+      },
+      {
+        "asofdate": "2025-12-10",
+        "keyid": "PDFTR-USTET",
+        "value": "156834"
+      },
+      {
+        "asofdate": "2025-12-17",
+        "keyid": "PDFTR-USTET",
+        "value": "283226"
+      },
+      {
+        "asofdate": "2025-12-24",
+        "keyid": "PDFTR-USTET",
+        "value": "111001"
+      },
+      {
+        "asofdate": "2025-12-31",
+        "keyid": "PDFTR-USTET",
+        "value": "100531"
+      },
+      {
+        "asofdate": "2026-01-07",
+        "keyid": "PDFTR-USTET",
+        "value": "118543"
+      },
+      {
+        "asofdate": "2026-01-14",
+        "keyid": "PDFTR-USTET",
+        "value": "89786"
+      },
+      {
+        "asofdate": "2026-01-21",
+        "keyid": "PDFTR-USTET",
+        "value": "85217"
+      },
+      {
+        "asofdate": "2026-01-28",
+        "keyid": "PDFTR-USTET",
+        "value": "85717"
+      },
+      {
+        "asofdate": "2026-02-04",
+        "keyid": "PDFTR-USTET",
+        "value": "123434"
+      },
+      {
+        "asofdate": "2026-02-11",
+        "keyid": "PDFTR-USTET",
+        "value": "104923"
+      },
+      {
+        "asofdate": "2026-02-18",
+        "keyid": "PDFTR-USTET",
+        "value": "95591"
+      },
+      {
+        "asofdate": "2026-02-25",
+        "keyid": "PDFTR-USTET",
+        "value": "70769"
+      },
+      {
+        "asofdate": "2026-03-04",
+        "keyid": "PDFTR-USTET",
+        "value": "93459"
+      },
+      {
+        "asofdate": "2026-03-11",
+        "keyid": "PDFTR-USTET",
+        "value": "95379"
+      },
+      {
+        "asofdate": "2026-03-18",
+        "keyid": "PDFTR-USTET",
+        "value": "188855"
+      },
+      {
+        "asofdate": "2026-03-25",
+        "keyid": "PDFTR-USTET",
+        "value": "111859"
+      },
+      {
+        "asofdate": "2026-04-01",
+        "keyid": "PDFTR-USTET",
+        "value": "218463"
+      },
+      {
+        "asofdate": "2026-04-08",
+        "keyid": "PDFTR-USTET",
+        "value": "136113"
+      },
+      {
+        "asofdate": "2026-04-15",
+        "keyid": "PDFTR-USTET",
+        "value": "104248"
+      },
+      {
+        "asofdate": "2026-04-22",
+        "keyid": "PDFTR-USTET",
+        "value": "83487"
+      },
+      {
+        "asofdate": "2026-04-29",
+        "keyid": "PDFTR-USTET",
+        "value": "75465"
+      },
+      {
+        "asofdate": "2026-05-06",
+        "keyid": "PDFTR-USTET",
+        "value": "84439"
+      },
+      {
+        "asofdate": "2026-05-13",
+        "keyid": "PDFTR-USTET",
+        "value": "102242"
+      },
+      {
+        "asofdate": "2026-05-20",
+        "keyid": "PDFTR-USTET",
+        "value": "123706"
+      },
+      {
+        "asofdate": "2026-05-27",
+        "keyid": "PDFTR-USTET",
+        "value": "117273"
+      },
+      {
+        "asofdate": "2026-06-03",
+        "keyid": "PDFTR-USTET",
+        "value": "128351"
+      },
+      {
+        "asofdate": "2026-06-10",
+        "keyid": "PDFTR-USTET",
+        "value": "124400"
+      },
+      {
+        "asofdate": "2026-06-17",
+        "keyid": "PDFTR-USTET",
+        "value": "103631"
+      },
+      {
+        "asofdate": "2026-06-24",
+        "keyid": "PDFTR-USTET",
+        "value": "96833"
+      },
+      {
+        "asofdate": "2026-07-01",
+        "keyid": "PDFTR-USTET",
+        "value": "107163"
+      },
+      {
+        "asofdate": "2026-07-08",
+        "keyid": "PDFTR-USTET",
+        "value": "120899"
+      },
+      {
+        "asofdate": "2026-07-15",
+        "keyid": "PDFTR-USTET",
+        "value": "121614"
+      },
+      {
+        "asofdate": "2026-07-22",
+        "keyid": "PDFTR-USTET",
+        "value": "94605"
+      },
+      {
+        "asofdate": "2026-07-29",
+        "keyid": "PDFTR-USTET",
+        "value": "77028"
+      },
+      {
+        "asofdate": "2026-08-05",
+        "keyid": "PDFTR-USTET",
+        "value": "98478"
+      },
+      {
+        "asofdate": "2026-08-12",
+        "keyid": "PDFTR-USTET",
+        "value": "119089"
+      },
+      {
+        "asofdate": "2026-08-19",
+        "keyid": "PDFTR-USTET",
+        "value": "97506"
+      },
+      {
+        "asofdate": "2026-08-26",
+        "keyid": "PDFTR-USTET",
+        "value": "88968"
+      },
+      {
+        "asofdate": "2026-09-02",
+        "keyid": "PDFTR-USTET",
+        "value": "87259"
+      },
+      {
+        "asofdate": "2026-09-09",
+        "keyid": "PDFTR-USTET",
+        "value": "119218"
+      },
+      {
+        "asofdate": "2026-09-16",
+        "keyid": "PDFTR-USTET",
+        "value": "158653"
+      },
+      {
+        "asofdate": "2026-09-23",
+        "keyid": "PDFTR-USTET",
+        "value": "197503"
+      },
+      {
+        "asofdate": "2026-09-30",
+        "keyid": "PDFTR-USTET",
+        "value": "129280"
+      },
+      {
+        "asofdate": "2026-10-07",
+        "keyid": "PDFTR-USTET",
+        "value": "137453"
+      },
+      {
+        "asofdate": "2026-10-14",
+        "keyid": "PDFTR-USTET",
+        "value": "124063"
+      },
+      {
+        "asofdate": "2026-10-21",
+        "keyid": "PDFTR-USTET",
+        "value": "109689"
+      },
+      {
+        "asofdate": "2026-10-28",
+        "keyid": "PDFTR-USTET",
+        "value": "103475"
+      },
+      {
+        "asofdate": "2026-11-04",
+        "keyid": "PDFTR-USTET",
+        "value": "99491"
+      },
+      {
+        "asofdate": "2026-11-11",
+        "keyid": "PDFTR-USTET",
+        "value": "90395"
+      }
+    ]
+  }
+}

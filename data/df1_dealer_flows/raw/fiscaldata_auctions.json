@@ -1,0 +1,1126 @@
+{
+  "data": [
+    {
+      "auction_date": "2024-07-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-07-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-07-18",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2024-07-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-07-24",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-07-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-07-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2024-08-06",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-08-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2024-08-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-08-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-08-28",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2024-08-29",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2024-09-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-09-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2024-09-19",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-09-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-09-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-09-25",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-09-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2024-10-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-10-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-10-24",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-10-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-10-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-10-29",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-10-29",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2024-11-04",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-11-05",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2024-11-21",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 8-Month"
+    },
+    {
+      "auction_date": "2024-11-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-11-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-11-26",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2024-11-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2024-12-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2024-12-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2024-12-19",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "4-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-12-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2024-12-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2024-12-24",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2024-12-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-01-06",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-01-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-01-23",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-01-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-01-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-01-28",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-01-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-02-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-02-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-02-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-02-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-02-26",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-02-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-03-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-03-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-03-20",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-03-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-03-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-03-26",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-03-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-04-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-04-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-04-17",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-04-22",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-04-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-04-23",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-04-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-05-05",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-05-06",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-05-22",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 8-Month"
+    },
+    {
+      "auction_date": "2025-05-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-05-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-05-28",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-05-29",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-06-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-06-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-06-17",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "4-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-06-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-06-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-06-25",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-06-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-07-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-07-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-07-24",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-07-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-07-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-07-29",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-07-29",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-08-05",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-08-06",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-08-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-08-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-08-27",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-08-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-09-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-09-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-09-18",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-09-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-09-24",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-09-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-09-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-10-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-10-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-10-23",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-10-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-10-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-10-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-10-29",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-11-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-11-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2025-11-20",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 8-Month"
+    },
+    {
+      "auction_date": "2025-11-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-11-25",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-11-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-11-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2025-12-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2025-12-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2025-12-18",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "4-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-12-22",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2025-12-23",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2025-12-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2025-12-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-01-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-01-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-01-22",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2026-01-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-01-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-01-28",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-01-29",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-02-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-02-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2026-02-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-02-25",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-02-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-02-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-03-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-03-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-03-19",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-03-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-03-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-03-25",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-03-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-04-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-04-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-04-23",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-04-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-04-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-04-28",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-04-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-05-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-05-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2026-05-21",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 8-Month"
+    },
+    {
+      "auction_date": "2026-05-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-05-27",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-05-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-05-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-06-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-06-10",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-06-18",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "4-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-06-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-06-24",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-06-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-06-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-07-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-07-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-07-23",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2026-07-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-07-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-07-28",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-07-29",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-08-11",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-08-12",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "10-Year"
+    },
+    {
+      "auction_date": "2026-08-25",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-08-26",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-08-26",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-08-27",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-09-08",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-09-09",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 11-Month"
+    },
+    {
+      "auction_date": "2026-09-17",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-09-22",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "2-Year"
+    },
+    {
+      "auction_date": "2026-09-23",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "5-Year"
+    },
+    {
+      "auction_date": "2026-09-23",
+      "floating_rate": "Yes",
+      "inflation_index_security": "No",
+      "security_term": "1-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-09-24",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "7-Year"
+    },
+    {
+      "auction_date": "2026-10-06",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "3-Year"
+    },
+    {
+      "auction_date": "2026-10-07",
+      "floating_rate": "No",
+      "inflation_index_security": "No",
+      "security_term": "9-Year 10-Month"
+    },
+    {
+      "auction_date": "2026-10-22",
+      "floating_rate": "No",
+      "inflation_index_security": "Yes",
+      "security_term": "5-Year"
+    }
+  ]
+}

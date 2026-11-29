@@ -1,0 +1,626 @@
+{
+  "pd": {
+    "timeseries": [
+      {
+        "asofdate": "2024-07-03",
+        "keyid": "PDPOSGSC-G21",
+        "value": "28283"
+      },
+      {
+        "asofdate": "2024-07-10",
+        "keyid": "PDPOSGSC-G21",
+        "value": "28657"
+      },
+      {
+        "asofdate": "2024-07-17",
+        "keyid": "PDPOSGSC-G21",
+        "value": "29642"
+      },
+      {
+        "asofdate": "2024-07-24",
+        "keyid": "PDPOSGSC-G21",
+        "value": "32556"
+      },
+      {
+        "asofdate": "2024-07-31",
+        "keyid": "PDPOSGSC-G21",
+        "value": "32480"
+      },
+      {
+        "asofdate": "2024-08-07",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35499"
+      },
+      {
+        "asofdate": "2024-08-14",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35165"
+      },
+      {
+        "asofdate": "2024-08-21",
+        "keyid": "PDPOSGSC-G21",
+        "value": "36211"
+      },
+      {
+        "asofdate": "2024-08-28",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35568"
+      },
+      {
+        "asofdate": "2024-09-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "34655"
+      },
+      {
+        "asofdate": "2024-09-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "36152"
+      },
+      {
+        "asofdate": "2024-09-18",
+        "keyid": "PDPOSGSC-G21",
+        "value": "36855"
+      },
+      {
+        "asofdate": "2024-09-25",
+        "keyid": "PDPOSGSC-G21",
+        "value": "36923"
+      },
+      {
+        "asofdate": "2024-10-02",
+        "keyid": "PDPOSGSC-G21",
+        "value": "38621"
+      },
+      {
+        "asofdate": "2024-10-09",
+        "keyid": "PDPOSGSC-G21",
+        "value": "32523"
+      },
+      {
+        "asofdate": "2024-10-16",
+        "keyid": "PDPOSGSC-G21",
+        "value": "31771"
+      },
+      {
+        "asofdate": "2024-10-23",
+        "keyid": "PDPOSGSC-G21",
+        "value": "27033"
+      },
+      {
+        "asofdate": "2024-10-30",
+        "keyid": "PDPOSGSC-G21",
+        "value": "27107"
+      },
+      {
+        "asofdate": "2024-11-06",
+        "keyid": "PDPOSGSC-G21",
+        "value": "28658"
+      },
+      {
+        "asofdate": "2024-11-13",
+        "keyid": "PDPOSGSC-G21",
+        "value": "28291"
+      },
+      {
+        "asofdate": "2024-11-20",
+        "keyid": "PDPOSGSC-G21",
+        "value": "31885"
+      },
+      {
+        "asofdate": "2024-11-27",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37422"
+      },
+      {
+        "asofdate": "2024-12-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "39099"
+      },
+      {
+        "asofdate": "2024-12-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41051"
+      },
+      {
+        "asofdate": "2024-12-18",
+        "keyid": "PDPOSGSC-G21",
+        "value": "43047"
+      },
+      {
+        "asofdate": "2024-12-25",
+        "keyid": "PDPOSGSC-G21",
+        "value": "44008"
+      },
+      {
+        "asofdate": "2025-01-01",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42470"
+      },
+      {
+        "asofdate": "2025-01-08",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42807"
+      },
+      {
+        "asofdate": "2025-01-15",
+        "keyid": "PDPOSGSC-G21",
+        "value": "40171"
+      },
+      {
+        "asofdate": "2025-01-22",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41227"
+      },
+      {
+        "asofdate": "2025-01-29",
+        "keyid": "PDPOSGSC-G21",
+        "value": "39328"
+      },
+      {
+        "asofdate": "2025-02-05",
+        "keyid": "PDPOSGSC-G21",
+        "value": "40372"
+      },
+      {
+        "asofdate": "2025-02-12",
+        "keyid": "PDPOSGSC-G21",
+        "value": "39338"
+      },
+      {
+        "asofdate": "2025-02-19",
+        "keyid": "PDPOSGSC-G21",
+        "value": "43357"
+      },
+      {
+        "asofdate": "2025-02-26",
+        "keyid": "PDPOSGSC-G21",
+        "value": "48377"
+      },
+      {
+        "asofdate": "2025-03-05",
+        "keyid": "PDPOSGSC-G21",
+        "value": "49341"
+      },
+      {
+        "asofdate": "2025-03-12",
+        "keyid": "PDPOSGSC-G21",
+        "value": "44444"
+      },
+      {
+        "asofdate": "2025-03-19",
+        "keyid": "PDPOSGSC-G21",
+        "value": "48117"
+      },
+      {
+        "asofdate": "2025-03-26",
+        "keyid": "PDPOSGSC-G21",
+        "value": "46458"
+      },
+      {
+        "asofdate": "2025-04-02",
+        "keyid": "PDPOSGSC-G21",
+        "value": "49624"
+      },
+      {
+        "asofdate": "2025-04-09",
+        "keyid": "PDPOSGSC-G21",
+        "value": "45827"
+      },
+      {
+        "asofdate": "2025-04-16",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41255"
+      },
+      {
+        "asofdate": "2025-04-23",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37479"
+      },
+      {
+        "asofdate": "2025-04-30",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41231"
+      },
+      {
+        "asofdate": "2025-05-07",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37513"
+      },
+      {
+        "asofdate": "2025-05-14",
+        "keyid": "PDPOSGSC-G21",
+        "value": "33520"
+      },
+      {
+        "asofdate": "2025-05-21",
+        "keyid": "PDPOSGSC-G21",
+        "value": "29929"
+      },
+      {
+        "asofdate": "2025-05-28",
+        "keyid": "PDPOSGSC-G21",
+        "value": "30415"
+      },
+      {
+        "asofdate": "2025-06-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "31769"
+      },
+      {
+        "asofdate": "2025-06-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "32351"
+      },
+      {
+        "asofdate": "2025-06-18",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35370"
+      },
+      {
+        "asofdate": "2025-06-25",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35456"
+      },
+      {
+        "asofdate": "2025-07-02",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35865"
+      },
+      {
+        "asofdate": "2025-07-09",
+        "keyid": "PDPOSGSC-G21",
+        "value": "34681"
+      },
+      {
+        "asofdate": "2025-07-16",
+        "keyid": "PDPOSGSC-G21",
+        "value": "34367"
+      },
+      {
+        "asofdate": "2025-07-23",
+        "keyid": "PDPOSGSC-G21",
+        "value": "35756"
+      },
+      {
+        "asofdate": "2025-07-30",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37832"
+      },
+      {
+        "asofdate": "2025-08-06",
+        "keyid": "PDPOSGSC-G21",
+        "value": "39705"
+      },
+      {
+        "asofdate": "2025-08-13",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42354"
+      },
+      {
+        "asofdate": "2025-08-20",
+        "keyid": "PDPOSGSC-G21",
+        "value": "43688"
+      },
+      {
+        "asofdate": "2025-08-27",
+        "keyid": "PDPOSGSC-G21",
+        "value": "26694"
+      },
+      {
+        "asofdate": "2025-09-03",
+        "keyid": "PDPOSGSC-G21",
+        "value": "38584"
+      },
+      {
+        "asofdate": "2025-09-10",
+        "keyid": "PDPOSGSC-G21",
+        "value": "44568"
+      },
+      {
+        "asofdate": "2025-09-17",
+        "keyid": "PDPOSGSC-G21",
+        "value": "45507"
+      },
+      {
+        "asofdate": "2025-09-24",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41480"
+      },
+      {
+        "asofdate": "2025-10-01",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42107"
+      },
+      {
+        "asofdate": "2025-10-08",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41079"
+      },
+      {
+        "asofdate": "2025-10-15",
+        "keyid": "PDPOSGSC-G21",
+        "value": "46599"
+      },
+      {
+        "asofdate": "2025-10-22",
+        "keyid": "PDPOSGSC-G21",
+        "value": "50332"
+      },
+      {
+        "asofdate": "2025-10-29",
+        "keyid": "PDPOSGSC-G21",
+        "value": "51625"
+      },
+      {
+        "asofdate": "2025-11-05",
+        "keyid": "PDPOSGSC-G21",
+        "value": "52717"
+      },
+      {
+        "asofdate": "2025-11-12",
+        "keyid": "PDPOSGSC-G21",
+        "value": "54376"
+      },
+      {
+        "asofdate": "2025-11-19",
+        "keyid": "PDPOSGSC-G21",
+        "value": "56580"
+      },
+      {
+        "asofdate": "2025-11-26",
+        "keyid": "PDPOSGSC-G21",
+        "value": "57450"
+      },
+      {
+        "asofdate": "2025-12-03",
+        "keyid": "PDPOSGSC-G21",
+        "value": "55743"
+      },
+      {
+        "asofdate": "2025-12-10",
+        "keyid": "PDPOSGSC-G21",
+        "value": "58586"
+      },
+      {
+        "asofdate": "2025-12-17",
+        "keyid": "PDPOSGSC-G21",
+        "value": "58769"
+      },
+      {
+        "asofdate": "2025-12-24",
+        "keyid": "PDPOSGSC-G21",
+        "value": "58761"
+      },
+      {
+        "asofdate": "2025-12-31",
+        "keyid": "PDPOSGSC-G21",
+        "value": "59083"
+      },
+      {
+        "asofdate": "2026-01-07",
+        "keyid": "PDPOSGSC-G21",
+        "value": "57742"
+      },
+      {
+        "asofdate": "2026-01-14",
+        "keyid": "PDPOSGSC-G21",
+        "value": "53882"
+      },
+      {
+        "asofdate": "2026-01-21",
+        "keyid": "PDPOSGSC-G21",
+        "value": "59888"
+      },
+      {
+        "asofdate": "2026-01-28",
+        "keyid": "PDPOSGSC-G21",
+        "value": "65152"
+      },
+      {
+        "asofdate": "2026-02-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "64823"
+      },
+      {
+        "asofdate": "2026-02-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "64351"
+      },
+      {
+        "asofdate": "2026-02-18",
+        "keyid": "PDPOSGSC-G21",
+        "value": "67894"
+      },
+      {
+        "asofdate": "2026-02-25",
+        "keyid": "PDPOSGSC-G21",
+        "value": "66060"
+      },
+      {
+        "asofdate": "2026-03-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "65204"
+      },
+      {
+        "asofdate": "2026-03-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "61806"
+      },
+      {
+        "asofdate": "2026-03-18",
+        "keyid": "PDPOSGSC-G21",
+        "value": "60981"
+      },
+      {
+        "asofdate": "2026-03-25",
+        "keyid": "PDPOSGSC-G21",
+        "value": "64754"
+      },
+      {
+        "asofdate": "2026-04-01",
+        "keyid": "PDPOSGSC-G21",
+        "value": "62551"
+      },
+      {
+        "asofdate": "2026-04-08",
+        "keyid": "PDPOSGSC-G21",
+        "value": "61310"
+      },
+      {
+        "asofdate": "2026-04-15",
+        "keyid": "PDPOSGSC-G21",
+        "value": "62023"
+      },
+      {
+        "asofdate": "2026-04-22",
+        "keyid": "PDPOSGSC-G21",
+        "value": "59238"
+      },
+      {
+        "asofdate": "2026-04-29",
+        "keyid": "PDPOSGSC-G21",
+        "value": "53054"
+      },
+      {
+        "asofdate": "2026-05-06",
+        "keyid": "PDPOSGSC-G21",
+        "value": "55750"
+      },
+      {
+        "asofdate": "2026-05-13",
+        "keyid": "PDPOSGSC-G21",
+        "value": "52792"
+      },
+      {
+        "asofdate": "2026-05-20",
+        "keyid": "PDPOSGSC-G21",
+        "value": "52223"
+      },
+      {
+        "asofdate": "2026-05-27",
+        "keyid": "PDPOSGSC-G21",
+        "value": "49698"
+      },
+      {
+        "asofdate": "2026-06-03",
+        "keyid": "PDPOSGSC-G21",
+        "value": "48928"
+      },
+      {
+        "asofdate": "2026-06-10",
+        "keyid": "PDPOSGSC-G21",
+        "value": "52450"
+      },
+      {
+        "asofdate": "2026-06-17",
+        "keyid": "PDPOSGSC-G21",
+        "value": "56952"
+      },
+      {
+        "asofdate": "2026-06-24",
+        "keyid": "PDPOSGSC-G21",
+        "value": "55416"
+      },
+      {
+        "asofdate": "2026-07-01",
+        "keyid": "PDPOSGSC-G21",
+        "value": "56842"
+      },
+      {
+        "asofdate": "2026-07-08",
+        "keyid": "PDPOSGSC-G21",
+        "value": "53211"
+      },
+      {
+        "asofdate": "2026-07-15",
+        "keyid": "PDPOSGSC-G21",
+        "value": "53969"
+      },
+      {
+        "asofdate": "2026-07-22",
+        "keyid": "PDPOSGSC-G21",
+        "value": "53464"
+      },
+      {
+        "asofdate": "2026-07-29",
+        "keyid": "PDPOSGSC-G21",
+        "value": "57228"
+      },
+      {
+        "asofdate": "2026-08-05",
+        "keyid": "PDPOSGSC-G21",
+        "value": "52509"
+      },
+      {
+        "asofdate": "2026-08-12",
+        "keyid": "PDPOSGSC-G21",
+        "value": "48573"
+      },
+      {
+        "asofdate": "2026-08-19",
+        "keyid": "PDPOSGSC-G21",
+        "value": "46717"
+      },
+      {
+        "asofdate": "2026-08-26",
+        "keyid": "PDPOSGSC-G21",
+        "value": "51751"
+      },
+      {
+        "asofdate": "2026-09-02",
+        "keyid": "PDPOSGSC-G21",
+        "value": "46970"
+      },
+      {
+        "asofdate": "2026-09-09",
+        "keyid": "PDPOSGSC-G21",
+        "value": "43399"
+      },
+      {
+        "asofdate": "2026-09-16",
+        "keyid": "PDPOSGSC-G21",
+        "value": "40790"
+      },
+      {
+        "asofdate": "2026-09-23",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37814"
+      },
+      {
+        "asofdate": "2026-09-30",
+        "keyid": "PDPOSGSC-G21",
+        "value": "37502"
+      },
+      {
+        "asofdate": "2026-10-07",
+        "keyid": "PDPOSGSC-G21",
+        "value": "38750"
+      },
+      {
+        "asofdate": "2026-10-14",
+        "keyid": "PDPOSGSC-G21",
+        "value": "50953"
+      },
+      {
+        "asofdate": "2026-10-21",
+        "keyid": "PDPOSGSC-G21",
+        "value": "39831"
+      },
+      {
+        "asofdate": "2026-10-28",
+        "keyid": "PDPOSGSC-G21",
+        "value": "41465"
+      },
+      {
+        "asofdate": "2026-11-04",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42026"
+      },
+      {
+        "asofdate": "2026-11-11",
+        "keyid": "PDPOSGSC-G21",
+        "value": "42227"
+      }
+    ]
+  }
+}
