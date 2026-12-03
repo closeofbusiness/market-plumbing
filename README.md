@@ -1,10 +1,46 @@
+<a href="https://closeofbusiness.github.io/market-plumbing/"><img src="docs/img/banner.png" alt="What holds the market up. 82% of the S&amp;P 500's price rise since the end of 2014 came with higher earnings. ETFs created $3.6trn of shares while companies retired $0.5trn. The link between buying and prices could not be measured."></a>
+
 # Market Plumbing
 
-What is holding asset prices up, and whose money is behind it?
+**What is holding asset prices up, and whose money is behind it?** An open research record on US equities, government bonds, currencies and commodities, built on free public data.
 
-Market Plumbing is an open research record on that question. It covers US equities first. Government bonds are covered as first passes, and currencies and commodities have a first measurement map and four tests. The current answer is the page [What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/), which is the authoritative overview. The evidence behind each of its claims is set out in [the answer note](findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md) and the findings notes it names.
+### [Read the page: What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/)
 
-*As at 18 October 2026. Personal opinion, not investment advice, and published for academic and entertainment purposes only. See the [disclaimer](DISCLAIMER.md).*
+It has interactive charts, a timeline, and a table grading every claim that carries weight. *As at 3 December 2026. Personal opinion, unconnected to any employer, and not investment advice. AI models do the research and the writing under one person's direction ([how](#who-does-the-work)). See the [disclaimer](DISCLAIMER.md).*
+
+## The answer in four lines
+
+| Question | What the record shows |
+|---|---|
+| Why did US equity prices rise? | Mostly with earnings: 82% of the S&P 500's gain from the end of 2014 to June 2026 (71% if measured to December 2025). The rest is a higher multiple. |
+| Where did the money come from? | Mostly from inside the system. ETFs created $3.6trn of shares from 2024 to mid-2026, while US operating companies retired $0.5trn, net. Mutual-fund selling offset 82% of ETF buying. |
+| How far does a dollar of buying move prices? | Not measurable on free data. Four designs were tried and all four failed, each for a stated reason. |
+| What happened in bonds? | From the end of 2023 to September 2026, 10-year yields rose 113bp in the US, 156bp in Germany and 243bp in Japan. Whether supply moved them is not measured. |
+
+## Selected charts
+
+### Earnings per share nearly tripled; the multiple rose by a quarter
+
+<a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/spx-dark.png"><img src="docs/img/spx-light.png" alt="Line chart of S&amp;P 500 price, earnings per share and price/earnings ratio, December 2014 = 100. June 2026: price 363, earnings 289, multiple 126."></picture></a>
+
+### The "issuance boom" was a wrapper
+
+<a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/issue-dark.png"><img src="docs/img/issue-light.png" alt="Bar chart of quarterly net equity issuance since 2015. ETF share creation grows to over $500bn a quarter; operating companies are net retirers until 2026."></picture></a>
+
+### Treasuries yield more than swaps, most of all at 30 years
+
+<a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/swap-dark.png"><img src="docs/img/swap-light.png" alt="Line chart of SOFR swap rate minus Treasury yield by maturity. 25 November 2026: 2-year -12bp, 5-year -27bp, 10-year -40bp, 30-year -66bp."></picture></a>
+
+### Cash left the Fed as private repo grew
+
+<a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/repo-dark.png"><img src="docs/img/repo-light.png" alt="Line chart of the Federal Reserve overnight reverse repo facility falling from over $2.5trn to about zero while sponsored repo rises to about $2.5trn."></picture></a>
+
+### Latest test: who sold in the November 2026 sell-off?
+
+Predictions were published on 24 November, before the futures positions came out, and [scored on 3 December](_research/2026-12-03-Selloff-Positioning-Primary-Score.md), misses included.
+
+<a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/sellndx-dark.png"><img src="docs/img/sellndx-light.png" alt="Bar chart of change in net Nasdaq-100 futures contracts, 10 to 24 November 2026. Leveraged funds -22,904, dealers -6,402, asset managers +13,685."></picture></a>
+
 
 ## How claims are handled
 
@@ -32,6 +68,7 @@ Cite the page: Third Derivative Research, "What Holds the Market Up", https://cl
 ## Finding your way
 
 - [What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/) is the one-page answer and the authority.
+- [findings/](findings/) holds the dated research notes, [_research/](_research/) the working papers, predictions and scores, and [data/](data/) and [bin/](bin/) the inputs and the scripts. [parcels/](parcels/) and [background/](background/) hold review briefs and earlier work.
 - [The answer note](findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md) sets out the evidence behind the page, claim by claim.
 - [dossiers/](dossiers/) holds one short file for each channel and market, giving the current status of that line of work.
 - [CORRECTIONS.md](CORRECTIONS.md) is the register of withdrawn claims.

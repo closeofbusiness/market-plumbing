@@ -1,288 +1,221 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>What Holds the Market Up</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-  :root{
-    --ink:#111A24;
-    --paper:#EDF0F3;
-    --surface:#FFFFFF;
-    --rule:#C7D0D8;
-    --rule-soft:#DDE3E9;
-    --muted:#55636F;
-    --ok:#0C6B5A;
-    --ok-wash:#E2EFEB;
-    --dead:#A33F26;
-    --dead-wash:#F6E7E2;
-    --open:#3B5A94;
-    --open-wash:#E4EAF3;
-    --shadow:0 1px 2px rgba(17,26,36,.06),0 8px 24px -12px rgba(17,26,36,.18);
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --ink:#E4E9EE;
-      --paper:#10151B;
-      --surface:#171E26;
-      --rule:#33414E;
-      --rule-soft:#242E38;
-      --muted:#94A3AF;
-      --ok:#4FC3A6;
-      --ok-wash:#14302B;
-      --dead:#E08A6E;
-      --dead-wash:#36211A;
-      --open:#8FAFE0;
-      --open-wash:#1A2434;
-      --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
-    }
-  }
-  :root[data-theme="dark"]{
-    --ink:#E4E9EE;
-    --paper:#10151B;
-    --surface:#171E26;
-    --rule:#33414E;
-    --rule-soft:#242E38;
-    --muted:#94A3AF;
-    --ok:#4FC3A6;
-    --ok-wash:#14302B;
-    --dead:#E08A6E;
-    --dead-wash:#36211A;
-    --open:#8FAFE0;
-    --open-wash:#1A2434;
-    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
-  }
-
-  *{box-sizing:border-box}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-    font-size:16px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px 96px}
-  .col{max-width:660px}
-
-  /* ---- masthead ---- */
-  header.mast{padding:56px 0 28px;border-bottom:2px solid var(--ink)}
-  .kicker{
-    font-family:"IBM Plex Mono",ui-monospace,monospace;
-    font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--muted);margin:0 0 18px;
-  }
-  h1{
-    font-family:Spectral,Georgia,serif;font-weight:600;
-    font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.05;
-    letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance;
-  }
-  .standfirst{
-    font-family:Spectral,Georgia,serif;font-size:1.16rem;line-height:1.55;
-    color:var(--muted);margin:0;max-width:62ch;
-  }
-  .meta{
-    display:flex;flex-wrap:wrap;gap:10px 26px;margin:26px 0 0;
-    font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);
-  }
-  .meta b{color:var(--ink);font-weight:500}
-
-  /* ---- sections ---- */
-  section{padding:46px 0 0}
-  h2{
-    font-family:Spectral,Georgia,serif;font-weight:600;
-    font-size:clamp(1.45rem,3vw,1.95rem);line-height:1.2;
-    margin:0 0 6px;letter-spacing:-.01em;text-wrap:balance;
-  }
-  .sec-num{
-    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;
-    color:var(--muted);text-transform:uppercase;display:block;margin-bottom:12px;
-  }
-  .lede{font-size:1.03rem;color:var(--muted);margin:0 0 22px;max-width:64ch}
-  p{margin:0 0 16px;max-width:66ch}
-  strong{font-weight:600}
-  .num{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;font-size:.94em}
-  a{color:var(--open);text-decoration-thickness:1px;text-underline-offset:.18em}
-  a:hover{text-decoration-thickness:2px}
-  a:focus-visible{outline:2px solid var(--open);outline-offset:2px}
-  .meta a b{color:inherit}
-
-  /* ---- figure ---- */
-  figure{margin:34px 0 38px;background:var(--surface);border:1px solid var(--rule-soft);
-    border-radius:3px;padding:26px 24px 18px;box-shadow:var(--shadow);overflow-x:auto}
-  figure svg{display:block;width:100%;height:auto;min-width:620px;color:var(--ink)}
-  figcaption{
-    margin-top:18px;padding-top:14px;border-top:1px solid var(--rule-soft);
-    font-size:13.5px;line-height:1.5;color:var(--muted);max-width:72ch;
-  }
-  figcaption b{color:var(--ink);font-weight:600}
-
-  /* ---- callout ---- */
-  .call{
-    border-left:3px solid var(--ink);padding:2px 0 2px 20px;margin:26px 0;max-width:66ch;
-  }
-  .call.dead{border-color:var(--dead)}
-  .call.ok{border-color:var(--ok)}
-  .call .tag{
-    font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px;
-  }
-  .call.dead .tag{color:var(--dead)}
-  .call.ok .tag{color:var(--ok)}
-  .call p:last-child{margin-bottom:0}
-
-  /* ---- ledger table ---- */
-  .tablewrap{overflow-x:auto;margin:26px 0 30px;border:1px solid var(--rule-soft);border-radius:3px;background:var(--surface)}
-  table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
-  th{
-    text-align:left;font-family:"IBM Plex Mono",monospace;font-weight:500;
-    font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
-    padding:14px 16px;border-bottom:1px solid var(--rule);vertical-align:bottom;
-  }
-  td{padding:13px 16px;border-bottom:1px solid var(--rule-soft);vertical-align:top;line-height:1.45}
-  tr:last-child td{border-bottom:0}
-  td.n{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
-  .pill{
-    display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10px;
-    letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:2px;white-space:nowrap;
-  }
-  .pill.ok{background:var(--ok-wash);color:var(--ok)}
-  .pill.dead{background:var(--dead-wash);color:var(--dead)}
-  .pill.open{background:var(--open-wash);color:var(--open)}
-
-  /* ---- queue ---- */
-  ol.queue{list-style:none;counter-reset:q;padding:0;margin:26px 0 0}
-  ol.queue > li{
-    counter-increment:q;position:relative;padding:18px 0 18px 52px;
-    border-bottom:1px solid var(--rule-soft);
-  }
-  ol.queue > li:last-child{border-bottom:0}
-  ol.queue > li::before{
-    content:counter(q);position:absolute;left:0;top:18px;
-    font-family:"IBM Plex Mono",monospace;font-size:12px;
-    width:30px;height:30px;line-height:30px;text-align:center;
-    border:1px solid var(--rule);border-radius:50%;color:var(--muted);
-  }
-  ol.queue h3{
-    font-family:"IBM Plex Sans",sans-serif;font-size:1rem;font-weight:600;
-    margin:0 0 5px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;
-  }
-  ol.queue p{margin:0;font-size:14.5px;color:var(--muted);max-width:68ch}
-  .dep{
-    font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);
-    display:block;margin-top:7px;
-  }
-  .dep b{color:var(--ink);font-weight:500}
-
-  ul.plain{margin:0 0 18px;padding-left:20px;max-width:66ch}
-  ul.plain li{margin-bottom:9px;padding-left:2px}
-  ul.plain li::marker{color:var(--muted)}
-
-  footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--rule);
-    font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);max-width:72ch;line-height:1.7}
-</style>
-<div class="wrap">
-
-<header class="mast">
-  <p class="kicker">Third Derivative Research · the answer so far</p>
-  <h1>What holds the market up</h1>
-  <p class="standfirst">Why US equity prices rose and where the money came from. Every claim carries a grade; the link between flows and prices cannot be measured on free data.</p>
-  <div class="meta">
-    <span><b>7 November 2026</b></span>
-    <span>156 registered corrections</span>
-    <span>every equity-money channel the goal names, scored</span>
-    <span>evidence: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md"><b>2026-09-17-ANSWER</b></a></span>
-    <span><a href="https://github.com/closeofbusiness/market-plumbing">data, scripts and checks</a></span>
-  </div>
-</header>
-
-<div class="col">
-  <div class="call ok">
-    <span class="tag">The answer in brief</span>
-    <p><strong>Why prices rose:</strong> mostly because earnings rose, and most of that earnings growth is real profit, not buybacks. <strong>Where the money came from:</strong> the line the Federal Reserve's accounts show as equity "issuance" is mostly ETF share creation, and US operating companies retired equity, on net, over 2024–26. <strong>The join between the two halves</strong>, how much a dollar of buying moves a price, cannot be measured on free data; four attempts failed, each for a stated reason (§06). <strong>Government bonds, currencies and commodities</strong> are covered too: government bonds as first passes, currencies and commodities as a first map and five tests. We report what was measured (how yields split, who held the new supply) and what moved together. None of it shows cause.</p>
-  </div>
+<meta name="description" content="Why US equity prices rose, where the money came from, and what cannot be measured. An open research record on free public data.">
+<meta property="og:title" content="What Holds the Market Up">
+<meta property="og:description" content="Why US equity prices rose, where the money came from, and what cannot be measured. Open data, graded claims, public corrections.">
+<meta property="og:image" content="https://closeofbusiness.github.io/market-plumbing/img/social.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e2233'/%3E%3Cpath d='M0 16h11M21 16h11' stroke='%234a97d6' stroke-width='9'/%3E%3Cpath d='M16 5v22' stroke='%23d9597c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('mp-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="bar"><span><b>Third Derivative Research</b> · Market Plumbing</span><div><a href="https://github.com/closeofbusiness/market-plumbing">Data and code</a><button id="theme" type="button">Light or dark</button></div></div>
+<div class="lead">
+<div>
+<h1>What holds the market up</h1>
+<p class="stand">Why US equity prices rose, where the money came from, and the one link between the two that free data cannot measure. Every claim is graded, and the ones that failed stay on the record.</p>
 </div>
-
-<section class="col">
-  <span class="sec-num">01 — the answer</span>
-  <h2>Where the argument stands</h2>
-  <p><strong>Prices rose mostly because earnings rose</strong>, and most of that earnings growth is real profit, not buybacks shrinking the share count. The multiple held up because <em>the earnings yield (earnings divided by price) ended the window close to where it began while real yields rose</em> about a third of a point. Inside the window the earnings yield fell about 0.6 point in 2024 and regained most of that in the first half of 2026. Calling that a “compressing risk premium” adds less than it seems. The premium is defined as the earnings yield minus the real yield, so most of its fall is the same rate rise, restated. In 2024 the multiple's expansion came as drift, not on scheduled news.</p>
+<dl class="kpi">
+<div><dt>82%</dt><dd>of the S&amp;P 500's price rise since end-2014 came with higher earnings (71% if measured to December 2025)</dd></div>
+<div><dt>$3.6trn <small>against</small> −$0.5trn</dt><dd>ETF shares created, against company equity retired, 2024 to mid-2026</dd></div>
+<div><dt>+113 <small>/</small> 156 <small>/</small> 243bp</dt><dd>rise in US, German and Japanese 10-year yields since end-2023, to September 2026</dd></div>
+<div><dt>0 <small>of</small> 4</dt><dd>designs that could measure how far a dollar of buying moves prices</dd></div>
+</dl>
+</div>
+<div class="pipes"><svg viewBox="0 0 1160 398" role="img" aria-label="Diagram of the argument. On the left, pipes drawn to scale show net new US equity from 2024 to mid-2026: 3,604 billion dollars of ETF shares created and 382 billion from foreign issuers flow in, 541 billion is retired by operating companies and 202 billion by others, leaving 3,243 billion. That pipe runs into the 6.9 percent of the 46.9 trillion dollar rise in the value of US equity that is new shares. A second pipe, from buying to the 93.1 percent that is mostly repricing, is broken: how much a dollar of buying moves a price could not be measured on free data, and four designs to measure it failed. On the right, the S&amp;P 500 price rise since the end of 2014 splits 82 percent earnings and 18 percent multiple.">
+<g font-size="13.5">
+<text x="0" y="16" class="m">Net new US equity, 2024 to mid-2026</text>
+<text x="556" y="16" class="m">What buying does to prices</text>
+<text x="752" y="16" class="m">Rise in equity value held</text>
+<text x="972" y="16" class="m">S&amp;P 500 price since 2014</text>
+</g>
+<!-- ETF pipe 72px -->
+<path d="M0 124H400" stroke="#2f7fc0" stroke-width="72" fill="none"/>
+<path class="flow" d="M200 106H396M214 124H396M200 142H396" stroke="#b9dbf5" stroke-width="2.4" fill="none" opacity=".75"/>
+<text x="18" y="121" font-size="22" class="big">+$3,604bn</text><text x="18" y="142" font-size="14">ETF shares created</text>
+<!-- foreign 8px -->
+<path d="M0 56H330Q372 56 372 90" stroke="#2f7fc0" stroke-width="8" fill="none"/>
+<text x="0" y="45" font-size="14">+$382bn foreign issuers</text>
+<!-- out: companies 11px, others 4px -->
+<path d="M400 152Q400 240 350 240H204" stroke="#d9597c" stroke-width="11" fill="none"/>
+<path class="flow rev" d="M400 160Q400 240 350 240H204" stroke="#ffd7e1" stroke-width="2" fill="none" opacity=".85"/>
+<path d="M190 240l16 -11v22z" fill="#d9597c"/>
+<text x="0" y="237" font-size="22" class="big">−$541bn</text><text x="0" y="258" font-size="14">retired by operating companies</text>
+<path d="M424 152Q424 286 364 286H250" stroke="#d9597c" stroke-width="4" fill="none"/><path d="M240 286l11 -7v14z" fill="#d9597c"/>
+<text x="0" y="291" font-size="14" class="m">−$202bn others, net</text>
+<!-- junction -->
+<rect x="394" y="80" width="42" height="80" fill="#17354d" stroke="#7fb4dc" stroke-width="2"/>
+<path d="M415 92v56M401 120h28" stroke="#7fb4dc" stroke-width="2"/>
+<!-- net pipe 65px splits: known slice (solid) and broken -->
+<path d="M436 120H520" stroke="#2f7fc0" stroke-width="65" fill="none"/>
+<path class="flow" d="M436 104H520M446 120H520M436 136H520" stroke="#b9dbf5" stroke-width="2.4" fill="none" opacity=".75"/>
+<text x="442" y="74" font-size="14">Net +$3,243bn</text>
+<!-- solid branch to the 6.9% slice -->
+<path d="M500 152Q500 336 572 336H752" stroke="#2f7fc0" stroke-width="13" fill="none"/>
+<path class="flow" d="M500 160Q500 336 572 336H748" stroke="#b9dbf5" stroke-width="2.2" fill="none" opacity=".8"/>
+<text x="740" y="322" text-anchor="end" font-size="13.5" class="m">New shares, by accounting</text>
+<!-- broken main -->
+<path d="M519 87H562L554 99L568 109L553 121L567 132L555 143L563 153H519Z" fill="#2f7fc0"/>
+<path d="M660 87H750V153H657L665 142L652 131L667 119L653 108L664 98Z" fill="none" stroke="#7fb4dc" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="610" y="130" text-anchor="middle" font-size="34" class="big">?</text>
+<text x="610" y="180" text-anchor="middle" font-size="14.5" font-weight="600">The missing link</text>
+<text x="610" y="199" text-anchor="middle" font-size="13.5" class="m">price move per dollar of buying</text>
+<g stroke="#d9597c" stroke-width="2" fill="none"><path d="M541 226l18 14v-14l-18 14zM581 226l18 14v-14l-18 14zM621 226l18 14v-14l-18 14zM661 226l18 14v-14l-18 14z"/><path d="M550 226v-7M590 226v-7M630 226v-7M670 226v-7M544 219h12M584 219h12M624 219h12M664 219h12"/></g>
+<text x="610" y="262" text-anchor="middle" font-size="13.5" class="m">four designs tried, four closed</text>
+<!-- value stack 280px: 93.1 / 6.9 -->
+<rect x="752" y="62" width="112" height="261" fill="#36566e"/><rect x="752" y="325" width="112" height="19" fill="#2f7fc0"/>
+<text x="808" y="50" text-anchor="middle" font-size="22" class="big">+$46.9trn</text>
+<text x="808" y="186" text-anchor="middle" font-size="22" class="big">93.1%</text><text x="808" y="207" text-anchor="middle" font-size="13.5">mostly repricing</text>
+<text x="874" y="339" font-size="14" font-weight="600">6.9%</text>
+<!-- S&P stack 280px: 82.3 / 17.7 -->
+<rect x="972" y="62" width="112" height="50" fill="#d9597c"/><rect x="972" y="114" width="112" height="230" fill="#c08a24"/>
+<text x="1028" y="50" text-anchor="middle" font-size="22" class="big">×3.6</text>
+<text x="1028" y="93" text-anchor="middle" font-size="18" class="big">18%</text><text x="1094" y="92" font-size="13.5">multiple</text>
+<text x="1028" y="236" text-anchor="middle" font-size="22" class="big">82%</text><text x="1094" y="235" font-size="13.5">earnings</text>
+<text x="972" y="364" font-size="13" class="m">log shares, to June 2026</text><text x="752" y="364" font-size="13" class="m">Fed accounts, Z.1</text>
+</svg></div>
+<p class="disc">3 December 2026. Researched and written by AI models (Claude, Grok, Gemini) under one person's direction, on free public data. Personal opinion, unconnected to any employer, and not investment advice. Errors are expected: 158 corrections are <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">on the register</a>. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/DISCLAIMER.md">Full disclaimer</a></p>
+</div></header>
+<nav class="toc" aria-label="Sections"><div class="wrap"><a href="#answer">The answer</a><a href="#selloff">Latest test</a><a href="#prices">Prices</a><a href="#supply">Supply</a><a href="#money">Money</a><a href="#rates">Rates</a><a href="#link">Missing link</a><a href="#claims">Claims</a><a href="#macro">Currencies and commodities</a><a href="#timeline">Timeline</a><a href="#method">Method</a></div></nav>
+<main class="wrap">
+<section id="answer">
+<div class="head"><span class="n">§01</span><div>
+<h2>Earnings did the work. The “issuance boom” was a wrapper. Cause is not measured.</h2>
+<p>The argument in four parts. The full version, with its caveats, is in the fold below.</p></div></div>
+<div class="ins">
+<div class="four">
+<div><h3>Why prices rose</h3><p>Mostly because earnings rose, and most of that earnings growth is real profit, not buybacks shrinking the share count.</p></div>
+<div><h3>Where the money came from</h3><p>The line the Federal Reserve's accounts show as equity “issuance” is mostly ETF share creation. US operating companies retired equity, on net, over 2024–26.</p></div>
+<div><h3>The join between the two</h3><p>How much a dollar of buying moves a price cannot be measured on free data. Four attempts failed, each for a stated reason (§06).</p></div>
+<div><h3>Beyond equities</h3><p>Government bonds are covered as first passes, currencies and commodities as a first map and five tests. They show what moved together and who held the new supply. None of it shows cause.</p></div>
+</div>
+<details class="ev-fold"><summary>The argument in full<span>five paragraphs, how to read the grades, and who wrote this</span></summary>
+<div class="fold">
+<p><strong>Prices rose mostly because earnings rose</strong>, and most of that earnings growth is real profit, not buybacks shrinking the share count. The multiple held up because <em>the earnings yield (earnings divided by price) ended the window close to where it began while real yields rose</em> about a third of a point. Inside the window the earnings yield fell about 0.6 point in 2024 and regained most of that in the first half of 2026. Calling that a “compressing risk premium” adds less than it seems. The premium is defined as the earnings yield minus the real yield, so most of its fall is the same rate rise, restated. In 2024 the multiple's expansion came as drift, not on scheduled news.</p>
   <p><strong>On the money side, the main finding is a measurement result, not an economic one.</strong> The line everyone reads as "equity issuance" in the Federal Reserve's accounts is mostly <em>ETF share creation</em> (an ETF, or exchange-traded fund, is a fund whose own shares trade on an exchange). Strip that wrapper out and US operating companies (non-financial firms) <strong>retired</strong> equity over 2024–26. The money arriving met a <em>shrinking</em> float of company stock (the float is the stock available to trade).</p>
   <p><strong>Across the channels the goal names, the verdict is mostly negative.</strong> For two of the six large banks (JPMorgan and Goldman Sachs) a history exists: their combined re-pledged share of collateral rose 1.5 points in 2021–23 and 2.6 points in 2023–25, both within the range of their two-year changes in 2011–19. For all six banks, the one dated step in collateral stock came in the first half of 2026, after most of the rise, and the six-bank share before 2025 is not measured. In 2024, new shadow money was about a tenth of households' purchases of equities, after netting out cash that simply moved from the Fed to dealers. Over the whole window it stays in the picture as a ceiling. The AI build-out is funded mostly from operating cash flow. The real financing innovation is off balance sheet, in lease commitments. The AI debt that does exist sits in a corporate bond market held mainly by long money (insurers, pensions, bond funds and overseas holders). The AI names are not a separate line in Z.1 (the Fed's quarterly financial accounts), and free data count only two holder groups for them. A name search finds money-market funds holding about $3.4bn under AI names, mostly as repo collateral (repo is short-term borrowing against securities); that figure is a floor. The IPO boom is between half and two-thirds a single deal, depending on which total is used (§04).</p>
   <p><strong>Government bonds are now covered, as first passes.</strong> Since end-2023 the 10-year yield rose 113bp in the US, 156bp in Germany and 243bp in Japan (a basis point, bp, is a hundredth of a percentage point). In the US almost all of it was real yields (yields after inflation, read from inflation-protected bonds). In Japan inflation compensation did between a third and two-fifths. In Germany the rise was real in 2024–25: one inflation-linked bond's breakeven fell, though part of that may be a liquidity premium (the breakeven is the inflation rate implied by the gap between ordinary and inflation-linked yields). In 2026, German market breakevens did about half or more. The Japanese public's rate risk in Japanese government bonds (JGBs) grew 11–25%, depending on the measure and the start date. In all three markets the central bank shrank its holdings while others absorbed new supply. Which investors did so differs by market. Whether that supply moved yields is not measured (§05).</p>
   <p><strong>What we cannot say is how much of the price move the money caused.</strong> Four designs to measure that have failed on free data, each for a different, stated reason (§06).</p>
-  <div class="call ok">
+  <div class="call">
     <span class="tag">What this page is, and how to read it</span>
     <p>This page is the project's authoritative overview (ruling of 14 October 2026). The evidence behind each claim, with its grade, the findings note that owns it and its caveats, is in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md"><span class="num">2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md</span></a> and the notes it names. Where that note and this page differ, one of them is wrong and is corrected. Claims that failed are kept, not deleted, in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>; most sections end with the correction numbers (C-NNN) and notes behind it. The page's source is <span class="num">docs/index.html</span> in the <a href="https://github.com/closeofbusiness/market-plumbing">public repository</a>, and the project's checks scan it against the corrections ban list on every run.</p>
     <p>The grading rule is the principal's ruling of 22 September. <em>“Nothing here is certain if not clearly mathematically proven, thus everything needs to be looked at as potential hypothesis that needs testing.”</em> So every claim carries one of four grades, and the default is the weakest. <strong>Identity</strong>: true by construction, and therefore not evidence; a sum that cannot fail proves nothing. <strong>Measured</strong>: observed on a stated universe with a stated denominator. <strong>Bounded</strong>: a ceiling or a floor, never quoted as an estimate. <strong>Hypothesis</strong>: untested, or tested and survived; survival is not proof. The ledger in §08 carries these grades.</p>
     <p>AI models wrote this page for the principal, the person who directs the project, sets its question and rules on what counts as evidence: Claude (Anthropic) and Grok (xAI) as peers, with Gemini (Google) consulted for reading and online research. <strong>It is that person's personal opinion and has nothing to do with their employer.</strong> It is not advice, and errors are expected. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/DISCLAIMER.md">Full disclaimer</a>.</p>
   </div>
   <p class="dep"><b>Sources and corrections:</b> C-151 (the earnings yield's path inside the window); C-102 (the premium is the rate rise restated); C-118 and C-152 (shadow money, collateral re-use); C-139 and C-138 (who holds the AI debt; the money-fund floor); C-128 (who absorbed bond supply). The rates work is first passes reviewed from outside; the 8 October additions (Germany 2024–25, Japan's duration supply) were reviewed on 11 October, and the German split stood. Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">02 — what drove prices</span>
-    <h2>Earnings did most of the work, and most of it is real profit</h2>
-    <p class="lede">Two decompositions, each reproduced from source data: where the value sits, and what the earnings part is made of.</p>
+<section id="selloff">
+<div class="head"><span class="n"></span><div>
+<h2>Latest test: hedge funds cut Nasdaq futures in the November sell-off and added S&amp;P 500 futures</h2>
+<p>US stocks fell for seven sessions to 20 November 2026, when the S&amp;P 500 lost 3.7% and the VIX closed at 35.9. The predictions below were written down and published before the futures positions came out.</p></div></div>
+<div class="two">
+<figure data-chart="sellndx">
+<p class="ct">Nasdaq-100 futures: leveraged funds were the sellers</p>
+<p class="cs">Change in net contracts by trader class, 10 to 24 November 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/selloff_positioning/results.csv">data/selloff_positioning/results.csv</a>.</noscript></div>
+<figcaption>Leveraged funds is the CFTC’s class for hedge funds and similar traders. Their cut ranks in the lowest 5% of two-week changes since 2018. Source: CFTC, Traders in Financial Futures. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/selloff_positioning/results.csv">Data</a></figcaption>
+</figure>
+<figure data-chart="sellspx">
+<p class="ct">S&amp;P 500 futures: leveraged funds bought, dealers sold</p>
+<p class="cs">Change in net contracts by trader class, 10 to 24 November 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/selloff_positioning/results.csv">data/selloff_positioning/results.csv</a>.</noscript></div>
+<figcaption>Dealers usually take the other side of clients’ trades, so this does not show that they wanted to sell. Source: CFTC, Traders in Financial Futures. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/selloff_positioning/results.csv">Data</a></figcaption>
+</figure>
+</div>
+<div class="ins">
+<div class="tablewrap"><table>
+<thead><tr><th>Prediction, written 24 November</th><th>Odds given</th><th>Result</th><th>What happened</th></tr></thead><tbody>
+<tr><td>Leveraged funds cut Nasdaq-100 futures</td><td class="n">45%</td><td><span class="pill ok">Right</span></td><td>−22,904 contracts, 5th percentile since 2018</td></tr>
+<tr><td>Asset managers held S&amp;P 500 futures better than leveraged funds</td><td class="n">55%</td><td><span class="pill dead">Wrong</span></td><td>+2,420 contracts against +70,623</td></tr>
+<tr><td>Leveraged funds cut S&amp;P 500 futures</td><td class="n">50%</td><td><span class="pill open">Inconclusive</span></td><td>They ended up having bought. A position sold and rebuilt inside the window would look the same</td></tr>
+<tr><td>The yen does not strengthen unusually</td><td class="n">60%</td><td><span class="pill open">Inconclusive</span></td><td>The yen was 0.2% weaker, an ordinary move. The rule allowed this line to be wrong but never right, a flaw in the design</td></tr>
+</tbody></table></div>
+<p>These are four of the lines scored on the full two weeks. All of them, including the first-week scores, the Treasury and VIX positions, and what futures cannot show, are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-12-03-Selloff-Positioning-Primary-Score.md">the scoring note</a>; the rules are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-11-24-Selloff-Positioning-Preregistration.md">the pre-registration</a>. Futures cover neither cash shares, ETFs nor options, and nothing here shows why prices fell.</p>
+</div>
+</section>
+<section id="prices">
+<div class="head"><span class="n">§02</span><div>
+<h2>Earnings per share nearly tripled. The multiple rose by a quarter.</h2>
+<p>Two decompositions, each reproduced from source data: where the value sits, and what the earnings part is made of.</p></div></div>
+<figure data-chart="spx">
+<p class="ct">The index followed earnings, with a large detour through the multiple</p>
+<p class="cs">S&amp;P 500 price, earnings per share and price/earnings ratio, December 2014 = 100, log scale, monthly to June 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-09-12-P2c-monthly_series.csv">_research/2026-09-12-P2c-monthly_series.csv</a>.</noscript></div>
+<figcaption>Price is earnings times the multiple, so this split is arithmetic, not cause. On a log scale equal distances are equal percentage moves. Source: Robert Shiller, monthly data. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-09-12-P2c-monthly_series.csv">Data</a></figcaption>
+</figure>
+<div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>how much is buybacks, what the risk premium did, and the $46.9trn accounting split</span></summary>
+<div class="fold">
+<div class="col">
+    
   </div>
 
-  <figure>
+  <figure class="hand">
     <svg viewBox="0 0 860 392" role="img" aria-label="An accounting decomposition of the 2024 to 2026 rise in the value of US corporate equity held. The forty-six point nine trillion dollar increase splits into three point two trillion of net new equity, 6.9 percent, which is mostly ETF share creation, and forty-three point seven trillion of revaluation, 93.1 percent. Next to this, drawn from other data (the S&amp;P 500 index, over other periods, not the Fed's Z.1 accounts): earnings growth, 71 to 82 percent of the index's gain since 2015, and a multiple change of plus 0.87 price-earnings points from December 2023 to June 2026, which splits, by construction, into a real-rate leg of minus 2.14 points and a premium leg of plus 3.01 points — most of the premium leg being the same rate rise, restated. A dashed arrow from net new equity to the multiple asks whether buying moves the multiple, marked closed on free data.">
       <defs>
         <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker>
         <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--ok)"/></marker>
         <marker id="arq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--open)"/></marker>
       </defs>
-      <text x="14" y="14" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.4" fill="currentColor" opacity=".6">IDENTITIES — Z.1 2024:Q1–2026:Q2; OTHER WINDOWS AS MARKED. WHERE VALUE SITS, NOT WHY.</text>
+      <text x="14" y="14" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.4" fill="currentColor" opacity=".6">IDENTITIES — Z.1 2024:Q1–2026:Q2; OTHER WINDOWS AS MARKED. WHERE VALUE SITS, NOT WHY.</text>
       <rect x="14" y="132" width="152" height="66" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <text x="90" y="156" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Change in equity value</text>
-      <text x="90" y="176" text-anchor="middle" font-size="13" font-family="IBM Plex Mono, monospace" fill="currentColor">+$46.9trn</text>
+      <text x="90" y="176" text-anchor="middle" font-size="13" font-family="IBM Plex Sans, sans-serif" fill="currentColor">+$46.9trn</text>
       <polyline points="166,165 192,165 192,92 216,92" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ar)"/>
       <polyline points="166,165 192,165 192,256 216,256" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ar)"/>
       <rect x="218" y="62" width="150" height="62" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <text x="293" y="84" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Not transactions — 93.1%</text>
-      <text x="293" y="101" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="currentColor">+$43.7trn</text>
+      <text x="293" y="101" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="currentColor">+$43.7trn</text>
       <text x="293" y="116" text-anchor="middle" font-size="10" fill="currentColor" opacity=".65">mostly repricing; plus reclassifications</text>
       <rect x="218" y="226" width="150" height="62" rx="2" fill="none" stroke="var(--open)" stroke-width="1.6"/>
       <text x="293" y="248" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--open)">Net new equity — 6.9%</text>
-      <text x="293" y="265" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="var(--open)">+$3.2trn</text>
+      <text x="293" y="265" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">+$3.2trn</text>
       <text x="293" y="280" text-anchor="middle" font-size="10" fill="var(--open)" opacity=".85">mostly ETF share creation</text>
       <polyline points="368,92 392,92 392,44 416,44" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ar)"/>
       <polyline points="368,92 392,92 392,140 416,140" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ar)"/>
       <rect x="418" y="16" width="170" height="56" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <text x="503" y="40" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Earnings growth</text>
-      <text x="503" y="57" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".7">71–82% of gain since 2015</text>
+      <text x="503" y="57" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".7">71–82% of gain since 2015</text>
       <rect x="418" y="112" width="170" height="56" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <text x="503" y="136" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Multiple change</text>
-      <text x="503" y="153" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".7">+0.87 P/E, Dec 23–Jun 26</text>
+      <text x="503" y="153" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".7">+0.87 P/E, Dec 23–Jun 26</text>
       <polyline points="588,140 612,140 612,84 636,84" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ar)"/>
       <polyline points="588,140 612,140 612,196 636,196" fill="none" stroke="var(--ok)" stroke-width="1.6" marker-end="url(#arg)"/>
       <rect x="638" y="56" width="190" height="56" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <text x="733" y="80" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Real-rate leg</text>
-      <text x="733" y="97" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="currentColor">−2.14 P/E pts</text>
+      <text x="733" y="97" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="currentColor">−2.14 P/E pts</text>
       <rect x="638" y="168" width="190" height="56" rx="2" fill="var(--ok-wash)" stroke="var(--ok)" stroke-width="1.8"/>
       <text x="733" y="192" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor">Premium leg</text>
-      <text x="733" y="209" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="var(--ok)">+3.01 P/E pts</text>
+      <text x="733" y="209" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="var(--ok)">+3.01 P/E pts</text>
       <path d="M 368,250 C 452,250 448,212 486,176" fill="none" stroke="var(--open)" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arq)"/>
       <text x="396" y="228" font-size="11.5" font-weight="600" fill="var(--open)">does buying move the multiple?</text>
-      <text x="396" y="244" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="var(--open)">CLOSED ON FREE DATA — see §06</text>
+      <text x="396" y="244" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">CLOSED ON FREE DATA — see §06</text>
       <line x1="14" y1="316" x2="846" y2="316" stroke="currentColor" stroke-width="1" opacity=".25"/>
       <text x="14" y="338" font-size="11.5" font-weight="600" fill="currentColor">The 93/7 split is not a verdict on whether money matters.</text>
       <text x="14" y="356" font-size="11" fill="currentColor" opacity=".75">In an inelastic market a small net flow can move prices a lot — so 6.9% neither shows that flows are unimportant nor measures how important they are.</text>
-      <text x="14" y="376" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".55">Z.1 2026Q2 ($123.7trn HELD, not listed cap) · an identity · 71% of the premium leg is the rate rise (C-102)</text>
+      <text x="14" y="376" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".55">Z.1 2026Q2 ($123.7trn HELD, not listed cap) · an identity · 71% of the premium leg is the rate rise (C-102)</text>
     </svg>
     <figcaption><b>Where the value sits, and only that.</b> Of the <span class="num">$46.9trn</span> rise in US corporate equity held, <span class="num">$3.2trn</span> (6.9%) is shares that did not exist before, and most of those are ETF shares. The other <span class="num">$43.7trn</span> (93.1%) is not transactions: mostly existing shares repricing, plus the Fed's reclassifications. The stock is the $123.7trn held in the Fed's accounts, not listed market value. The identity says nothing about <em>why</em>. Reading "flows are only 7%" as "flows do not matter" is one error. Multiplying the 7% by a borrowed multiplier (a figure for how far a dollar of net buying moves prices) to explain the 93% is the opposite one. Both divide by an equilibrium quantity, not the demand shift a multiplier is defined on. The rate/premium split is Shapley arithmetic (a standard rule for sharing a change between two inputs), which sums by construction: an identity. An outside attack that reproduced it exactly re-ran arithmetic that cannot fail. Its two legs are near-identical rescalings of one quantity, and 71% of the “premium” leg is the rate rise restated.</figcaption>
   </figure>
 
-  <figure>
+  <figure class="hand">
     <svg viewBox="0 0 860 262" role="img" aria-label="Shares of the S&amp;P 500 price gain since 2015, shown as ranges. Profit plus index composition is at least 69 to 75 percent. Per-share accretion from shrinking share counts, which is buybacks, is at most 7 to 13 percent — a ceiling, because survivorship pushes every weighting up. Multiple expansion is about 18 percent. The two hatched bands are one uncertainty seen from both sides, because profit and accretion together always make 82.3 percent.">
       <defs>
         <pattern id="hOk" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--ok-wash)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--ok)" stroke-width="2.2"/></pattern>
         <pattern id="hOpen" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--open-wash)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--open)" stroke-width="2.2"/></pattern>
       </defs>
-      <text x="14" y="16" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.4" fill="currentColor" opacity=".6">SHARE OF THE S&amp;P 500 PRICE GAIN SINCE 2015 — Δlog, SHILLER PRICE ×3.63 · BUYBACKS ARE A CEILING</text>
+      <text x="14" y="16" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.4" fill="currentColor" opacity=".6">SHARE OF THE S&amp;P 500 PRICE GAIN SINCE 2015 — Δlog, SHILLER PRICE ×3.63 · BUYBACKS ARE A CEILING</text>
       <line x1="250" y1="40" x2="250" y2="192" stroke="currentColor" stroke-width="1" opacity=".35"/>
       <line x1="395" y1="40" x2="395" y2="192" stroke="currentColor" stroke-width="1" opacity=".12"/>
       <line x1="540" y1="40" x2="540" y2="192" stroke="currentColor" stroke-width="1" opacity=".12"/>
@@ -291,21 +224,21 @@
       <text x="236" y="75" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">Profit + index composition</text>
       <rect x="250" y="56" width="400" height="28" fill="var(--ok)" opacity=".85"/>
       <rect x="650" y="56" width="35" height="28" fill="url(#hOk)" stroke="var(--ok)" stroke-width="1"/>
-      <text x="695" y="75" font-size="13" font-family="IBM Plex Mono, monospace" font-weight="500" fill="var(--ok)">≥ 69–75%</text>
+      <text x="695" y="75" font-size="13" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="var(--ok)">≥ 69–75%</text>
       <text x="236" y="123" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">Buybacks — fewer shares</text>
       <rect x="250" y="104" width="41" height="28" fill="var(--open)" opacity=".85"/>
       <rect x="291" y="104" width="34" height="28" fill="url(#hOpen)" stroke="var(--open)" stroke-width="1"/>
-      <text x="335" y="123" font-size="13" font-family="IBM Plex Mono, monospace" font-weight="500" fill="var(--open)">≤ 7–13%</text>
+      <text x="335" y="123" font-size="13" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="var(--open)">≤ 7–13%</text>
       <text x="236" y="171" text-anchor="end" font-size="12.5" font-weight="600" fill="currentColor">Multiple expansion</text>
       <rect x="250" y="152" width="103" height="28" fill="currentColor" opacity=".45"/>
-      <text x="363" y="171" font-size="13" font-family="IBM Plex Mono, monospace" font-weight="500" fill="currentColor">~18%</text>
-      <text x="250" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">0</text>
-      <text x="395" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">25%</text>
-      <text x="540" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">50%</text>
-      <text x="685" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">75%</text>
-      <text x="830" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">100%</text>
+      <text x="363" y="171" font-size="13" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="currentColor">~18%</text>
+      <text x="250" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">0</text>
+      <text x="395" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">25%</text>
+      <text x="540" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">50%</text>
+      <text x="685" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">75%</text>
+      <text x="830" y="208" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">100%</text>
       <text x="14" y="234" font-size="11" fill="currentColor" opacity=".8">Hatched = the band. The two hatched zones are one uncertainty seen from both sides: profit and buybacks always sum to 82.3%.</text>
-      <text x="14" y="252" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".55">Accretion 7.1% (equal-wt) → 13.4% (2015-mcap); survivorship pushes all up, so a ceiling. Profit is a residual. C-101.</text>
+      <text x="14" y="252" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".55">Accretion 7.1% (equal-wt) → 13.4% (2015-mcap); survivorship pushes all up, so a ceiling. Profit is a residual. C-101.</text>
     </svg>
     <figcaption><b>Part of the price side's "earnings" is the money side's buybacks: at most roughly a tenth to a sixth of the earnings part, which is 7–13% of the whole price gain since 2015. Most of it is real profit.</b> The split uses company-by-company diluted share counts from SEC filings, not the Fed's aggregate. The aggregate nets public buybacks against private issuance and would falsely show almost none. The method was checked by re-deriving Apple independently: both endpoints match exactly. Read it as a ceiling, not a range. The four weightings are method choices, not a confidence interval, and survivorship pushes every one of them up, because today's index members are, by construction, the firms that bought back.</figcaption>
   </figure>
@@ -318,56 +251,67 @@
     <p><strong>What did not resolve:</strong> whether the compression was cheaper risk or better growth expectations. A survey measure does not settle it: the forecasters' survey premium fell on its <em>bond</em> leg while their expected stock return rose. Netting growth out with Damodaran’s model leaves 36–60% of our 49bp unexplained by growth, depending on which of two defensible rate bases is used. His model takes analysts’ growth forecasts for the next five years and then sets long-run growth equal to the 10-year Treasury yield, so it nets out only revisions to near-term growth, not to long-run growth. The two ends come from the two rate bases. The 36% end is not a floor. On the growth sensitivity seen in a 2015–19 control window, growth could account for all of the 49bp. That rests on two windows and is not a finding.</p>
     <p class="dep"><b>Sources and corrections:</b> C-119 (the Fed's reclassifications); C-080 (the two misreadings of the 7%); C-102 (the rate/premium split, and 71% of the premium leg); C-101 (the buyback ceiling); C-082 (the survey's risk–growth split is withdrawn); the CFO Survey comparison: <a href="https://github.com/closeofbusiness/market-plumbing/tree/main/data/cfo_equity_expectations">data/cfo_equity_expectations</a>; C-104 (36–60%); C-153 (36% is not a floor). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">03 — the supply side</span>
-    <h2>What looked like a supply boom was a wrapper</h2>
-    <p class="lede">The amount of equity is not fixed. What grew was the fund layer on top of company stock, not company stock itself.</p>
-    <div class="call dead">
+<section id="supply">
+<div class="head"><span class="n">§03</span><div>
+<h2>What looked like a supply boom was a wrapper</h2>
+<p>The amount of equity is not fixed. What grew was the fund layer on top of company stock, not company stock itself.</p></div></div>
+<figure data-chart="issue">
+<p class="ct">Funds kept issuing shares while companies, until 2026, kept retiring them</p>
+<p class="cs">Net equity issued per quarter, $bn, 2015 to mid-2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv">data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv</a>.</noscript></div>
+<figcaption>The Fed counts ETF shares as corporate equity, though some ETFs hold bonds. From 2024 to mid-2026 ETFs created $3,604bn and operating companies retired $541bn. Companies turned to net issuing in the first half of 2026, partly through private placements that never trade. Source: Federal Reserve, Financial Accounts (Z.1), 2026:Q2. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv">Data</a></figcaption>
+</figure>
+<div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>gross buybacks against issuance, and two Fed series that disagree</span></summary>
+<div class="fold">
+<div class="col">
+    
+    <div class="call">
       <span class="tag">The Fed counts ETF shares as equity issuance</span>
       <p>The Federal Reserve's "corporate equities" instrument <strong>counts ETF shares as equity issuance</strong>. ETFs are a wrapper layer above company stock, and some of that layer is backed by <em>bonds</em>. Classified properly, 2024:Q1–2026:Q2 reads: ETF share creation <span class="num">+$3,603.8bn</span> and <strong>operating companies (non-financial corporates) <span class="num">−$540.7bn</span></strong>. The ETF figure matches the Investment Company Institute’s own census to under $0.1bn in both years. The Fed’s ETF table appears to be built on that census, so the match shows the figure was carried over correctly. It does not show that a second source agrees. “Issuance net of the wrapper”, −$360.7bn, is a derived blend that also nets in foreign issuers, so it understates the operating-company retirement by about a third. The Fed’s issuer lines summing to the total is how its table is built, not a check. The bars below are real, but they measure the growth of the fund layer.</p>
     </div>
   </div>
 
-  <figure>
+  <figure class="hand">
     <svg viewBox="0 0 860 356" role="img" aria-label="Net new equity per year in billions of dollars, against ETF net purchases and non-financial corporate net flows. Net new equity, mostly ETF share creation, was 33.5 billion in 2023, 905 in 2024, 1164 in 2025 and 1174 in the first half of 2026. ETF net purchases were 400, 840, 958 and 662. Non-financial corporations retired 603, 397 and 348 billion on net in 2023 to 2025, then turned to net issuing 205 billion in the first half of 2026.">
-      <text x="14" y="14" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.4" fill="currentColor" opacity=".6">$bn, Z.1 F51.1.t NET FLOWS — THE FUND LAYER vs ETF ABSORPTION</text>
+      <text x="14" y="14" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.4" fill="currentColor" opacity=".6">$bn, Z.1 F51.1.t NET FLOWS — THE FUND LAYER vs ETF ABSORPTION</text>
       <line x1="58" y1="188" x2="836" y2="188" stroke="currentColor" stroke-width="1.2"/>
-      <text x="50" y="192" text-anchor="end" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">0</text>
+      <text x="50" y="192" text-anchor="end" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">0</text>
       <line x1="58" y1="61" x2="836" y2="61" stroke="currentColor" stroke-width="1" opacity=".18"/>
-      <text x="50" y="65" text-anchor="end" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">1000</text>
+      <text x="50" y="65" text-anchor="end" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">1000</text>
       <line x1="58" y1="252" x2="836" y2="252" stroke="currentColor" stroke-width="1" opacity=".18"/>
-      <text x="50" y="256" text-anchor="end" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">−500</text>
+      <text x="50" y="256" text-anchor="end" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">−500</text>
       <rect x="92" y="184" width="40" height="4" fill="var(--open)"/>
       <rect x="136" y="137" width="40" height="51" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <rect x="180" y="188" width="40" height="76" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.2"/>
       <text x="156" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">2023</text>
-      <text x="112" y="178" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--open)">34</text>
+      <text x="112" y="178" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">34</text>
       <rect x="272" y="74" width="40" height="114" fill="var(--open)"/>
       <rect x="316" y="82" width="40" height="106" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <rect x="360" y="188" width="40" height="50" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.2"/>
       <text x="336" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">2024</text>
-      <text x="292" y="67" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--open)">905</text>
+      <text x="292" y="67" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">905</text>
       <rect x="452" y="41" width="40" height="147" fill="var(--open)"/>
       <rect x="496" y="67" width="40" height="121" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <rect x="540" y="188" width="40" height="44" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.2"/>
       <text x="516" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">2025</text>
-      <text x="472" y="34" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--open)">1164</text>
+      <text x="472" y="34" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">1164</text>
       <rect x="632" y="40" width="40" height="148" fill="var(--open)"/>
       <rect x="676" y="104" width="40" height="84" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <rect x="720" y="162" width="40" height="26" fill="var(--ok-wash)" stroke="var(--ok)" stroke-width="1.4"/>
       <text x="696" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">2026 H1</text>
-      <text x="652" y="33" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--open)">1174</text>
-      <text x="740" y="155" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--ok)">+205</text>
+      <text x="652" y="33" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--open)">1174</text>
+      <text x="740" y="155" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--ok)">+205</text>
       <rect x="92" y="306" width="13" height="11" fill="var(--open)"/>
       <text x="112" y="316" font-size="11" fill="currentColor">Net new equity — mostly ETF shares</text>
       <rect x="330" y="306" width="13" height="11" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <text x="350" y="316" font-size="11" fill="currentColor">Bought by ETFs</text>
       <rect x="486" y="306" width="13" height="11" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.2"/>
       <text x="506" y="316" font-size="11" fill="currentColor">NFC net retirement (below 0) → net issuing</text>
-      <text x="14" y="344" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".55">2026 H1 = Q1 + Q2. Ratios against the 2023 bar are unstable because its denominator is near zero — read the levels.</text>
+      <text x="14" y="344" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".55">2026 H1 = Q1 + Q2. Ratios against the 2023 bar are unstable because its denominator is near zero — read the levels.</text>
     </svg>
     <figcaption><b>Read the blue bars as the fund layer, not company equity.</b> Non-financial corporates retired about $350bn to $600bn on net in each year from 2023 to 2025; the next note splits that net into its gross flows. In the first half of 2026 they turned to net issuing. Only about 9% of 2026:Q1's gross issuance was public offerings; the rest was venture, private equity and private placements, which never become listed float. In 2026:Q2, the largest gross quarter, public offerings were about 38% (the Fed’s Enhanced Financial Accounts, EFA, 18 Sep vintage).</figcaption>
   </figure>
@@ -381,13 +325,57 @@
     <p>Still unreconciled: two Fed series for non-financial net issuance differ by an offset that varies from year to year (<span class="num">+$45.4bn</span> against <span class="num">+$51.3bn</span> for 2026:Q1 on current vintages). By the Fed's own series definitions the gap is equity REITs' net share issuance, which one series counts and the other does not, plus a seasonal-adjustment term, because one series is seasonally adjusted and the other is not. Neither part is published on its own, so the gap is explained by definition but its size is not split. They must not be mixed in one table.</p>
     <p class="dep"><b>Sources and corrections:</b> C-081 and C-083 (ETF shares counted as issuance); C-148 (the ICI match is a carry-over); C-107 (the −$360.7bn blend); C-106 (issuer lines summing to the total); C-108 (the two legs are not on one basis; the decade comparison is withdrawn); C-133 (no single channel accounts for the net); C-130 (the unreconciled series). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">04 — every channel the goal names</span>
-    <h2>Where the money came from, channel by channel</h2>
-    <p class="lede">The goal names each channel. Most verdicts are negative, and each comes with its reason.</p>
+<section id="money">
+<div class="head"><span class="n">§04</span><div>
+<h2>The money was mostly already inside the system</h2>
+<p>Every channel that could have supplied new money, with its verdict. Most verdicts are negative, and each comes with its reason.</p></div></div>
+<div class="ins">
+<div class="tablewrap verdict"><table>
+<thead><tr><th>Channel</th><th>Verdict, 2024–26</th><th>The number behind it</th></tr></thead><tbody>
+<tr><td>Passive funds and ETFs</td><td><span class="pill ok">Dominant</span></td><td>ETFs bought $2.46trn of equity while mutual funds sold $2.01trn</td></tr>
+<tr><td>AI build-out</td><td><span class="pill open">Mostly self-funded</span></td><td>Five large spenders cover their capital spending by about $33bn together, down from $121bn a quarter earlier. Leases signed but not started: $1.12trn at June</td></tr>
+<tr><td>IPO boom</td><td><span class="pill ok">Measured on eight deals</span></td><td>About $112bn of new company money in 2026, two-thirds of it one deal, SpaceX</td></tr>
+<tr><td>New bank money</td><td><span class="pill open">Weak</span></td><td>A small positive association with equity buying. The stock of deposits is 6.3 times the purchases, so it bounds nothing</td></tr>
+<tr><td>Shadow banking</td><td><span class="pill open">Not in 2024; a ceiling after</span></td><td>The 2024 growth in private repo came out of the Fed's reverse-repo facility</td></tr>
+<tr><td>Collateral re-use</td><td><span class="pill open">Not shown to be the source</span></td><td>Re-pledged share at JPMorgan and Goldman Sachs up 2.6 points in 2023–25, inside its 2011–19 range</td></tr>
+</tbody></table></div>
+</div>
+<div class="two">
+<figure data-chart="rotate">
+<p class="ct">ETF buying was four-fifths offset by mutual-fund selling</p>
+<p class="cs">Net purchases of US equity, cumulative since the start of 2015, $trn</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv">data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv</a>.</noscript></div>
+<figcaption>The 82% offset is for 2024 to mid-2026. Whether it was the same money switching wrapper needs account-level data, and none is free. Source: Federal Reserve, Financial Accounts (Z.1). <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/z1_equity_netbuyers/netbuyers_quarterly_2026Q2.csv">Data</a></figcaption>
+</figure>
+<figure data-chart="repo">
+<p class="ct">Cash left the Fed as private repo grew</p>
+<p class="cs">Fed overnight reverse repo and sponsored repo (FICC), $bn, weekly to 1 October 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/history/ficc_sponsored_total_bn.csv">data/history/ficc_sponsored_total_bn.csv</a>.</noscript></div>
+<figcaption>Sponsored repo counts lending and borrowing, so the two lines are not one-for-one. Source: New York Fed; DTCC (FICC). <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/history/ficc_sponsored_total_bn.csv">Data</a></figcaption>
+</figure>
+</div>
+<div class="two">
+<figure data-chart="ai">
+<p class="ct">Three of the five largest AI spenders still fund it from cash flow</p>
+<p class="cs">Operating cash flow minus capital spending, latest twelve months, $bn</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-11-07-Q3-Leases-And-Bonds-Score.md">_research/2026-11-07-Q3-Leases-And-Bonds-Score.md</a>.</noscript></div>
+<figcaption>In the September quarter alone only Microsoft did, among the four that report that quarter. All four came in below the forecasts published on 17 October. Source: company filings, to September 2026 (Oracle to August). <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-11-07-Q3-Leases-And-Bonds-Score.md">Data</a></figcaption>
+</figure>
+<figure data-chart="tff">
+<p class="ct">In Treasury futures, hedge funds are short what asset managers are long</p>
+<p class="cs">Net position in six Treasury futures contracts, face value, $bn, weekly to 17 November 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/cftc_tff/raw_tff_futonly_treasury.csv">data/cftc_tff/raw_tff_futonly_treasury.csv</a>.</noscript></div>
+<figcaption>Asset managers buy futures for duration; leveraged funds sell them, often against bonds they own. The class data do not show how much of it is that trade. Source: CFTC, Traders in Financial Futures. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/cftc_tff/raw_tff_futonly_treasury.csv">Data</a></figcaption>
+</figure>
+</div>
+<div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>every channel in detail, with firm-level cash flow, leases, bonds, banks and the IPO books</span></summary>
+<div class="fold">
+<div class="col">
+    
   </div>
   <div class="tablewrap">
     <table>
@@ -413,13 +401,38 @@
     <p>On these measures, the money that bought equities was mostly already inside the system: the deposit stock, and offsetting flows between fund types. It was mostly not newly created through shadow or collateral channels; shadow money stays in the picture as a ceiling. The deposit stock is 6.3 times the purchases, so it bounds nothing. The largest capital-spending programme in the market was funded mainly from profits and leases. That does not make those channels unimportant in general. It says nothing measured shows them growing before the price rise, or on the scale it would have needed. Whether the lease stack is the next source of fragility is a different question; its tests are dated in §10 (the third-quarter filings in November, Oracle's guarantee in December).</p>
     <p class="dep"><b>Sources and corrections:</b> C-111 (same money switching wrapper is not measurable); C-134 (the firm-level cash-flow counts); C-116 (the lease-to-guarantee ratio, like for like); C-139 (holders of the AI debt; the Beignet share); C-138 (the money-fund name search); C-115 and C-120 (bank exposure); C-089 (deposits bound nothing); C-085 (the 2024 reverse-repo handoff); C-118 (shadow money as a ceiling); C-130 (the wholesale-share plateau); C-152 and C-156 (collateral re-use; the two-bank history, <span class="num">data/collateral_reuse</span>, independently verified 30 Oct). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">05 — rates</span>
-    <h2>Government bonds: supply is shared, who took it differs by market, and no cause is shown</h2>
-    <p class="lede">Rates are in the goal's scope. Three first passes cover US Treasuries, Japanese government bonds and euro-area bonds, from end-2023 to late September 2026.</p>
+<section id="rates">
+<div class="head"><span class="n">§05</span><div>
+<h2>Yields rose in all three big bond markets as central banks stepped back</h2>
+<p>First passes on US Treasuries, Japanese government bonds and euro-area bonds, end-2023 to late September 2026. Whether supply moved yields is not measured.</p></div></div>
+<div class="two">
+<figure data-chart="g3">
+<p class="ct">In the US it was real yields; in Japan a third or more was inflation</p>
+<p class="cs">Rise in the 10-year yield since end-2023, basis points</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/r1_rates/decomp_10y.csv">data/r1_rates/decomp_10y.csv</a>.</noscript></div>
+<figcaption>The paler part of Japan’s bar is the range between two inflation-linked issues. In Germany the rise was mostly real in 2024–25, then about half or more inflation compensation in 2026. Source: US Treasury; Japan Ministry of Finance; Bundesbank. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/r1_rates/decomp_10y.csv">Data</a></figcaption>
+</figure>
+<figure data-chart="ust10">
+<p class="ct">The US real yield is at its highest since 2008</p>
+<p class="cs">US 10-year: real yield (TIPS) and breakeven inflation, %, monthly averages to September 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-09-12-P2c-monthly_series.csv">_research/2026-09-12-P2c-monthly_series.csv</a>.</noscript></div>
+<figcaption>The two parts add up to the ordinary 10-year yield. Source: FRED (DFII10, DGS10); the last month covers six trading days. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/_research/2026-09-12-P2c-monthly_series.csv">Data</a></figcaption>
+</figure>
+</div>
+<figure data-chart="swap">
+<p class="ct">Treasuries yield more than swaps at every maturity, most of all at 30 years</p>
+<p class="cs">Fixed rate on SOFR swaps minus the Treasury yield, basis points, weekly, October 2024 to 25 November 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/swap_tape/ledger_2026.csv">data/swap_tape/ledger_2026.csv</a>.</noscript></div>
+<figcaption>A negative number means the Treasury yields more than the swap. The gaps were widest between April and September 2025. The tape shows that they moved, not why. Source: DTCC public swap tape (derived statistics); US Treasury par curve. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/swap_tape/ledger_2026.csv">Data</a></figcaption>
+</figure>
+<div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>who took the supply in each market, duration absorbed by the public, and what models say about the term premium</span></summary>
+<div class="fold">
+<div class="col">
+    
   </div>
   <div class="tablewrap">
     <table>
@@ -444,98 +457,101 @@
     <p><strong>In the swap market, Treasuries yield more than swaps at every maturity measured, 2 to 30 years.</strong> On the public tape of US-reported swap trades (DTCC), the 10-year Treasury yielded 39bp more than the 10-year SOFR swap on 13 October, and the 30-year 65bp more. (SOFR is the overnight rate on repo backed by Treasuries; these swaps are priced on it.) The gaps were widest from April to September 2025: about 53–55bp at 10 years in monthly medians, and up to 88bp at 30 years (May). The Treasury's borrowing advisers put the 10-year at 53bp in July 2025. The gaps narrowed from October 2025 to January 2026 and widened again in February and March 2026, the 10-year back to its October 2025 level and the 30-year past it. They have narrowed since. On the same tape, 10-year inflation swaps sat 14bp above the 10-year Treasury breakeven on 13 October: a gap between two different instruments. These are measured from public trade reports, and say nothing about why they moved.</p>
     <p class="dep"><b>Sources and corrections:</b> each first pass was attacked from outside, and seven corrections came back, C-122 to C-128: C-122 (rate risk per face dollar), C-123 (the Fed's share), C-124 (the household row), C-125 (years five to ten), C-126 (Japan's breakevens), C-127 (Germany's breakevens), C-128 (who absorbed the supply). C-150 (the expected-rate path in the US surveys); R2b (registered funds); ST1 (swap spreads and inflation swaps). Japan's rate-risk range was reviewed from outside on 11 October. Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">06 — the join</span>
-    <h2>The bridge cannot be crossed on free data, and each attempt failed for a different reason</h2>
-    <p class="lede">Both halves rest on published data, though not every number on them is a measurement (§08 grades them). The join between them, how much a dollar of buying moves a price, is not recoverable on free data. We know exactly why, four times over.</p>
-  </div>
-  <figure>
+<section id="link">
+<div class="head"><span class="n">§06</span><div>
+<h2>The missing link: four designs, four different reasons they failed</h2>
+<p>Both halves rest on published data. The join between them, how much a dollar of buying moves a price, is not recoverable on free data. None of the four failed on the economics, so this does not show that money left prices alone.</p></div></div>
+<figure class="hand">
     <svg viewBox="0 0 860 470" role="img" aria-label="Two sides built from published data with a severed join, and four attempts to measure the join. The flow side shows net buyers by sector, operating-company net retirement of 540.7 billion dollars, and every goal channel scored. The price side shows earnings at 71 to 82 percent, buybacks inside earnings at most 7 to 13 percent, and a premium compression of about 49 basis points, most of which is the real-rate rise restated. Between them the multiplier M has no central value. Below, four routes: a sovereign-mandate instrument closed on data with a weak first stage on nine observations; a Russell index cutoff closed on data with a first stage F of about 2.6; dividend payment days closed on arithmetic, needing about 386 years of data at the multiplier it was sized on (M≈1.9), and fitting the 11.7 years free data provide only if M exceeds about 11, reached only by one column of Gabaix and Koijen's results, which they do not recommend (C-147); and a mega-firm passive test closed on resolution, able to see only 0.48 of the effect it hunted, with parity around 2048.">
       <defs>
         <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker>
       </defs>
-      <text x="24" y="30" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.4" fill="currentColor" opacity=".65">FLOW SIDE</text>
+      <text x="24" y="30" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.4" fill="currentColor" opacity=".65">FLOW SIDE</text>
       <rect x="14" y="40" width="270" height="164" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <rect x="34" y="54" width="230" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
       <text x="149" y="71" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Net buyers, by sector</text>
-      <text x="149" y="86" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">Z.1 identity — cannot fail</text>
+      <text x="149" y="86" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">Z.1 identity — cannot fail</text>
       <rect x="34" y="102" width="230" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
       <text x="149" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Operating companies (NFC)</text>
-      <text x="149" y="134" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">−$540.7bn, 2024–26</text>
+      <text x="149" y="134" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">−$540.7bn, 2024–26</text>
       <rect x="34" y="150" width="230" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
       <text x="149" y="167" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Every goal channel scored</text>
-      <text x="149" y="182" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">§04</text>
-      <text x="586" y="30" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.4" fill="currentColor" opacity=".65">PRICE SIDE</text>
+      <text x="149" y="182" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">§04</text>
+      <text x="586" y="30" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.4" fill="currentColor" opacity=".65">PRICE SIDE</text>
       <rect x="576" y="40" width="270" height="164" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/>
       <rect x="596" y="54" width="230" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
       <text x="711" y="71" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Earnings vs multiple</text>
-      <text x="711" y="86" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">71–82% is earnings (since 2015)</text>
+      <text x="711" y="86" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">71–82% is earnings (since 2015)</text>
       <rect x="596" y="102" width="230" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
       <text x="711" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Buybacks inside earnings</text>
-      <text x="711" y="134" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">≤ 7–13% of the gain</text>
+      <text x="711" y="134" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">≤ 7–13% of the gain</text>
       <rect x="596" y="150" width="230" height="40" rx="2" fill="var(--ok-wash)" stroke="var(--ok)" stroke-width="1.6"/>
       <text x="711" y="167" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ok)">Premium compression</text>
-      <text x="711" y="182" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">~49bp, mostly the rate rise</text>
+      <text x="711" y="182" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">~49bp, mostly the rate rise</text>
       <line x1="284" y1="122" x2="392" y2="122" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5" opacity=".5"/>
       <line x1="468" y1="122" x2="574" y2="122" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5" opacity=".5" marker-end="url(#ar2)"/>
       <rect x="392" y="98" width="76" height="48" rx="2" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.6"/>
       <text x="430" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dead)">M</text>
-      <text x="430" y="135" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="var(--dead)">multiplier</text>
+      <text x="430" y="135" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" fill="var(--dead)">multiplier</text>
       <line x1="398" y1="144" x2="462" y2="100" stroke="var(--dead)" stroke-width="2.2"/>
-      <text x="430" y="86" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" letter-spacing="1" fill="var(--dead)">NO CENTRAL VALUE</text>
-      <text x="430" y="166" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="var(--dead)">checked 1.5 to 11 · C-147</text>
+      <text x="430" y="86" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" letter-spacing="1" fill="var(--dead)">NO CENTRAL VALUE</text>
+      <text x="430" y="166" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="var(--dead)">checked 1.5 to 11 · C-147</text>
       <line x1="14" y1="222" x2="846" y2="222" stroke="currentColor" stroke-width="1" opacity=".25"/>
       <text x="14" y="246" font-size="11.5" font-weight="600" fill="currentColor">Four ways we tried to measure M on free data</text>
       <rect x="14" y="260" width="196" height="132" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <text x="26" y="282" font-size="12" font-weight="600" fill="currentColor">Sovereign-mandate IV</text>
-      <text x="26" y="298" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">B5 — GPIF, Norges Bank</text>
+      <text x="26" y="298" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">B5 — GPIF, Norges Bank</text>
       <rect x="26" y="308" width="52" height="18" rx="2" fill="var(--open-wash)"/>
-      <text x="52" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" letter-spacing=".8" fill="var(--open)">DATA</text>
+      <text x="52" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" letter-spacing=".8" fill="var(--open)">DATA</text>
       <text x="26" y="348" font-size="11" fill="currentColor">first stage weak, n = 9</text>
       <text x="26" y="366" font-size="11" fill="currentColor" opacity=".7">monthly triggers unobservable</text>
       <rect x="226" y="260" width="196" height="132" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <text x="238" y="282" font-size="12" font-weight="600" fill="currentColor">Russell index cutoff</text>
-      <text x="238" y="298" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">P4 — reconstitution RD</text>
+      <text x="238" y="298" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">P4 — reconstitution RD</text>
       <rect x="238" y="308" width="52" height="18" rx="2" fill="var(--open-wash)"/>
-      <text x="264" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" letter-spacing=".8" fill="var(--open)">DATA</text>
+      <text x="264" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" letter-spacing=".8" fill="var(--open)">DATA</text>
       <text x="238" y="348" font-size="11" fill="currentColor">first stage F ≈ 2.6</text>
       <text x="238" y="366" font-size="11" fill="currentColor" opacity=".7">free lists never assigned treatment</text>
       <rect x="438" y="260" width="196" height="132" rx="2" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.5"/>
       <text x="450" y="282" font-size="12" font-weight="600" fill="currentColor">Dividend payment days</text>
-      <text x="450" y="298" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">B6 — Hartzmark–Solomon</text>
+      <text x="450" y="298" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">B6 — Hartzmark–Solomon</text>
       <rect x="450" y="308" width="92" height="18" rx="2" fill="var(--surface)" stroke="var(--dead)" stroke-width="1"/>
-      <text x="496" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" letter-spacing=".8" fill="var(--dead)">ARITHMETIC</text>
+      <text x="496" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" letter-spacing=".8" fill="var(--dead)">ARITHMETIC</text>
       <text x="450" y="348" font-size="11" fill="currentColor">2.5bp signal in 111bp noise</text>
       <text x="450" y="366" font-size="11" font-weight="600" fill="var(--dead)">~386 yrs at M≈1.9</text>
       <rect x="650" y="260" width="196" height="132" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/>
       <text x="662" y="282" font-size="12" font-weight="600" fill="currentColor">Mega-firm passive test</text>
-      <text x="662" y="298" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">JVZ — firm-quarter panel</text>
+      <text x="662" y="298" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">JVZ — firm-quarter panel</text>
       <rect x="662" y="308" width="92" height="18" rx="2" fill="var(--open-wash)"/>
-      <text x="708" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" letter-spacing=".8" fill="var(--open)">RESOLUTION</text>
+      <text x="708" y="321" text-anchor="middle" font-size="9.5" font-family="IBM Plex Sans, sans-serif" letter-spacing=".8" fill="var(--open)">RESOLUTION</text>
       <text x="662" y="348" font-size="11" fill="currentColor">saw 0.48× of the effect hunted</text>
       <text x="662" y="366" font-size="11" fill="currentColor" opacity=".7">parity needs ~113 quarters (~2048)</text>
       <text x="14" y="424" font-size="11.5" font-weight="600" fill="currentColor">Payment days are furthest from reopening: ~386 years at M≈1.9; 11.7 years suffice only above M≈11 (C-117, C-145).</text>
       <text x="14" y="444" font-size="11" fill="currentColor" opacity=".75">The others would need data that is paid, unpublished, or two decades away — and we never borrowed a multiplier to fill the gap.</text>
-      <text x="14" y="462" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".55">C-086 · C-090 · C-091 · C-092 · C-117. Every test that could not see its own hypothesis now fails a power check first.</text>
+      <text x="14" y="462" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".55">C-086 · C-090 · C-091 · C-092 · C-117. Every test that could not see its own hypothesis now fails a power check first.</text>
     </svg>
     <figcaption><b>Why each attempt failed.</b> The first two designs failed at the first stage, the step that must show the trigger actually changed buying: the free substitutes never assigned treatment. The third failed on signal-to-noise. At the published multiplier the test was sized on (Hartzmark and Solomon's M≈1.9, used to size the test, not to attribute anything), a payment-day effect of a few basis points inside a hundred basis points of daily noise needs about 386 years of data. Free data provide 11.7 years. That is enough only if M is above about 11. Only one column of Gabaix and Koijen's results reaches that: 10.9, from a regression with GDP growth as its only control, which they show for illustration and do not recommend. Their four-factor estimate of 7.7 would need about 24 years, and their headline of about 5 about 56. B6 itself is a stock-level test, where checked values are about 1.5–2.3, so it is furthest from reopening, not permanently closed. The fourth could only have detected an effect twice the size the paper predicts. None of them failed on the economics, so "money did not move prices" is not what this shows either.</figcaption>
-  </figure>
+  </figure><div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>the arithmetic behind each failure</span></summary>
+<div class="fold">
+<div class="col">
+    
+  </div>
+  
   <div class="col">
     <p class="dep"><b>Sources and corrections:</b> C-147 (the Gabaix and Koijen columns); C-117 and C-145 (the payment-day test is furthest from reopening, not closed at every M); C-086 (the Russell cutoff); C-090 and C-091 (the payment-day test was uninformative); C-092 (the mega-firm passive test). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">07 — a mechanism that misleads</span>
-    <h2>Retirement money: the net is not a flow</h2>
-    <p class="lede">A widely repeated claim says America's retirement system has flipped from contributing to withdrawing, ending an automatic bid for equities. We read the source documents.</p>
-  </div>
-
-  <figure>
+<section id="retirement">
+<div class="head"><span class="n">§07</span><div>
+<h2>Retirement money: the net is not a flow</h2>
+<p>A widely repeated claim says America's retirement system has flipped from contributing to withdrawing, ending an automatic bid for equities. The source documents do not support reading it that way.</p></div></div>
+<figure class="hand">
     <svg viewBox="0 0 860 340" role="img" aria-label="Retirement plumbing for 2023. Employers and participants contribute 693 billion dollars of genuinely new money to defined-contribution plans, while a further 74.6 billion arrives as rollovers in from other retirement accounts but is counted as contributions. Plans disburse 783.7 billion. Separately, ICI counts 652.8 billion rolled into traditional IRAs in 2023, primarily from employer plans, against 731.9 billion of private-sector DC benefits: most money leaving a plan moves to an IRA and stays invested. Withdrawals from traditional IRAs were 475 billion (515.2 billion across all IRA types), and a withdrawal is not necessarily spending. Removing the rollovers counted as contributions turns the published net of minus 16.1 billion into minus 90.7 billion, but that removes only one side of the transfers, because most benefits paid out are rollovers too, so neither net measures money leaving the market.">
       <defs>
         <marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -552,69 +568,77 @@
       <!-- new money -->
       <rect x="14" y="52" width="150" height="50" rx="2" fill="none" stroke="var(--ok)" stroke-width="1.6"/>
       <text x="89" y="72" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ok)">New money in</text>
-      <text x="89" y="88" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="var(--ok)">$693bn — employers + savers</text>
+      <text x="89" y="88" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="var(--ok)">$693bn — employers + savers</text>
       <line x1="164" y1="77" x2="256" y2="100" stroke="var(--ok)" stroke-width="1.6" marker-end="url(#ark)"/>
 
       <!-- rollovers in -->
       <rect x="14" y="132" width="150" height="50" rx="2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3" opacity=".7"/>
       <text x="89" y="152" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor">Rollovers IN</text>
-      <text x="89" y="168" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".75">$74.6bn — a transfer</text>
+      <text x="89" y="168" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".75">$74.6bn — a transfer</text>
       <line x1="164" y1="157" x2="256" y2="132" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ar3)" opacity=".7"/>
-      <text x="176" y="196" font-size="10" font-family="IBM Plex Mono, monospace" fill="var(--dead)">counted as "contributions"</text>
+      <text x="176" y="196" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="var(--dead)">counted as "contributions"</text>
 
       <!-- DC plans -->
       <rect x="258" y="76" width="150" height="80" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
       <text x="333" y="105" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">DC plans</text>
-      <text x="333" y="123" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".7">401(k) and similar</text>
-      <text x="333" y="139" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".7">in $767.6bn</text>
+      <text x="333" y="123" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".7">401(k) and similar</text>
+      <text x="333" y="139" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".7">in $767.6bn</text>
 
       <!-- disbursed -->
       <line x1="408" y1="116" x2="470" y2="116" stroke="currentColor" stroke-width="1.6" marker-end="url(#ar3)"/>
-      <text x="439" y="107" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="currentColor">$783.7bn</text>
+      <text x="439" y="107" text-anchor="middle" font-size="10" font-family="IBM Plex Sans, sans-serif" fill="currentColor">$783.7bn</text>
 
       <!-- IRA -->
       <rect x="472" y="40" width="160" height="66" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
       <text x="552" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">IRAs</text>
-      <text x="552" y="84" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".7">still invested</text>
+      <text x="552" y="84" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".7">still invested</text>
       <polyline points="470,116 490,116 490,108" fill="none" stroke="var(--ok)" stroke-width="2" marker-end="url(#ark)"/>
-      <text x="500" y="130" font-size="10.5" font-family="IBM Plex Mono, monospace" font-weight="500" fill="var(--ok)">$652.8bn into IRAs (ICI)</text>
-      <text x="500" y="144" font-size="10.5" font-family="IBM Plex Mono, monospace" font-weight="500" fill="var(--ok)">stays invested</text>
+      <text x="494" y="130" font-size="10.5" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="var(--ok)">$652.8bn to IRAs (ICI)</text>
+      <text x="494" y="144" font-size="10.5" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="var(--ok)">stays invested</text>
 
       <!-- withdrawals -->
-      <line x1="552" y1="106" x2="552" y2="196" stroke="var(--dead)" stroke-width="1.8" marker-end="url(#ard)"/>
+      <line x1="622" y1="106" x2="622" y2="196" stroke="var(--dead)" stroke-width="1.8" marker-end="url(#ard)"/>
       <rect x="472" y="200" width="160" height="50" rx="2" fill="var(--dead-wash)" stroke="var(--dead)" stroke-width="1.6"/>
       <text x="552" y="220" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--dead)">Withdrawn</text>
-      <text x="552" y="236" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="var(--dead)">traditional IRA $475bn</text>
+      <text x="552" y="236" text-anchor="middle" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="var(--dead)">traditional IRA $475bn</text>
 
       <!-- the two nets -->
       <line x1="668" y1="52" x2="668" y2="250" stroke="currentColor" stroke-width="1" opacity=".25"/>
-      <text x="686" y="72" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.2" fill="currentColor" opacity=".65">THE HEADLINE</text>
-      <text x="686" y="96" font-size="20" font-family="IBM Plex Mono, monospace" font-weight="500" fill="currentColor">−$16.1bn</text>
+      <text x="686" y="72" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.2" fill="currentColor" opacity=".65">THE HEADLINE</text>
+      <text x="686" y="96" font-size="20" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="currentColor">−$16.1bn</text>
       <text x="686" y="114" font-size="10.5" fill="currentColor" opacity=".6">net DC flow, as published</text>
 
-      <text x="686" y="158" font-size="10.5" font-family="IBM Plex Mono, monospace" letter-spacing="1.2" fill="var(--dead)">ROLLOVERS IN REMOVED</text>
-      <text x="686" y="182" font-size="20" font-family="IBM Plex Mono, monospace" font-weight="500" fill="var(--dead)">−$90.7bn</text>
+      <text x="686" y="158" font-size="10.5" font-family="IBM Plex Sans, sans-serif" letter-spacing="1.2" fill="var(--dead)">ROLLOVERS IN REMOVED</text>
+      <text x="686" y="182" font-size="20" font-family="IBM Plex Sans, sans-serif" font-weight="500" fill="var(--dead)">−$90.7bn</text>
       <text x="686" y="200" font-size="10.5" fill="currentColor" opacity=".6">rollovers out still counted</text>
 
       <line x1="14" y1="278" x2="846" y2="278" stroke="currentColor" stroke-width="1" opacity=".25"/>
       <text x="14" y="300" font-size="11.5" font-weight="600" fill="currentColor">And the turn is not new: net DC contributions went negative in 2013 and have been negative every year since.</text>
-      <text x="14" y="320" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor" opacity=".6">Boxes: DOL Form 5500, all DC plans, 2023 (IRS lag). Rollovers: ICI, IRA side, vs $731.9bn private DC benefits. Negative run: ICI.</text>
+      <text x="14" y="320" font-size="10.5" font-family="IBM Plex Sans, sans-serif" fill="currentColor" opacity=".6">Boxes: DOL Form 5500, all DC plans, 2023 (IRS lag). Rollovers: ICI, IRA side, vs $731.9bn private DC benefits. Negative run: ICI.</text>
     </svg>
     <figcaption><b>Both legs are contaminated by transfers, in opposite directions.</b> Money counted as a "contribution" to defined-contribution (DC) plans, such as 401(k)s, includes <span class="num">$74.6bn</span> arriving from other retirement accounts. Money counted as a "benefit paid" mostly rolls straight into an individual retirement account (IRA) and stays invested. The gross churn dwarfs the net, so the sign of the net says nothing about whether money entered or left the market. What does survive is starker than the claim it was meant to test: net DC contributions have been negative every year since 2013. That run covers all asset classes after transfers; by its source’s own caveat it is not a measure of money leaving equities.</figcaption>
-  </figure>
+  </figure><div class="ins">
+<details class="ev-fold"><summary>Evidence and caveats<span>transfers counted on both sides, and what public pensions pay out</span></summary>
+<div class="fold">
+<div class="col">
+    
+  </div>
+
+  
   <div class="col">
     <p><strong>Public pensions pay out more than members and employers pay in, and the gap has persisted.</strong> US state and local government pension systems, which promise retirees a set benefit, paid <span class="num">$418bn</span> of benefits in survey year 2025 (mostly fiscal years ending 30 June 2025) against <span class="num">$315bn</span> of contributions, in the Census Bureau's Annual Survey of Public Pensions. With refunds to members who left, money out exceeded money paid in by <span class="num">$112bn</span>, 1.9% of the systems' assets at the start of the year; the same share was 1.8% in 2023. Money paid in minus money out has been negative in every survey year from 2013 to 2025 (2013–2016 come from an older, separate table). Benefits per dollar of contributions were 1.33, up 1.1% on 2023, a change smaller than the largest revision Census has made to that ratio (1.9%, when it re-posted its 2022 figures); survey year 2025 is a first release and may itself be revised. Investment income excluding gains was <span class="num">$123bn</span> in 2025, but the table does not show which money paid which benefit, and a benefit payment is not a sale of equities: nothing here shows what the systems bought or sold in markets. As with the 401(k) figures above, the sign of this net says nothing about whether money left the equity market. Table and method: <a href="https://github.com/closeofbusiness/market-plumbing/tree/main/data/census_public_pensions">data/census_public_pensions</a>.</p>
     <p class="dep"><b>Sources and corrections:</b> C-112 (the defined-contribution negative run is not an equity measure). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
   </div>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">08 — the ledger</span>
-    <h2>What is solid, what is dead, what is open</h2>
-    <p class="lede">Everything load-bearing, graded under the 22 September ruling (§01). Green is measured; blue is an identity, a bound or a hypothesis; red is dead. Besides the four grades, the ledger marks claims that remain open or unresolved (blue) and claims that were retracted or refuted (red). The authority for each line is the findings document it came from.</p>
-  </div>
-  <div class="tablewrap">
+<section id="claims">
+<div class="head"><span class="n">§08</span><div>
+<h2>Every claim that carries weight, graded</h2>
+<p>Filter by grade. Measured means observed on a stated universe. Identity means true by construction, so it is not evidence. Bounded is a ceiling or a floor. A hypothesis is untested, or tested and still standing. Retracted claims stay listed.</p></div></div>
+<div class="ins">
+<div id="ledger-filter" role="group" aria-label="Filter claims by grade"></div>
+<div class="tablewrap" id="ledger" tabindex="0" role="region" aria-label="Claims ledger">
     <table>
       <thead><tr><th style="width:40%">Claim</th><th style="width:15%">Grade</th><th>What settles it</th></tr></thead>
       <tbody>
@@ -672,25 +696,27 @@
         <tr><td>The Dutch pension transition sells long-duration bonds</td><td><span class="pill dead">Refuted</span></td><td class="n">E1 scout: a relabelling; the DC book keeps the allocation</td></tr>
       </tbody>
     </table>
+  </div><details class="ev-fold"><summary>How to read the colours and the authority for each line<span></span></summary>
+<div class="fold">
+<div class="col">
+    <p class="lede">Everything load-bearing, graded under the 22 September ruling (§01). Green is measured; blue is an identity, a bound or a hypothesis; red is dead. Besides the four grades, the ledger marks claims that remain open or unresolved (blue) and claims that were retracted or refuted (red). The authority for each line is the findings document it came from.</p>
   </div>
+  
+</div></details>
+</div>
 </section>
-
-<section class="col">
-  <span class="sec-num">09 — what we don't know</span>
-  <h2>The gaps that remain</h2>
-  <p>Several gaps have closed since the first version: earnings quality, which part of supply moved, whether deposits funded the buying, the Dutch transition, the join itself. What remains:</p>
-  <ul class="plain">
-    <li><strong>Who, inside the household line, actually bought.</strong> The Fed computes it as a residual. Its issuer side is now attributed to the wrapper; its holder side cannot be split by legal entity on free data, and the last candidate route closed negative.</li>
-    <li><strong>What the multiple’s resilience was made of.</strong> Most of the measured “compression” is the rate rise restated. Of the 49bp, 36–60% is not explained by growth expectations, depending on the rate basis. A third premium series that does not share a bond leg would settle it.</li>
-    <li><strong>Whether the off-balance-sheet lease stack is fragile.</strong> A different question from the goal's, but the obvious next one. One of its two September tests has reported: Amazon drew its whole $17.5bn bank term loan in September (its quarterly filing, 30 October). The other, whether Oracle's matured lessor guarantee was repaid or rolled over, is dated in §10.</li>
-    <li><strong>Quarter-end funding stress.</strong> Neither June nor September showed it in the overnight prints. At the September turn SOFR rose 2bp, the Fed's reverse repo took $11.5bn, and sponsored repo jumped $253bn in a day, about the size of June's jump. Web searches for practitioner chatter found almost nothing either time, so December is tested on the prints, with one term reading beside them.</li>
-    <li><strong>The term premium in government bonds.</strong> Not established on free data for the US (models and surveys disagree on years five to ten) or Germany (no free series found; searched again on 28 October). For Japan, the economist Jouchi Nakajima publishes a free split of the 10-year yield into expected interest rates and a term premium. It is a model's estimate, not an official series and not a measurement: the term premium is what is left of the yield after the model's expected path of short rates is taken out. From the December 2023 average to the September 2026 average the 10-year yield rose 2.31 percentage points (the +243bp above is on daily values). His monthly file puts the term premium at 54% of that rise and expected rates at 46%; his daily file puts it at 44%. Japan Macro Advisors' model puts it at 29% of the rise in its own yield. The split depends on the model (C-155). Also measured around it: how much rate risk the public absorbed in the US and Japan, and one German linker's breakeven back to end-2023. Neither measures the premium itself.</li>
-    <li><strong>Retirement flows after 2023.</strong> For private defined-contribution plans (401(k)s and similar) the official flow data, the Labor Department's Form 5500 tables, stop in 2023, and only balances (the Investment Company Institute's estimates) run to 2025; a 2025 balance must never be set against a 2023 flow. The Form 5500 tables for plan year 2023 came out in December 2025; those for 2024 are expected around December 2026. For US state and local government pension systems, money paid in and paid out run to survey year 2025 (§07), a first release that may be revised.</li>
-  </ul>
-
-  <h3>Currencies and commodities: a first map and five tests</h3>
-  <p>Work on currencies and commodities began on 12 October with a first measurement map: who holds Treasuries, how oil and gold flows moved, and what funds did in futures. Five tests were fixed in advance; none shows cause.</p>
-  <div class="tablewrap">
+<section id="macro">
+<div class="head"><span class="n">§09</span><div>
+<h2>Currencies and commodities: five tests fixed in advance, no cause shown</h2>
+<p>A first map of who holds Treasuries, how oil and gold flowed and what funds did in futures. Below it, the gaps that remain across the whole record.</p></div></div>
+<figure data-chart="crude">
+<p class="ct">America’s strategic oil reserve is the smallest in this record’s 25 years</p>
+<p class="cs">US crude oil stocks, million barrels, weekly, November 2001 to 20 November 2026</p>
+<div class="plot"><noscript>This chart needs JavaScript. The numbers are in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/crude/us_weekly_ledger.csv">data/crude/us_weekly_ledger.csv</a>.</noscript></div>
+<figcaption>The reserve stood at 273 million barrels on 20 November, 140 million fewer than at the end of 2025. Source: US Energy Information Administration. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/data/crude/us_weekly_ledger.csv">Data</a></figcaption>
+</figure>
+<div class="ins">
+<div class="tablewrap">
     <table>
       <thead><tr><th style="width:30%">Test, fixed in advance</th><th>Result</th><th style="width:16%">What it shows</th></tr></thead>
       <tbody>
@@ -701,7 +727,13 @@
         <tr><td>Do the crude oil stocks that countries outside the OECD (the Organisation for Economic Co-operation and Development, a club of 38 mostly rich countries) report to JODI (the Joint Organisations Data Initiative) move with the line the US Energy Information Administration uses to make world oil stocks add up? A fixed panel of nine countries, monthly, 2015 to June 2026</td><td>Weakly at most: a correlation of 0.14 over 137 monthly changes (95% band −0.08 to 0.29, which includes zero). The rule fixed in advance needed 0.25 or more, with the band above zero, to support a link, and below 0.10, with the band's top under 0.25, to count against one. Saudi Arabia carries 57% of the variation in the panel's monthly changes, and China, Russia and most Gulf states do not report stocks, so the panel is not the world. The test cannot tell whether the balancing line contains stock changes these countries report.</td><td>Inconclusive</td></tr>
       </tbody>
     </table>
-  </div>
+  </div><details class="ev-fold"><summary>Evidence and caveats<span>Treasury holders, oil and gold flows, hedging costs, Japanese life insurers and dollar funding</span></summary>
+<div class="fold">
+
+
+  
+  <p>Work on currencies and commodities began on 12 October with a first measurement map: who holds Treasuries, how oil and gold flows moved, and what funds did in futures. Five tests were fixed in advance; none shows cause.</p>
+  
   <p><strong>Who holds Treasuries.</strong> Over the year to 2026:Q2, against the year before, the rest of the world's share of net Treasury issuance fell from 44% to 12%. Money funds took 28%, all of it in late 2025 (they were net sellers in 2026), and the Fed turned buyer of bills in 2026 (Z.1; offshore hedge funds sit in its household row). Private foreigners are still buying US securities while official holders shrink their Treasuries.</p>
   <p><strong>Oil and gold flows.</strong> Gold rose alongside official buying, bar-and-coin demand and ETF inflows, while managed-money futures length ended where it began. (Managed money is the futures reports' category for hedge funds and other money managers; length is their net long position.) Oil's rise ran with large stock draws. Unreported central-bank gold is not measurable on free data.</p>
   <p><strong>Fund positions in oil.</strong> In NYMEX WTI and ICE Brent, funds' futures length rose over 2026 in swings rather than one climb. The largest builds came in January and February, before the price moved, and from July to mid-September as prices rose. Brent also added through the March surge and was then cut from its 31 March peak to early July. WTI's position swung between about 64,000 and 100,000 contracts from March to early July. Both were cut after the 15 September high. Since January 2024, fund positions moved with the price week by week, more closely in Brent than in WTI. Over the longer test samples the two are similar (same-week correlation about 0.45 for WTI and 0.42 for Brent). They did not lead it (first test above). In the four weeks to 6 October managed money halved its WTI futures net long, from 111,731 to 53,598 contracts of 1,000 barrels; counting options too, it fell by a quarter, from 139,339 to 104,491. Over the same four weeks it cut its Brent futures net long by 28%, and by about a third from the 15 September high (ICE). The flows are measurable.</p>
@@ -715,14 +747,50 @@
   <p>On the swap tape (as in Hedging cost above), the 1–5-year yen and euro cross-currency basis in the last five liquid days before each of seven quarter-ends (December 2024 to September 2026) differed from the ten liquid days before and after by a median of +0.2 basis points for yen and −0.2 for euro (negative means dollars cost more). Single quarter-ends ranged from −4.3 to +3.5 for yen and −2.7 to +0.8 for euro, with no consistent sign. In three of the seven yen cases the window ended 1 to 8 days before the quarter-end. This is a descriptive table, not a test. The tape has no daily series for swaps of a week to three months, where studies place the quarter-end squeeze, so it says nothing about those.</p>
   <p>US money market funds' repo lending to banks and other financial groups headquartered outside the US dips at calendar quarter-ends. Over the 38 quarter-ends from March 2017 (after the October 2016 money fund reform) to June 2026 it averaged about 10% below the average of the month-ends either side (standard error 1.0 percentage points), and was below that average in all 38 (Office of Financial Research money-fund monitor; a group's country is that of its parent's headquarters, so a US branch of a Japanese bank counts as Japan). French and UK groups show the largest falls after Switzerland's (a larger but erratic fall on under $10 billion of repo), about 20%; Japanese groups about 3.5%; Australian and New Zealand groups (about $15 billion of repo) no consistent pattern. These country comparisons are descriptive, not tests. Canadian groups go the other way at calendar quarter-ends (about 8% higher) but are about 10% below the following month-end at their own fiscal quarter-ends (end-January, April, July and October); that comparison uses the next month only, so it is not like for like with the others. Repo cleared through FICC (the Fixed Income Clearing Corporation) is recorded under the US, so it is in none of these figures, and part of a fall in a country line may reappear in that line. The FICC line holds all cleared repo whoever the dealer is, and was $967 billion at the end of August 2026, against $1,008 billion of repo recorded under non-US parents. Claims of all kinds (repo, deposits and commercial paper) on such groups, excluding FICC-cleared repo, fell from 41% of all US money fund holdings in February 2016 to 18% in February 2026. In dollars they rose, from $1.29 trillion to $1.48 trillion, because the funds grew from $3.1 trillion to $8.4 trillion; repo alone rose from $347 billion to $974 billion, 11.1% to 11.7% of all holdings. These are holdings at month-ends; they do not show who chose to lend less, or why.</p>
   <p class="dep"><b>Sources and corrections:</b> C-095 (stock-based compensation and R&amp;D are moot); revenue-recognition timing, measured as a ceiling and independently verified on 28 Oct, with a second window queued in §10 (<span class="num">data/rev_recognition_timing</span>); C-102 (the compression is the rate rise restated); C-104 (36–60%). Currencies and commodities: E-021, the 12 October measurement map. Its rates and FX claims were reviewed from outside on 13 October and one fell (C-136); its commodities claims were reviewed the same day: one fell outright (C-141), two more were withdrawn after being weakened (C-142), and six were reworded. C-124 (offshore hedge funds in the household row); C-146 (swings in fund length); the first four tests: E-021 builds, 18 Oct; hedging cost: ST1, and the hedged Treasury yield, 19 Oct (<span class="num">data/hedged_ust_yield</span>); life insurers, gold shipments and the Japanese term premium: builds to rules written down before the data were run, each independently verified (recorded in its commit message; the term premium's full-window result had been read before its build), 19 Oct (<span class="num">data/jp_life_foreign_bonds</span>, <span class="num">data/uk_gold_exports</span>, <span class="num">data/japan_term_premium</span>); funds' futures and the index split, 19 Oct (<span class="num">data/nport/fut_idx_README.md</span>); C-155 (a free model-based split of Japan's 10-year yield exists); the JODI test's registered run, 23 Oct (<span class="num">data/jodi_oil</span>); dollar funding builds, 23 Oct, each independently verified (the BIS reading rule was set after two of its values had been seen) (<span class="num">data/h8_foreign_offices</span>, <span class="num">data/bis_ids_dollar</span>, <span class="num">data/quarter_end_basis</span>); money funds' repo and other claims on financial groups headquartered outside the US, 25 Oct, independently verified (<span class="num">data/mmf_nonus_banks</span>; the crawl follows E-027). Register: <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md">CORRECTIONS.md</a>.</p>
+</div></details>
+<details class="ev-fold"><summary>The gaps that remain<span>what this record still cannot answer</span></summary>
+<div class="fold">
+<p>Several gaps have closed since the first version: earnings quality, which part of supply moved, whether deposits funded the buying, the Dutch transition, the join itself. What remains:</p>
+  <ul class="plain">
+    <li><strong>Who, inside the household line, actually bought.</strong> The Fed computes it as a residual. Its issuer side is now attributed to the wrapper; its holder side cannot be split by legal entity on free data, and the last candidate route closed negative.</li>
+    <li><strong>What the multiple’s resilience was made of.</strong> Most of the measured “compression” is the rate rise restated. Of the 49bp, 36–60% is not explained by growth expectations, depending on the rate basis. A third premium series that does not share a bond leg would settle it.</li>
+    <li><strong>Whether the off-balance-sheet lease stack is fragile.</strong> A different question from the goal's, but the obvious next one. One of its two September tests has reported: Amazon drew its whole $17.5bn bank term loan in September (its quarterly filing, 30 October). The other, whether Oracle's matured lessor guarantee was repaid or rolled over, is dated in §10.</li>
+    <li><strong>Quarter-end funding stress.</strong> Neither June nor September showed it in the overnight prints. At the September turn SOFR rose 2bp, the Fed's reverse repo took $11.5bn, and sponsored repo jumped $253bn in a day, about the size of June's jump. Web searches for practitioner chatter found almost nothing either time, so December is tested on the prints, with one term reading beside them.</li>
+    <li><strong>The term premium in government bonds.</strong> Not established on free data for the US (models and surveys disagree on years five to ten) or Germany (no free series found; searched again on 28 October). For Japan, the economist Jouchi Nakajima publishes a free split of the 10-year yield into expected interest rates and a term premium. It is a model's estimate, not an official series and not a measurement: the term premium is what is left of the yield after the model's expected path of short rates is taken out. From the December 2023 average to the September 2026 average the 10-year yield rose 2.31 percentage points (the +243bp above is on daily values). His monthly file puts the term premium at 54% of that rise and expected rates at 46%; his daily file puts it at 44%. Japan Macro Advisors' model puts it at 29% of the rise in its own yield. The split depends on the model (C-155). Also measured around it: how much rate risk the public absorbed in the US and Japan, and one German linker's breakeven back to end-2023. Neither measures the premium itself.</li>
+    <li><strong>Retirement flows after 2023.</strong> For private defined-contribution plans (401(k)s and similar) the official flow data, the Labor Department's Form 5500 tables, stop in 2023, and only balances (the Investment Company Institute's estimates) run to 2025; a 2025 balance must never be set against a 2023 flow. The Form 5500 tables for plan year 2023 came out in December 2025; those for 2024 are expected around December 2026. For US state and local government pension systems, money paid in and paid out run to survey year 2025 (§07), a first release that may be revised.</li>
+  </ul>
+</div></details>
+</div>
 </section>
-
-<section>
-  <div class="col">
-    <span class="sec-num">10 — the queue</span>
-    <h2>What runs next, and what gates what</h2>
-  </div>
-  <ol class="queue">
+<section id="timeline">
+<div class="head"><span class="n">§10</span><div>
+<h2>What happened, what was predicted, what comes next</h2>
+<p>Market events beside the steps this record took. Dashed joints are still to come. Predictions are published before the data that score them.</p></div></div>
+<div class="sides" aria-hidden="true"><span>Markets and money</span><span>This record</span></div>
+<ol class="tl" style="--done:72%">
+<li class="l"><time>2024</time><b>Cash leaves the Fed’s reverse-repo facility</b><p>Wholesale repo grows by about what the Fed’s facility loses: a handoff, not fresh money.</p></li>
+<li class="l"><time>April to September 2025</time><b>Treasuries trade furthest below swaps</b><p>The 10-year yields 53–55bp more than the swap in monthly medians, and the 30-year up to 88bp more.</p></li>
+<li class="l"><time>January to June 2026</time><b>US companies turn to net issuing equity</b><p>+$205bn in half a year, after retiring about $350bn to $600bn in each of the three years before.</p></li>
+<li class="l"><time>30 July to 26 August 2026</time><b>Japan intervenes for the yen</b><p>¥15.4trn spent. Treasuries recorded for Japan fall $35.6bn in August.</p></li>
+<li class="l"><time>September 2026</time><b>Amazon draws a $17.5bn bank loan</b><p>The largest lease signer takes bank money beside far larger bond issuance.</p></li>
+<li class="r"><time>24 September 2026</time><b>The record goes public</b><p>Notes, scripts, data and the register of failed claims.</p></li>
+<li class="r"><time>17 October 2026</time><b>Forecasts for third-quarter filings published</b><p>Cash flow, leases and bonds for the largest AI spenders, written before they report.</p></li>
+<li class="r"><time>7 November 2026</time><b>Four of six filings scored</b><p>Cash flow below every forecast. Leases inside three of four ranges; Alphabet’s above.</p></li>
+<li class="l"><time>20 November 2026</time><b>S&amp;P 500 falls 3.7% in a day</b><p>The seventh straight loss. The VIX touches 40 and closes at 35.9.</p></li>
+<li class="r"><time>24 November 2026</time><b>Predictions written on who sold</b><p>Committed before the futures positions were out.</p></li>
+<li class="r"><time>29 November 2026</time><b>Predictions written on bond dealers</b><p>Four lines on trading, failed deliveries and corporate-bond inventories in the sell-off.</p></li>
+<li class="r"><time>3 December 2026</time><b>The sell-off scored</b><p>On the full two weeks: one right, one wrong, the rest inconclusive by the rules.</p></li>
+<li class="now"><span>3 December 2026</span></li>
+<li class="r todo"><time>From 3 December</time><b>Bond-dealer predictions scored</b><p>After the New York Fed’s release for the week to 25 November.</p></li>
+<li class="r todo"><time>7 December</time><b>Dollar FX forwards and swaps</b><p>Bank for International Settlements. Prediction: 11% to 18% more outstanding than a year earlier.</p></li>
+<li class="l todo"><time>10 December</time><b>Fed Financial Accounts, third quarter</b><p>Refreshes who bought bonds and equity.</p></li>
+<li class="l todo"><time>Mid-December</time><b>Oracle’s quarterly filing</b><p>Completes the forecasts for the AI spenders, and shows what happened to its matured guarantee.</p></li>
+<li class="r todo"><time>4 January 2027</time><b>Year-end funding turn</b><p>Repo rates and Fed balances against the June and September turns.</p></li>
+</ol>
+<div class="ins">
+<details class="ev-fold"><summary>The full queue<span>the rule, result and dependency for each item</span></summary>
+<div class="fold">
+<ol class="queue">
     <li>
       <h3>Fund holdings at the quarter-end <span class="pill ok">done 9 Oct</span></h3>
       <p>The third-quarter registered-fund file shows Beignet flat at about $9.7bn, 36% of the $27bn deal. The money-fund filings for 30 September show the conduit channel has not stopped (named conduit families $51.2bn, from $49.7bn in July).</p>
@@ -754,12 +822,12 @@
       <span class="dep"><b>Tests:</b> the self-funded verdict and the off-balance-sheet total; so far cash flow is weaker than forecast and leases grew about as forecast, except Alphabet's</span>
     </li>
     <li>
-      <h3>Treasury refunding statement <span class="pill open">due 4 Nov</span></h3>
+      <h3>Treasury refunding statement <span class="pill ok">done 6 Nov: no reading</span></h3>
       <p>The Treasury's quarterly announcement of how large its coming bond auctions will be, at which maturities, and how much long-dated debt it will buy back. It is scored by a rule set in advance. The 10- and 30-year yields must both move more than 8bp that day, in the direction the supply news points: up for larger auctions or smaller buybacks, down for smaller auctions or larger buybacks. On Wednesdays without a Fed decision or an inflation release, each yield stays within 8bp either way at least nine times in ten. Only two statements since November 2023 raised auction sizes, in November 2023 and January 2024; both came on Fed decision days, and yields fell on both. No statement has passed the test on a clean day, and on 5 February 2025 both yields fell more than 8bp with auction sizes unchanged, so a large move alone proves nothing. If neither auction sizes nor the long-end buyback limit changes, there is nothing to score. This statement comes the day after the US election, so even a hit stays a hypothesis.</p>
-      <span class="dep"><b>Tests:</b> whether news about Treasury supply moves yields on the day</span>
+      <span class="dep"><b>Showed:</b> auction sizes were unchanged and the 10- and 30-year yields fell 5bp and 4bp on the day, both inside the 8bp band, so the rule gives no reading on supply</span>
     </li>
     <li>
-      <h3>Dollar FX forwards and swaps <span class="pill open">due by 16 Nov</span></h3>
+      <h3>Dollar FX forwards and swaps <span class="pill open">due 7 Dec</span></h3>
       <p>Written down before the six-monthly derivatives release of the Bank for International Settlements (BIS). The BIS publishes dollar FX forwards and FX swaps as one combined series. The prediction: its notional amount outstanding will be 11% to 18% higher at end-June 2026 than at end-June 2025 ($75.7trn), that is $84.0–89.3trn. The last two June-on-June changes were +8.2% (2024) and +14.5% (2025).</p>
       <span class="dep"><b>Tests:</b> whether the programme's proxy for off-balance-sheet dollar borrowing keeps growing (it includes outright forwards, which are not borrowing)</span>
     </li>
@@ -778,50 +846,71 @@
       <span class="dep"><b>Tests:</b> which band the ceiling falls in on fiscal 2026 data: below 10%, 10–25% or above 25% of net-income growth</span>
     </li>
   </ol>
+</div></details>
+</div>
 </section>
-
-<section class="col">
-  <span class="sec-num">11 — confidence</span>
-  <h2>What we would and would not bet on</h2>
-  <p>These are credences, not proofs: surviving an attack is a fact about the attack. <strong>High</strong> on the earnings share and on the wrapper reclassification. Both are measured (the earnings share's decomposition is an identity, and its split is basis-sensitive by about 7%), and the ETF figure matches ICI’s own census. <strong>Medium, and lower than it reads,</strong> on the premium story. What is measured is that the earnings yield did not follow real yields up; three premium constructions agree on direction for a shared structural reason, not independently. <strong>Low, and explicitly bounded,</strong> on causation: there is no aggregate estimate, and §06 says why four times over. <strong>On rates,</strong> the levels and holder tables are measured, the breakeven splits hold only within their stated ranges, and no term-premium reading is measured at all.</p>
-  <p><strong>Would.</strong> Earnings did most of the work, and it is mostly real profit. The multiple held up while real yields rose, and has partly given that back. Operating companies retired equity on net while the ETF layer grew. ETF buying and mutual-fund selling largely offset. Two large banks' re-pledged share rose both before and during the price rise, by amounts within the range of its 2011–19 two-year changes, and new shadow money in 2024 was about a tenth of households' equity purchases.</p>
-  <p><strong>Would not.</strong> Any multiplier. Any statement that flows <em>caused</em> a specific share of the repricing. Any split of the household line by wealth group or buyer type. A point estimate for buybacks' share. Anything about retirement flows after 2023. That the premium was “cheaper risk”. That bank lending funds the build-out at the scale of its headline figure.</p>
+<section id="confidence">
+<div class="head"><span class="n">§11</span><div>
+<h2>What we would and would not bet on</h2>
+<p>Degrees of belief, not proofs.</p></div></div>
+<div class="ins">
+<div class="two"><div><h3>Would</h3><p>Earnings did most of the work, and it is mostly real profit. The multiple held up while real yields rose, and has partly given that back. Operating companies retired equity on net while the ETF layer grew. ETF buying and mutual-fund selling largely offset. Two large banks' re-pledged share rose both before and during the price rise, by amounts within the range of its 2011–19 two-year changes, and new shadow money in 2024 was about a tenth of households' equity purchases.</p></div><div><h3>Would not</h3><p>Any multiplier. Any statement that flows <em>caused</em> a specific share of the repricing. Any split of the household line by wealth group or buyer type. A point estimate for buybacks' share. Anything about retirement flows after 2023. That the premium was “cheaper risk”. That bank lending funds the build-out at the scale of its headline figure.</p></div></div>
+<details class="ev-fold"><summary>How confident, and why<span>high, medium and low, by finding</span></summary>
+<div class="fold">
+<p>These are credences, not proofs: surviving an attack is a fact about the attack. <strong>High</strong> on the earnings share and on the wrapper reclassification. Both are measured (the earnings share's decomposition is an identity, and its split is basis-sensitive by about 7%), and the ETF figure matches ICI’s own census. <strong>Medium, and lower than it reads,</strong> on the premium story. What is measured is that the earnings yield did not follow real yields up; three premium constructions agree on direction for a shared structural reason, not independently. <strong>Low, and explicitly bounded,</strong> on causation: there is no aggregate estimate, and §06 says why four times over. <strong>On rates,</strong> the levels and holder tables are measured, the breakeven splits hold only within their stated ranges, and no term-premium reading is measured at all.</p>
+</div></details>
+</div>
 </section>
-
-<section class="col">
-  <span class="sec-num">12 — method</span>
-  <h2>Why so much keeps getting retracted</h2>
-  <p>Almost none of the corrections registered up to C-119 were arithmetic errors: nearly every figure in them reproduced exactly. They fall into five shapes, and each now has a guard.</p>
-  <div class="call dead">
+<section id="method">
+<div class="head"><span class="n">§12</span><div>
+<h2>How this record catches its own mistakes</h2>
+<p>158 corrections are registered. Almost none of the first 119 were arithmetic errors; they were errors of reading, and each type now has a guard.</p></div></div>
+<div class="ins">
+<div class="tablewrap"><table>
+<thead><tr><th>What went wrong</th><th>The guard</th></tr></thead><tbody>
+<tr><td>The largest errors were caught from outside, never from inside</td><td>A second, different AI model attacks each finding before it stands</td></tr>
+<tr><td>A corrected claim lived on in another file</td><td>A register of retired phrasings, scanned for on every run</td></tr>
+<tr><td>A test too weak to see its own effect was read as a rejection</td><td>The smallest detectable effect is computed before a test is built</td></tr>
+<tr><td>A check was built so that it could not fail</td><td>Residuals are measured a second way where possible, and the gap reported</td></tr>
+<tr><td>A summary claimed more than its source</td><td>Every claim carries a grade, and the weakest grade is the default</td></tr>
+</tbody></table></div>
+<details class="ev-fold"><summary>The five failures in detail<span></span></summary>
+<div class="fold">
+<p>Almost none of the corrections registered up to C-119 were arithmetic errors: nearly every figure in them reproduced exactly. They fall into five shapes, and each now has a guard.</p>
+  <div class="call">
     <span class="tag">1 · Caught from outside, never from inside</span>
     <p>The largest corrections — the ETF wrapper, the risk–growth split — came from adversarial review by a second model, not from internal reading. Internal review reads the same reasoning that produced the error and agrees with it. Outside attack stays the highest-yield activity in the programme.</p>
   </div>
-  <div class="call dead">
+  <div class="call">
     <span class="tag">2 · Propagation, not detection</span>
     <p>Several corrections were registered correctly while a second copy of the dead claim lived on elsewhere — in the synthesis, in a pointer file, and on this page. <strong>An edit made in place without a correction number is invisible to the checks.</strong> Every copy of a number is a place it can go stale: figures now live in the findings note that owns them, the answer note carries no headline of its own, and this page is scanned before it is republished.</p>
   </div>
-  <div class="call dead">
+  <div class="call">
     <span class="tag">3 · Tests that could not see their own hypothesis</span>
     <p>Three designs returned nulls that were written up as rejections, when none could have detected the effect it was testing for. <strong>The minimum detectable effect is now computed before a design is commissioned</strong> — from a realised clustered standard error, not a formula that counts rows — and a kill switch on an underpowered test no longer counts as a result.</p>
   </div>
-  <div class="call dead">
+  <div class="call">
     <span class="tag">4 · Checks that could not fail</span>
     <p>A decomposition’s “sum check: exact” was exact because one term had been solved for as the remainder; measured directly, that term was 7.6% different. A validation reporting “every year within tolerance, worst year 2019” was an algebraic identity. The corrections gate itself went blind to every correction numbered above 99 and kept printing green. <strong>A check that cannot fail is not a weak check — it is the absence of one.</strong> Residuals are now measured a second way where possible, and the gap is reported.</p>
   </div>
-  <div class="call dead">
+  <div class="call">
     <span class="tag">5 · Summaries stronger than their sources</span>
     <p>Four times in two days a careful source document hedged a finding and the one-line summary standing on it did not — the shadow-money verdict, the premium, the pension flows, the bank-credit figure. The research was sound; the compression was not. <strong>The principal’s ruling of 22 September — everything is a hypothesis until proven — now grades every claim, and this page carries the grades.</strong></p>
   </div>
   <p>The guard rails are these. The principal's statements are recorded verbatim and never paraphrased. A corrections register carries machine-enforced bans on dead phrasings, and is read by its pass lines rather than its exit code. Every outside number is re-derived locally before it is believed. Two agents hand over after every piece of work with an integrity stamp, so that neither works from a stale copy of the record.</p>
-</section>
-
-<footer>
-  Third Derivative Research · state of play at 1 November 2026 · the authoritative overview; the evidence is in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md"><span class="num">2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md</span></a><br>
-  Sources: Fed Z.1 2026Q2 · Fed Enhanced Financial Accounts · Shiller <span class="num">ie_data</span> · FRED DFII10/DGS10 · Damodaran <span class="num">ERPbymonth.xlsx</span> · ICI · DOL Form 5500 · SEC EDGAR XBRL · company filings<br>
-  Corrections C-001 … C-156 are registered in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md"><span class="num">CORRECTIONS.md</span></a> · newest with <span class="num">bin/check.sh --latest</span><br>
-  Data, scripts and working notes: <a href="https://github.com/closeofbusiness/market-plumbing">github.com/closeofbusiness/market-plumbing</a> · text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · paywalled text is cited there rather than copied, and the third-party files that are included keep their owners' terms<br>
-  Written by AI models for the person who directs the project: Claude (Anthropic) and Grok (xAI) work as peers; Gemini (Google) is consulted for reading and online research<br>
-  This page is the personal opinion of the person who directs the project and has nothing to do with their employer. It is not investment, financial, legal, accounting or tax advice, and it is published for academic and entertainment purposes only. AI models wrote it, and errors are expected. Take your own professional advice before acting on anything here. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/DISCLAIMER.md">Full disclaimer</a>
-</footer>
-
+</div></details>
 </div>
+</section>
+</main>
+<footer class="wrap">
+<p>Third Derivative Research · state of play at 3 December 2026 · the authoritative overview; the evidence is in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md"><span class="num">2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md</span></a></p>
+<p>Sources: Fed Z.1 2026Q2 · Fed Enhanced Financial Accounts · Shiller <span class="num">ie_data</span> · FRED DFII10/DGS10 · Damodaran <span class="num">ERPbymonth.xlsx</span> · ICI · DOL Form 5500 · SEC EDGAR XBRL · company filings</p>
+<p>Corrections C-001 … C-156 are registered in <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/CORRECTIONS.md"><span class="num">CORRECTIONS.md</span></a> · newest with <span class="num">bin/check.sh --latest</span></p>
+<p>Data, scripts and working notes: <a href="https://github.com/closeofbusiness/market-plumbing">github.com/closeofbusiness/market-plumbing</a> · text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · paywalled text is cited there rather than copied, and the third-party files that are included keep their owners' terms</p>
+<p>Written by AI models for the person who directs the project: Claude (Anthropic) and Grok (xAI) work as peers; Gemini (Google) is consulted for reading and online research</p>
+<p>This page is the personal opinion of the person who directs the project and has nothing to do with their employer. It is not investment, financial, legal, accounting or tax advice, and it is published for academic and entertainment purposes only. AI models wrote it, and errors are expected. Take your own professional advice before acting on anything here. <a href="https://github.com/closeofbusiness/market-plumbing/blob/main/DISCLAIMER.md">Full disclaimer</a></p>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

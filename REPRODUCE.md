@@ -99,7 +99,7 @@ From the repository root, `python3 bin/check_scratchpad_refs.py` lists any path 
 
 GitHub Pages publishes [docs/](docs/) from `main`. The page is online at [What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/).
 
-To read the page locally, clone the repository and serve the `docs/` folder.
+To read the page locally, clone the repository and serve the `docs/` folder. The numbers in its charts are in `docs/assets/data.js`. `python3 bin/build_page_data.py` rebuilds that file from the CSV files in this repository, without network access. `bash bin/build_readme_images.sh` takes the pictures used in the README again and needs Google Chrome.
 
 ```bash
 git clone https://github.com/closeofbusiness/market-plumbing.git
