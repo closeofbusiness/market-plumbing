@@ -1,4 +1,4 @@
-<!-- Paid newsletter (Martin's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
+<!-- Paid newsletter (the operator's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
 # Michael Green (Substack "Yes, I give a FIG...") — Key-Point Cards
 Batch: manifest rows n=47–52 (message class POST)
 

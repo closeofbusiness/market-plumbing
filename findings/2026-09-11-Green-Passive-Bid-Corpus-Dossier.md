@@ -4,7 +4,7 @@
 anchored to an episode. None is verified against a primary source yet — that is ranked item D-G in
 `RESEARCH_STATE.md` section 5. [As at 9 Oct: the D-G checks have since run; see `2026-09-11-DG-Green-Numbers-Checked.md` and `2026-09-15-DG-Remainder-Leveraged-ETF-Flows.md`. Row G-014 (~150%/yr) did not reproduce: C-087.] Channel (d) of the goal (section 0.0); feeds explananda P and I.
 
-**Provenance.** Extracted 11 Sep 2026 by a Sonnet agent from Martin's private Hermes podcast corpus,
+**Provenance.** Extracted 11 Sep 2026 by a Sonnet agent from the operator's private Hermes podcast corpus,
 read-only. Claim table: `_research/2026-09-11-Green-Claims.tsv` (38 claims, G-001..G-038). Raw
 transcripts are deliberately NOT in this folder (external models read it); re-fetch by episode id.
 The access recipe is kept outside this folder too.

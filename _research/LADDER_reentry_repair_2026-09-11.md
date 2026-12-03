@@ -91,7 +91,7 @@ DIAGNOSIS (prior-art named it; contradictions lens REFINED my framing):
  with them. KEY CORRECTION TO MY BRIEF: most drift is NOT paraphrase evading a regex — it is status
  prose never touched after the fact changed, WITH NO CORRECTION ENTRY AT ALL. Widening regexes cannot
  fix that. The fix is structural: fewer copies, and oracles that fail loudly when their target moves.
-CONTRADICTS WHAT I TOLD MARTIN: my 3 Sep housekeeping said "all five hold, checks green". The checks
+CONTRADICTS WHAT I TOLD THE OPERATOR: my 3 Sep housekeeping said "all five hold, checks green". The checks
  were green on a live killed claim in required reading, and CLAUDE.md carried false statuses.
 NEXT: rung 2 verify is largely done (both collapse-points verified by me). Spec next.
 

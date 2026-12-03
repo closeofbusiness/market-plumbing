@@ -815,7 +815,7 @@ Do not restate findings here. Status and detail stay in the home section named o
 
 
 
-MARTIN'S, NOT MINE: the Singh briefing (pushed by E-005, then again by E-017, then held for the Q3 bank filings by E-020; the date is the CALENDAR.tsv row, not
+THE OPERATOR'S, NOT MINE: the Singh briefing (pushed by E-005, then again by E-017, then held for the Q3 bank filings by E-020; the date is the CALENDAR.tsv row, not
 this line); the hermes-core fixes task.
 
 OUTSIDE PARCELS (orchestrator_outside):
@@ -887,7 +887,7 @@ Closed 31 Aug - 15 Sep, with evidence — do NOT restate findings here, read the
   ZK2 return (Gemini) _research/ZK2_verification_2026-08-31.md             | stands-with-amendment
   SB1 return (Grok)   _research/SB1_verification_2026-08-31.md             | 56/62; C-072, C-073
   Model routing       CLAUDE.md working rules + ~/.claude/skills/orchestrator_outside/SKILL.md
-Martin's, not mine: see "MARTIN'S, NOT MINE" above (the Singh send and the goal read-back are CALENDAR.tsv rows);
+The operator's, not mine: see "THE OPERATOR'S, NOT MINE" above (the Singh send and the goal read-back are CALENDAR.tsv rows);
 the hermes-core fixes task.
 Scripted/dated — CALENDAR.tsv is authoritative, query it, never copy it here:
   awk -F'\t' '$NF=="OPEN"' CALENDAR.tsv | sort | head

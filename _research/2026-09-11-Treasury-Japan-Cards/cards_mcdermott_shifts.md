@@ -1,4 +1,4 @@
-<!-- Paid research note and paid podcast transcripts (Martin's downloads): paraphrase only, quotes <=15 words. Sonnet agents, 11 Sep 2026. Index: 2026-09-11-Who-Buys-Treasuries-Synthesis.md -->
+<!-- Paid research note and paid podcast transcripts (the operator's downloads): paraphrase only, quotes <=15 words. Sonnet agents, 11 Sep 2026. Index: 2026-09-11-Who-Buys-Treasuries-Synthesis.md -->
 <!-- Paid podcast transcripts (The Grant Williams Podcast, Copper Tier subscription): paraphrased throughout; at most one verbatim quote per card, <=15 words. Written by a Sonnet agent, 11 Sep 2026, from the two transcript .txt files named in the task brief. Channel tags (a)-(f) per the project's stated taxonomy; "P" per the project's existing convention (seen in _research/2026-09-11-Green-Substack-Cards/) marking direct relevance to the core "what drives asset prices" question, distinct from the (a)-(f) mechanism channels. -->
 
 # US Treasury Demand and Japan/Pension/Insurer Flows — Key-Point Cards

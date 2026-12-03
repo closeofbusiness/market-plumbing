@@ -1,6 +1,6 @@
 # P3R — Grok's attack on the multiplier decision (returned 12 Sep 2026)
 
-Run by Martin in Cursor (read-only, research folder; web allowed for free copies) from
+Run by the operator in Cursor (read-only, research folder; web allowed for free copies) from
 `Parcel_P3R_Multiplier_Review_For_Grok_Cursor.md`. Condensed record by the supervisor; the full return is in the
 session transcript.
 

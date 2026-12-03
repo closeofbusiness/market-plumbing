@@ -13,7 +13,7 @@ the rates-versus-premium split reports — if higher real yields explain most of
 remaining room is small and a cheaper design (the spec's option (c), mandated and mechanical flows, as a
 calibration) is the proportionate next step; if a compressed risk premium is doing the work, the demand-system
 route (option (a)) becomes worth its cost and this RD is the right pilot for it.
-**Trigger to revisit:** the P2c return, or Martin overruling.
+**Trigger to revisit:** the P2c return, or the operator overruling.
 
 **Access facts established while writing the spec (all checked live, 12 Sep):** SEC's bulk 13F data sets and
 N-PORT data sets are free and reachable (200) — quarterly zips through 2026; S&P DJI's announcements page refuses

@@ -4,9 +4,9 @@
 that names the free primary source to check each figure against. Verification is ranked item D-G in
 `RESEARCH_STATE.md` section 5; several numbers also feed F1 and A1.
 
-**Sources.** All 17 posts (31 May - 6 Sep 2026) of his paid newsletter in Martin's Gmail: the inbox
+**Sources.** All 17 posts (31 May - 6 Sep 2026) of his paid newsletter in the operator's Gmail: the inbox
 holds 63 emails from the sender, 46 of them account notices, and nothing older than May 2026 (checked
-including trash and spam). The official Ep 61 transcript (The End Game, 8 Sep 2026, Martin's download).
+including trash and spam). The official Ep 61 transcript (The End Game, 8 Sep 2026, the operator's download).
 The corpus dossier `2026-09-11-Green-Passive-Bid-Corpus-Dossier.md`. Paid material: paraphrase only,
 quotes of 15 words or fewer. Per-post cards: `_research/2026-09-11-Green-Substack-Cards/`; Ep 61 claims
 and reconciliation: `_research/2026-09-11-Green-Ep61-Official-Claims.md`. The text below is the

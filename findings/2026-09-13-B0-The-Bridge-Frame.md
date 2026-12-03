@@ -1,6 +1,6 @@
 # B0 — The Bridge: stating the question we have to cross (13 Sep 2026)
 
-**Status: FRAME. Supervisor, not delegated.** Opens **Tier B**, a standing sub-project by Martin's
+**Status: FRAME. Supervisor, not delegated.** Opens **Tier B**, a standing sub-project by the operator's
 instruction of 13 Sep: *"let's also dig into the 'bridge we cannot cross'... We should be able to cross
 it, we just have not figure out how. Make this a core sub-project."*
 

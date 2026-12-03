@@ -1,4 +1,4 @@
-<!-- Paid newsletter (Martin's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
+<!-- Paid newsletter (the operator's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
 # Summary — Michael Green Substack, rows 53-58
 
 Theme: "flow, not fundamentals or skill, sets prices," applied first to active-manager underperformance (the equity passive bid), then extended to two new domains: leveraged/sector-ETF mechanics in semiconductors, and global bond-market term premia. A recurring question is who the marginal, price-insensitive buyer is — passive funds, leveraged-ETF holders, a new DRAM ETF, 401(k) bond flows, or departing Japanese insurers. New this batch: Green leaves Simplify to found Tier1 Alpha Asset Management, commercializing the flow-measurement research.

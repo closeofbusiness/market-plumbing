@@ -6,7 +6,7 @@ mapping scattered across rating-agency publications, and 2025–26 funding-desk 
 our files, so this parcel is fully self-contained: every grounding fact is carried inline, and the header
 table below records which project file each fact comes from, so the parcel itself is auditable.***
 
-## For Martin — how to run it
+## For the operator — how to run it
 
 - **Model:** Grok 4 with live search at the highest reasoning setting. One parcel at a time, as always.
 - **Send:** the single fenced block below, nothing else.

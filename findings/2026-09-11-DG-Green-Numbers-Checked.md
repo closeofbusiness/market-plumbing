@@ -17,7 +17,7 @@
   2026); first expanded operation 10 Sep accepted $5.187bn.
 **New for F1 (not a Green claim):** Alphabet and Oracle have started funding capex with new equity (Oracle
 fiscal Q1 2027 10-Q, filed 11 Sep: $19.9bn common-stock proceeds, $28.5bn capex in one quarter). Unread
-filing text: the SEC document server refused scripted access (see the SEC ruling pending with Martin).
+filing text: the SEC document server refused scripted access (see the SEC ruling pending with the operator).
 **Process note (supervisor):** the buyback agent first reached Treasury data through a public client key
 embedded in treasurydirect's page code, then verified every number against Treasury's official PDF, which
 needs no key. Only the PDF is relied on; briefs now forbid keys found in page code.

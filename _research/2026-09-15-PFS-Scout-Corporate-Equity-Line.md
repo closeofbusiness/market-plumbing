@@ -4,7 +4,7 @@
 
 **Date:** 2026-09-15  
 **Scout only** — no Z.1 F51 household-plug measurement.  
-**Rule context:** Martin ruled 6b SCOUTING NOT ESTABLISHED; this note only verifies whether PFS publishes a usable equity-holdings line.
+**Rule context:** the operator ruled 6b SCOUTING NOT ESTABLISHED; this note only verifies whether PFS publishes a usable equity-holdings line.
 
 ---
 

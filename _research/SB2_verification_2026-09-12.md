@@ -1,6 +1,6 @@
 # SB2 — Grok's check of the Singh briefing v4 (returned 12 Sep 2026)
 
-Run by Martin in Cursor (read-only, research folder) from `Parcel_SB2_Briefing_Verify_For_Grok_Cursor.md`.
+Run by the operator in Cursor (read-only, research folder) from `Parcel_SB2_Briefing_Verify_For_Grok_Cursor.md`.
 Condensed record by the supervisor; the full 60-row table is in the session transcript.
 
 **Result: 60 claims examined — 56 CONFIRMED, 2 REFUTED, 2 UNSUPPORTED.** Every figure in the panel table,

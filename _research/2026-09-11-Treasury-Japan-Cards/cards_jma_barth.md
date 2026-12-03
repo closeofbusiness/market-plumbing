@@ -1,4 +1,4 @@
-<!-- Paid research note and paid podcast transcripts (Martin's downloads): paraphrase only, quotes <=15 words. Sonnet agents, 11 Sep 2026. Index: 2026-09-11-Who-Buys-Treasuries-Synthesis.md -->
+<!-- Paid research note and paid podcast transcripts (the operator's downloads): paraphrase only, quotes <=15 words. Sonnet agents, 11 Sep 2026. Index: 2026-09-11-Who-Buys-Treasuries-Synthesis.md -->
 # Key-point cards: JMA (GPIF) and Grant Williams/Marvin Barth
 
 Note on tagging: the card template specifies channel tags "(a)-(f) and P." Only (a)-(f) are defined in

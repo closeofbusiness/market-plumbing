@@ -3,7 +3,7 @@
 **Status: CLAIMS, not data** — except where a row cites a project series, which is data. Serves channels
 (a), (c), (d) and (e); the term premium feeds the discount rate in every P attribution.
 
-**Sources.** Martin's downloads of the last two weeks, triaged: Japan Macro Advisors, "Yen Repatriation
+**Sources.** The operator's downloads of the last two weeks, triaged: Japan Macro Advisors, "Yen Repatriation
 Starts with the Whale" (10 Sep 2026, GPIF); Grant Williams podcast Ep 129 (Marvin Barth, 13 Aug), Ep 131
 (Andrew McDermott, 21 Aug) and "Shifts Happen" Ep 13 (Luke Gromen, 5 Aug). Excluded after a scan: Kaos
 Theory Ep 13 (Michael Every, geopolitics) and Ep 14 (Lakshmi Sreekumar, oil; one passing Treasury remark).
@@ -22,7 +22,7 @@ Jun 2026; `barth_cayman_hf_ust_trn` 1.85trn end-2024).
 - The strongest finding is the project's own: the Fed turned net Treasury buyer in 2026Q1 (Z.1). None of
   the outside sources notices it. Whether that is bills only (RMPs) needs the H.4.1 split — item A1.
 - `barth_cayman_hf_ust_trn` is Daniel Barth et al. (Fed staff, FEDS Note), NOT Marvin Barth (Ep 129).
-- European pension funds: no source here covers them (Martin expected some). Now scouting item E1.
+- European pension funds: no source here covers them (the operator expected some). Now scouting item E1.
 
 ---
 

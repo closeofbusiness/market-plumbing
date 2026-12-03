@@ -548,14 +548,14 @@ blocked on a purchase, do not cost one out. Free and online only.
 - **No policy or macroprudential recommendations.** Descriptive and quantitative only.
 - **No trade recommendations.** The persona panel outputs positions as an analytical device
   to force divergence; that framing must travel with them.
-- **The Hermes podcast corpus** (Martin's, private) is a lead source, never evidence: cite by episode id,
+- **The Hermes podcast corpus** (the operator's, private) is a lead source, never evidence: cite by episode id,
   paraphrase, quotes under 15 words, and name a speaker only where the episode roster binds the name.
   Its access recipe is deliberately NOT in this folder (Grok and Gemini read it): a Claude session has it in
-  local memory (`hermes-corpus-research-access`); anyone else asks Martin. Raw transcripts never go here.
-- **What may sit in this folder** (ruled by Martin 11 Sep, `THE_ASK.md` E-004): paraphrased notes of paid material
+  local memory (`hermes-corpus-research-access`); anyone else asks the operator. Raw transcripts never go here.
+- **What may sit in this folder** (ruled by the operator 11 Sep, `THE_ASK.md` E-004): paraphrased notes of paid material
   (newsletters, transcripts, research notes) and attributed quotes of 15 words or fewer. Never raw transcripts,
   raw emails, account or personal emails, or corpus access details. Grok and Gemini read this folder.
-- **SEC requests carry a declared contact** (ruled by Martin 12 Sep): `User-Agent: ThirdDerivativeResearch/1.0`
+- **SEC requests carry a declared contact** (ruled by the operator 12 Sep): `User-Agent: ThirdDerivativeResearch/1.0`
   for **sec.gov hosts only** — SEC's fair-access policy refuses undeclared tools on `www.sec.gov` (filing documents). Every
   other host gets `Mozilla/5.0 (compatible; ThirdDerivativeResearch/1.0; non-commercial research)` with NO address.
 - **Traps that have already cost time here** (25 Aug): a **matching rule is a hypothesis** — the same census

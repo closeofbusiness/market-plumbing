@@ -11,7 +11,7 @@ Vault copied into https://github.com/closeofbusiness/market-plumbing from the li
 - `shl2025r.pdf` and its appendix were committed. The first page names the Treasury, the New York Fed, and the Board together. Treated as a Treasury publication.
 - `data/history` CSVs whose `series.tsv` source is FiscalData, OFR, H.8, or a FRED id the pull script labels as a mirror of a Fed release were committed as our two-column caches of those series. Raw FRED and ALFRED files under `data/vintages/` were not. The FRED terms page was not read this session; the committed files are the script's cache, and the series identity is the Board or Treasury series named in `pull_series.py`.
 - `SEC_UA` is the User-Agent header value. Scripts that had the address hardcoded now read `os.environ["SEC_UA"]`. Nothing in the repo supplies a default.
-- The new commit uses the author already on `main` (`MartinS <289195898+martinukphd-art@users.noreply.github.com>`). The local git identity is the gmail address. It was not used for this commit, so the address is not added to a new commit object.
+- The new commit uses the author already on `main` (the GitHub account's no-reply address). The local git identity is the gmail address. It was not used for this commit, so the address is not added to a new commit object.
 
 ## Counts against the 24 Sep stamp
 

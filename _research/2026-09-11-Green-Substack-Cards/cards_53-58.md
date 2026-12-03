@@ -1,4 +1,4 @@
-<!-- Paid newsletter (Martin's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
+<!-- Paid newsletter (the operator's subscription): paraphrase only, quotes <=15 words. Written by Sonnet agents 11 Sep 2026; index: 2026-09-11-Green-Substack-And-Ep61-Synthesis.md -->
 # Michael Green (Substack) — key-point cards, manifest rows 53-58
 
 ## 2026-07-12 — You Can Lead a Horse to Water

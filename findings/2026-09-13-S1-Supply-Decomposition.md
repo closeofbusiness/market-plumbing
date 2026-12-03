@@ -12,7 +12,7 @@
 
 
 **Status: RESULT for the nonfinancial-corporate universe through 2026:Q1. Supervisor-verified.**
-Ranked item 1, Martin's instruction of 13 Sep. Data `data/supply_decomp/`.
+Ranked item 1, the operator's instruction of 13 Sep. Data `data/supply_decomp/`.
 
 ## The source we did not know existed
 
