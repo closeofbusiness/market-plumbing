@@ -10,8 +10,8 @@ non-commercial; no DTCC file or record is published; only derived statistics are
   - The supervisor re-specified it after the reviews; then a builder agent built it.
   - An independent verifier re-derived every headline number for 13 Oct 2026 with its own code, and all of them matched.
   - The spec, with the review amendments as section 17:
-    [`_research/2026-10-14-Swap-Tape-Ledger-Spec.md`](_research/2026-10-14-Swap-Tape-Ledger-Spec.md).
-- **Script:** [`bin/swap_tape_ledger.py`](bin/swap_tape_ledger.py), stdlib only.
+    [`_research/2026-10-14-Swap-Tape-Ledger-Spec.md`](../_research/2026-10-14-Swap-Tape-Ledger-Spec.md).
+- **Script:** [`bin/swap_tape_ledger.py`](../bin/swap_tape_ledger.py), stdlib only.
   - `selftest` runs 184 checks and three deliberately broken builds, and each broken build must fail a check.
   - `build` checks the New York trading window at the start of every run.
 - **Tables:** `data/swap_tape/`, with a column dictionary in its README and the source statement in its SOURCES file.

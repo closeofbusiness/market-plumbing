@@ -10,13 +10,13 @@ Official and private cross-border demand, FX hedges, the basis, and reserve recy
 
 ## Evidence
 
-Offshore-dollar and Cayman reconciliation series are in the monitor, from [`2026-08-30-N2a-Offshore-Dollar-Leg.md`](../2026-08-30-N2a-Offshore-Dollar-Leg.md). Examples, latest row only: BIS USD liabilities to Cayman nonbanks about **$1,025bn** in 2026:Q1; FX USD leg notional about **$113.5trn** in 2025:S2 on the key `fx_usd_leg_total_trn`. These are stocks and notionals. They are not an attribution.
+Offshore-dollar and Cayman reconciliation series are in the monitor, from [`2026-08-30-N2a-Offshore-Dollar-Leg.md`](../findings/2026-08-30-N2a-Offshore-Dollar-Leg.md). Examples, latest row only: BIS USD liabilities to Cayman nonbanks about **$1,025bn** in 2026:Q1; FX USD leg notional about **$113.5trn** in 2025:S2 on the key `fx_usd_leg_total_trn`. These are stocks and notionals. They are not an attribution.
 
 TIC July 2026 foreign net purchases of US equities were **+$2.8bn** for all countries, made of **−$10.6bn** by private (non-official) investors and **+$14.3bn** by official ones (SLT Table 1; the two figures differ in scope, not method, C-131). Source: [`_research/2026-09-17-TIC-July-2026.md`](../_research/2026-09-17-TIC-July-2026.md).
 
-A European pensions scout exists ([`2026-09-14-E1-European-Pensions-Scout.md`](../2026-09-14-E1-European-Pensions-Scout.md)). Dutch pension asset stocks are in the monitor. They are not an EGB curve result. GPIF assets are in the monitor (about **¥320trn** at 30 June 2026). A claim that GPIF will buy a stated amount of JGBs is someone else’s call on the calendar; it is not a result of this programme.
+A European pensions scout exists ([`2026-09-14-E1-European-Pensions-Scout.md`](../findings/2026-09-14-E1-European-Pensions-Scout.md)). Dutch pension asset stocks are in the monitor. They are not an EGB curve result. GPIF assets are in the monitor (about **¥320trn** at 30 June 2026). A claim that GPIF will buy a stated amount of JGBs is someone else’s call on the calendar; it is not a result of this programme.
 
-JGB and euro-area government-bond holders by sector and the yield decompositions are in R3 ([`2026-09-27-R3-JGB-And-Euro-Area-Bonds.md`](../2026-09-27-R3-JGB-And-Euro-Area-Bonds.md), tables in `data/r3_rates/`). The cross-currency basis is now measured from the public DTCC swap tape (1-5-year JPY/USD premium about halved in two years; EUR and GBP near zero), in [`2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md`](../2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md). That is the premium, not the hedge ratio, and not a price driver.
+JGB and euro-area government-bond holders by sector and the yield decompositions are in R3 ([`2026-09-27-R3-JGB-And-Euro-Area-Bonds.md`](../findings/2026-09-27-R3-JGB-And-Euro-Area-Bonds.md), tables in `data/r3_rates/`). The cross-currency basis is now measured from the public DTCC swap tape (1-5-year JPY/USD premium about halved in two years; EUR and GBP near zero), in [`2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md`](../findings/2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md). That is the premium, not the hedge ratio, and not a price driver.
 
 A primary-source HTML note on the cross-border Treasury basis trade sits in the Dropbox tree and was not copied. The programme’s own N2a note is the citation.
 

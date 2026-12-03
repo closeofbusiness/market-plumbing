@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Aggregate an all_positions_<month>.csv against the verified sponsor map from
-2026-08-24-Parcel-D8b-Conduit-Return.md section 2.1 / 2.1b. Keyword-matches issuer names
+findings/2026-08-24-Parcel-D8b-Conduit-Return.md section 2.1 / 2.1b. Keyword-matches issuer names
 (case-insensitive substring, catching spelling variants the way the definitive census is
 designed to) into the 19 named programme families, then rolls them into the same
 non-bank / bank / unattributed buckets used in the D8b writeup, so July and September are
@@ -19,7 +19,7 @@ FAMILY_KEYWORDS = {
     'Chesham': ['chesham'],
     'Verto': ['verto'],
     'Ionic': ['ionic'],
-    # Northcross's own site names these 8 programmes (2026-08-24-Parcel-D8b-Conduit-Return.md
+    # Northcross's own site names these 8 programmes (findings/2026-08-24-Parcel-D8b-Conduit-Return.md
     # section 2.1 + _research/D8b_Conduit_Scouting_Return.md P1#6) -- the sponsor's own name
     # "Northcross" never appears in N-MFP3 issuer strings.
     'Northcross': ['anglesea','longship','glencove','great bear','mainbeach','lion bay',

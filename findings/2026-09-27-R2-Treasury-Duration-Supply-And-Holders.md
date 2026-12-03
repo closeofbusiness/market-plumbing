@@ -7,10 +7,10 @@
   - whether duration grew faster than face value depends on the weighting (C-122);
   - the Fed's share is a range, not 4% (C-123);
   - the buyer table counted state and local pension funds twice, and placed offshore hedge funds in the wrong row (C-124).
-  The adjudication is at the end of [`_research/2026-09-27-R12R-Rates-Review-Return.md`](_research/2026-09-27-R12R-Rates-Review-Return.md).
-- **Script:** [`bin/r2_duration_supply.py`](bin/r2_duration_supply.py), written by a build agent to the supervisor's spec. The
+  The adjudication is at the end of [`_research/2026-09-27-R12R-Rates-Review-Return.md`](../_research/2026-09-27-R12R-Rates-Review-Return.md).
+- **Script:** [`bin/r2_duration_supply.py`](../bin/r2_duration_supply.py), written by a build agent to the supervisor's spec. The
   supervisor added the fixed-curve, par-weighted and DV01 measures.
-- **Tables:** [`data/r2_rates/`](data/r2_rates/). The 52 checks in `checks.csv` all pass. They test par totals, bills and the
+- **Tables:** [`data/r2_rates/`](../data/r2_rates/). The 52 checks in `checks.csv` all pass. They test par totals, bills and the
   Fed's holdings against MSPD Table 1 and the H.4.1. They do not test any duration figure, because no published series was found
   to test those against.
 - **Inputs, supply:** the Treasury's security-level Monthly Statement of the Public Debt (Table 3), the New York Fed's

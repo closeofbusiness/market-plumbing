@@ -9,8 +9,8 @@ German Bund as the benchmark.
   - Japan's breakeven share is a range, not two-fifths.
   - Germany's rise was not almost all real: market breakevens exist, and in 2026 they did about half or more.
   - The common pattern was stated too broadly.
-  The adjudication is at the end of [`_research/2026-09-28-R3R-JGB-EGB-Review-Return.md`](_research/2026-09-28-R3R-JGB-EGB-Review-Return.md).
-- **Script:** [`bin/r3_jgb_egb.py`](bin/r3_jgb_egb.py). **Tables:** [`data/r3_rates/`](data/r3_rates/).
+  The adjudication is at the end of [`_research/2026-09-28-R3R-JGB-EGB-Review-Return.md`](../_research/2026-09-28-R3R-JGB-EGB-Review-Return.md).
+- **Script:** [`bin/r3_jgb_egb.py`](../bin/r3_jgb_egb.py). **Tables:** [`data/r3_rates/`](../data/r3_rates/).
 - **Inputs,** fetched by the script and not redistributed:
   - Japan: the Ministry of Finance's daily JGB yields and its auction history; the JSDA's daily reference prices; the Bank of
     Japan's Flow of Funds, through its data API.
@@ -150,7 +150,7 @@ German Bund as the benchmark.
 | 2026-09-24 | 3.073 | 1.912 | 4.115 | #31 | 0.80 | 2.20 | 0.88 |
 
 On any one date the outstanding JGBi issues disagree by up to 19bp: on 30 Jun 2026, #29 gives 1.80% and #31 gives 1.99%.
-Every issue at every key date is in [`data/r3_rates/jp_breakeven_issues.csv`](data/r3_rates/jp_breakeven_issues.csv).
+Every issue at every key date is in [`data/r3_rates/jp_breakeven_issues.csv`](../data/r3_rates/jp_breakeven_issues.csv).
 
 **Germany and the euro area** (percent):
 

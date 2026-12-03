@@ -4,7 +4,7 @@
 """Full-census of N-MFP3 filings for named ABCP conduit programmes (D8b, 24 Aug 2026).
 Enumerates EVERY N-MFP3 filing in a filing month from the EDGAR form index (a full-text-search
 sample is not a census - C-053), fetches each primary XML, and matches issuer names against the
-verified sponsor->programme map (2026-08-24-Parcel-D8b-Conduit-Return.md).
+verified sponsor->programme map (findings/2026-08-24-Parcel-D8b-Conduit-Return.md).
 
   bin/census_nmfp3.py 2026-08     # filings filed in Aug 2026 = 31 Jul month-end data
 Writes census_nmfp3_hits_<month>.csv in the CWD; copy to data/vintages/nmfp3/ and append

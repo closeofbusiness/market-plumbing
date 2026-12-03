@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VINT = os.path.join(ROOT, "data", "vintages", "funding_identity_checks")
 OUT = os.path.join(ROOT, "data", "measurement_infra_checks")
 NOTE = "_research/measurement_infrastructure_reviews.md"
-HAND = "Shadow_Debt_Measurement_Handbook.md"
+HAND = "background/Shadow_Debt_Measurement_Handbook.md"
 
 
 class Missing(Exception):

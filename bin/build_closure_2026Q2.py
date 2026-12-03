@@ -2,7 +2,7 @@
 """
 build_closure_2026Q2.py
 
-Refreshes the N2c "funding closure" table (2026-08-29-N2c-The-Funding-Closure.md,
+Refreshes the N2c "funding closure" table (findings/2026-08-29-N2c-The-Funding-Closure.md,
 section 2: US Treasury absorption by sector, Z.1 flows) on the Federal Reserve's
 Z.1 release of 11 Sep 2026 (2026:Q2 data), and separately assembles the equity
 side (section 4: who holds/issues US corporate equities) from Z.1 F51.1.t data

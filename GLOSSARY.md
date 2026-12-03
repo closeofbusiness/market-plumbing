@@ -31,9 +31,9 @@ Definitions for the roles, codes, market terms, and file-name patterns used in t
 | Term | Meaning |
 |---|---|
 | nexus | The nonbank–bank nexus: nonbanks funding banks and dealers, and the collateral that moves between them (Pozsar and Singh, IMF Working Paper 11/289, December 2011). |
-| z_k | The wholesale share: nonbank wholesale funding W as a share of W plus M2, so z_k = W / (W + M2). See [the N2b note](2026-08-31-N2b-zk-The-Wholesale-Share.md). |
-| M, the multiplier | Dollars of market value per dollar of net buying. The programme has no central value for M. The published envelope is in the [P3 note](2026-09-11-P3-Price-Impact-Multiplier.md). |
-| JVZ | Jiang, Vayanos and Zheng, 2025, *Review of Financial Studies*, on passive investing and mega-firms. See [the P5iii note](2026-09-13-P5iii-Concentration-And-JVZ.md). |
+| z_k | The wholesale share: nonbank wholesale funding W as a share of W plus M2, so z_k = W / (W + M2). See [the N2b note](findings/2026-08-31-N2b-zk-The-Wholesale-Share.md). |
+| M, the multiplier | Dollars of market value per dollar of net buying. The programme has no central value for M. The published envelope is in the [P3 note](findings/2026-09-11-P3-Price-Impact-Multiplier.md). |
+| JVZ | Jiang, Vayanos and Zheng, 2025, *Review of Financial Studies*, on passive investing and mega-firms. See [the P5iii note](findings/2026-09-13-P5iii-Concentration-And-JVZ.md). |
 | Z.1, EFA | The Federal Reserve's Financial Accounts of the United States, and its Enhanced Financial Accounts. |
 | NFC, RoW | Non-financial corporates; the rest of the world. Both are sectors in Z.1. |
 | TIC, CSLT | Treasury International Capital data on cross-border flows. CSLT is a newer TIC securities dataset (Treasury notice of 21 May 2026). |
@@ -52,7 +52,7 @@ File names and folders in this repository follow the patterns below.
 
 | What you see | What it is |
 |---|---|
-| `2026-MM-DD-<code>-<Title>.md` | Findings notes, dated when written, at the repository root. The code in the name, such as P2a, N2c, or D8b, is the work item's label in [RESEARCH_STATE.md](RESEARCH_STATE.md) §5, and the title says what the note is about. A later note says so when it supersedes an earlier one. Dated notes with no work-item code are findings notes too, including filenames that contain Green, Guarantee-Stack, Oracle-RPO, or FERC-EL26. |
+| `2026-MM-DD-<code>-<Title>.md` | Findings notes, dated when written, in `findings/`. The code in the name, such as P2a, N2c, or D8b, is the work item's label in [RESEARCH_STATE.md](RESEARCH_STATE.md) §5, and the title says what the note is about. A later note says so when it supersedes an earlier one. Dated notes with no work-item code are findings notes too, including filenames that contain Green, Guarantee-Stack, Oracle-RPO, or FERC-EL26. |
 | `Parcel_*_For_Grok*.md`, `Parcel_*_For_Gemini*.md` | Parcels, as defined above. A reply is filed as a dated note ending in `-Return.md`, or under `_research/`. |
 | `Review_Prompt_For_*.md` | Historical. Dated topic parcels superseded them. |
 | [THE_ASK.md](THE_ASK.md) | The principal's instructions, verbatim. Each instruction is an E-number. |
@@ -61,12 +61,12 @@ File names and folders in this repository follow the patterns below.
 | [CORRECTIONS.md](CORRECTIONS.md) | The register of retracted claims. Withdrawn claims stay in the register. |
 | [CALENDAR.tsv](CALENDAR.tsv), [HANDOVER.tsv](HANDOVER.tsv) | `CALENDAR.tsv` holds dated obligations, including data releases and re-checks. `HANDOVER.tsv` is the agents' machine-written handover log. |
 | [CLAUDE.md](CLAUDE.md) | The operating manual for the AI agents. |
-| `Third_Derivative_*`, `Shadow_Debt_*`, `Collateral_*`, [Funding_Identity_First_Principles.md](Funding_Identity_First_Principles.md) | The two earlier workstreams this record grew out of. [Third_Derivative_Concept_Map.md](Third_Derivative_Concept_Map.md) is the concept map for the first, compiled 2 August 2026. [Where_The_Two_Workstreams_Meet.md](Where_The_Two_Workstreams_Meet.md) joins the two. |
+| `Third_Derivative_*`, `Shadow_Debt_*`, `Collateral_*`, [Funding_Identity_First_Principles.md](background/Funding_Identity_First_Principles.md) | The two earlier workstreams this record grew out of. [Third_Derivative_Concept_Map.md](background/Third_Derivative_Concept_Map.md) is the concept map for the first, compiled 2 August 2026. [Where_The_Two_Workstreams_Meet.md](background/Where_The_Two_Workstreams_Meet.md) joins the two. |
 | [answer/](answer/), [corrections/](corrections/) | Pointer folders. |
 | [dossiers/](dossiers/) | One short file per channel. A file states its own status. |
 | [monitor/](monitor/) | The series the live claims use, and when the next observation is released. |
 | [docs/](docs/) | The source of [What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/), the authoritative overview. The file is `index.html`. GitHub Pages publishes this folder from `main`. |
-| [2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md](2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md) | The evidence behind the page: each claim's grade, the findings note that owns it, and its caveats. |
+| [2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md](findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md) | The evidence behind the page: each claim's grade, the findings note that owns it, and its caveats. |
 | [data/](data/), [bin/](bin/) | Derived tables and the scripts that pull, compute, and check. [data/series.tsv](data/series.tsv) is the registry of series. |
 | [_research/](_research/) | Working notes, replies, and extracted primary sources. |
 | [Analysis/](Analysis/), [Report/](Report/) | Outputs of the earlier workstreams, including a forward-prediction register and HTML reports. |

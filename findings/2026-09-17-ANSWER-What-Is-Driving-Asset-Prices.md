@@ -1,9 +1,9 @@
 # The evidence behind the answer — what is driving asset prices, and where the money came from
 
 **Status: the evidence document behind the page [What Holds the Market Up](https://closeofbusiness.github.io/market-plumbing/), which is the authoritative overview since 14 October 2026 (E-022). Revised in place; last revised 14 October 2026 (first written 17 September, as the answer itself). Supersedes [`2026-09-14-SYN-What-We-Can-Say.md`](2026-09-14-SYN-What-We-Can-Say.md), which is now a pointer.**
-Serves the canonical goal in [`THE_ASK.md`](THE_ASK.md). Standard of evidence is **E-005**: a rough understanding with
+Serves the canonical goal in [`THE_ASK.md`](../THE_ASK.md). Standard of evidence is **E-005**: a rough understanding with
 bands, not proof to the last cent. We never pay for data. New to this repository? Its codes (C-, E-, P2a …) and abbreviations are
-explained in the [glossary](GLOSSARY.md).
+explained in the [glossary](../GLOSSARY.md).
 
 > **Every figure below is owned by one findings doc, named inline; where they differ, the findings doc is right.** Three of this fortnight's corrections (C-081, C-089, C-092)
 > were caused by a figure being copied into a second place and then going stale there. Read the pointer,
@@ -104,7 +104,7 @@ reads it from the Fed's quarterly CSV, sourced to LSEG SDC, and all five annual 
 > issuance series covers public and private firms — so the two were never like-for-like (C-108).
 
 Either way, an NFC-wide aggregate cannot tell you what happened to S&P 500 share counts — see §6 item 1 and
-[`_research/2026-09-18-EPS-Split-Spec.md`](_research/2026-09-18-EPS-Split-Spec.md). Roughly three-tenths of the
+[`_research/2026-09-18-EPS-Split-Spec.md`](../_research/2026-09-18-EPS-Split-Spec.md). Roughly three-tenths of the
 wrapper is *bond* ETFs — an equity-instrument line whose growth is partly a fixed-income product.
 
 > **Denominator, because it bites.** P1's "≈93% of the rise is revaluation" describes the **$123.7trn stock
@@ -132,9 +132,9 @@ wrapper is *bond* ETFs — an equity-instrument line whose growth is partly a fi
 - **The household line is a computed residual**, not a measurement. Its **issuer** side is now attributed to
   the wrapper; its **holder** side is still unsplit by legal entity (**C-084**), and after the Private Fund
   Statistics scout there is **no free route** to split it
-  → [`2026-09-14-HR-The-Household-Residual.md`](2026-09-14-HR-The-Household-Residual.md), [`_research/2026-09-15-PFS-Scout-Corporate-Equity-Line.md`](_research/2026-09-15-PFS-Scout-Corporate-Equity-Line.md).
+  → [`2026-09-14-HR-The-Household-Residual.md`](2026-09-14-HR-The-Household-Residual.md), [`_research/2026-09-15-PFS-Scout-Corporate-Equity-Line.md`](../_research/2026-09-15-PFS-Scout-Corporate-Equity-Line.md).
 - **Foreign flows are now instrumented.** TIC July landed 17 Sep off the new **CSLT** dataset (published
-  21 May 2026, first use by us) — see [`CALENDAR.tsv`](CALENDAR.tsv) and [`data/series.tsv`](data/series.tsv).
+  21 May 2026, first use by us) — see [`CALENDAR.tsv`](../CALENDAR.tsv) and [`data/series.tsv`](../data/series.tsv).
 - **Money creation is not the funding ceiling it was briefly claimed to be** (**C-089**): the deposit *stock*
   is several times the purchases, ETF creation is often in-kind, and the association is weak but positive
   → [`2026-09-14-A1-Money-Creation-Link.md`](2026-09-14-A1-Money-Creation-Link.md).
@@ -142,7 +142,7 @@ wrapper is *bond* ETFs — an equity-instrument line whose growth is partly a fi
 ## 3a. The channels the goal names, one by one
 
 *Added 17 Sep. The first version of this document named none of these five — it answered the equity-market
-half of the goal and was checked against its own spine rather than against [`THE_ASK.md`](THE_ASK.md). Each verdict below
+half of the goal and was checked against its own spine rather than against [`THE_ASK.md`](../THE_ASK.md). Each verdict below
 points at the doc that owns it.*
 
 | goal channel | verdict over this window | owner |

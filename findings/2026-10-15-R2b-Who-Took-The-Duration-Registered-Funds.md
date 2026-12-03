@@ -12,10 +12,10 @@ uses the SEC's free Form N-PORT files, which list every fund's holdings line by 
   - The supervisor re-specified it after the reviews; then a builder agent built it.
   - An independent verifier reproduced every headline number with its own code, to within a millionth of a billion dollars.
   - The spec, with the reviews' amendments as section 10:
-    [`_research/2026-10-14-NPORT-Treasury-Duration-Spec.md`](_research/2026-10-14-NPORT-Treasury-Duration-Spec.md).
-- **Script:** [`bin/nport_treasury_duration.py`](bin/nport_treasury_duration.py). Its tests are in
-  [`bin/test_nport_treasury_duration.py`](bin/test_nport_treasury_duration.py) and run before every build. The Z.1 inputs come
-  from [`bin/nport_fetch_z1.py`](bin/nport_fetch_z1.py).
+    [`_research/2026-10-14-NPORT-Treasury-Duration-Spec.md`](../_research/2026-10-14-NPORT-Treasury-Duration-Spec.md).
+- **Script:** [`bin/nport_treasury_duration.py`](../bin/nport_treasury_duration.py). Its tests are in
+  [`bin/test_nport_treasury_duration.py`](../bin/test_nport_treasury_duration.py) and run before every build. The Z.1 inputs come
+  from [`bin/nport_fetch_z1.py`](../bin/nport_fetch_z1.py).
 - **Tables:** `data/nport/tsy_*.csv`. `tsy_checks.csv` is the build's own gate: 0 failures.
 - **Inputs:**
   - the SEC's quarterly N-PORT data sets, 2024Q1 to 2026Q3: eleven zips, sha256 in `tsy_file_stats.csv`, kept outside the

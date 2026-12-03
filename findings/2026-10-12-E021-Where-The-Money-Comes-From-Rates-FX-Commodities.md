@@ -72,7 +72,7 @@ C-146; Grok's K1 review, 13 Oct, and g5 review, 17 Oct).**
   on 6 Oct (futures only; C-142, C-146). The Strategic Petroleum Reserve fell 130 mb since
   end-2025 while the WTI price went from $60 to about $97. The stock draws are measured; how the rise splits between supply
   disruption and financial demand is not.
-- **Crude, ICE Brent.** Measured since 15 Oct by [`bin/pull_ice_brent_cot.py`](bin/pull_ice_brent_cot.py) into `data/ice_brent/`,
+- **Crude, ICE Brent.** Measured since 15 Oct by [`bin/pull_ice_brent_cot.py`](../bin/pull_ice_brent_cot.py) into `data/ice_brent/`,
   under E-025. Only derived statistics are published (nets, their changes and one share of open interest), and ICE is cited.
   - **Managed money's futures-only net long moved in two legs.**
     - 126,906 contracts on 30 Dec 2025;
@@ -250,7 +250,7 @@ Quarter by quarter, the supervisor's computation from the CFTC file on disk (six
 ## Grok's source hunt, 13 Oct: what it adds
 
 Six research parcels went to Grok in Cursor; the full returns and the URLs it fetched are in
-[`_research/2026-10-13-Grok-Wave-Reviews-Return.md`](_research/2026-10-13-Grok-Wave-Reviews-Return.md). One figure from each was
+[`_research/2026-10-13-Grok-Wave-Reviews-Return.md`](../_research/2026-10-13-Grok-Wave-Reviews-Return.md). One figure from each was
 checked at source by the supervisor, and all matched except the PNC catalogue, which would not download.
 
 - **Hedge ratios: no single number exists.** The published ratios cover identifiable books, from about 20% to about 75%:
@@ -296,7 +296,7 @@ On 14 Oct the principal asked for every item on the ranked list of further rates
 Each item went to Grok 4.7 through the fenced Cursor lane, with the instruction to run its first test on free public data. The
 supervisor then re-fetched at least one figure per item at source with the neutral User-Agent, and re-derived the arithmetic
 where the inputs allowed. All fifteen returns, verbatim apart from quotes cut to twelve words, with the supervisor's check at the
-head of each, are in [`_research/2026-10-14-Grok-G4-Returns.md`](_research/2026-10-14-Grok-G4-Returns.md). These are first
+head of each, are in [`_research/2026-10-14-Grok-G4-Returns.md`](../_research/2026-10-14-Grok-G4-Returns.md). These are first
 tests. None of them makes a flow the cause of a price.
 
 **What the first tests found**

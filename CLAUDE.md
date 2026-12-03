@@ -281,10 +281,10 @@ collateral. Two mechanisms in most treatments; one interlock in theirs.
 - **The collateral leg** — covered, and the finding is largely *negative*: reuse intensity is
   flat, the multiplier is down ~36% from its 2023 peak (annual means, 2026 to 12 Aug; reproduced 8 Oct by
   `bin/build_collateral_multiplier.py`), and this is a permissive condition
-  rather than a proximate source. See `Shadow_Debt_Channel_Map.md` (repo channel) and
-  `2026-08-21-Singh-And-The-Two-Circuits.md`.
+  rather than a proximate source. See `background/Shadow_Debt_Channel_Map.md` (repo channel) and
+  `findings/2026-08-21-Singh-And-The-Two-Circuits.md`.
 - **The money leg** — **built and joined 15 Sep (N4).** Its status lives in `RESEARCH_STATE.md` §1.0, not here.
-  (`2026-08-21-Safe-Asset-Share-Reexamined.md:179` said institutional cash pools *"were not measured by anyone
+  (`findings/2026-08-21-Safe-Asset-Share-Reexamined.md:179` said institutional cash pools *"were not measured by anyone
   here"*; that was true on 21 Aug.)
 - **The interlock itself** — **has a 15 Sep result (N4), mixed on 2024;** status in `RESEARCH_STATE.md` §1.0.
   The channel map is nine silos each asked *"is it money creation?"*; the interlock surfaces in each channel's
@@ -318,7 +318,7 @@ reuse reconstruction.
 operating control* — is an asset-level test. Workstream B measures whether the system can
 execute that test at all. Both independently concluded the binding constraint is the same:
 the loss sits with holders under no compulsion to mark it, and the transfer machinery is
-balance-sheet constrained anyway. Read `Where_The_Two_Workstreams_Meet.md`.
+balance-sheet constrained anyway. Read `background/Where_The_Two_Workstreams_Meet.md`.
 
 > Naming note: the original brief said "Ken Griffith"; the subject is Kenneth C. Griffin.
 
@@ -329,13 +329,13 @@ balance-sheet constrained anyway. Read `Where_The_Two_Workstreams_Meet.md`.
 The corpus is roughly 4× a context window. An agent that reads everything wastes its budget;
 an agent that reads nothing re-derives settled findings. Read **your role's column only**.
 
-**The two nexus source documents are `always` for every role.** `2026-08-22-Nexus-WP11289-Read.md`
+**The two nexus source documents are `always` for every role.** `findings/2026-08-22-Nexus-WP11289-Read.md`
 carries the mechanism read at source — reverse maturity transformation, the
 asset-manager-to-bank claim, the `z_k` decomposition — plus the working IMF retrieval route
 and the adjudication of the Gemini return. Read it before `Nexus-Primary-Sources.md`, whose
 "framework from abstracts" caveat it supersedes.
 
-**`2026-08-22-Nexus-Primary-Sources.md` is `always` for every role** despite being new and
+**`findings/2026-08-22-Nexus-Primary-Sources.md` is `always` for every role** despite being new and
 small: it is the only document that reads the goal's primary sources rather than citing them,
 and it carries the retrieval routes (which hosts serve PDFs and which 403), Pozsar's
 inclusion test, and the net-vs-gross rule (C-042). Reading it costs 3k and prevents a repeat of
@@ -350,10 +350,11 @@ the improvised-channel problem. The extracted source text sits in
 | `DISCLAIMER.md` | 1k | public disclaimer — personal opinion unconnected to any employer, not advice, academic and entertainment purposes, no warranty or liability (principal's request, 14 Oct) | — | ✓ |
 | `REPRODUCE.md` | 1k | public how-to — run the checks, recompute a figure, set SEC_UA, inputs not redistributed, view the page locally | — | ✓ |
 | **`CHARTER.md`** | 2k | public charter — the question, markets in scope, rules. It quotes the goal; the goal's authority is `THE_ASK.md` | — | ✓ |
-| `answer/` | — | POINTER to the page `docs/index.html` and the evidence note `2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md` (E-022; was E-011) | — | — |
+| `answer/` | — | POINTER to the page `docs/index.html` and the evidence note `findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md` (E-022; was E-011) | — | — |
 | `corrections/` | — | POINTER to `CORRECTIONS.md` (E-011) | — | — |
 | `dossiers/` | 13 files | public per-channel summaries; each points at the findings doc that owns its numbers | — | ✓ |
 | `monitor/` | 1 file | public extract of `data/series.tsv` and `CALENDAR.tsv`; those win where they differ | — | — |
+| `findings/` · `parcels/` · `background/` | ~80 / 30 / 9 files | **Moved here from the root on 3 Dec.** `findings/`: the dated findings notes (`YYYY-MM-DD-*.md`). `parcels/`: briefs sent to outside models (`Parcel_*`, `Review_Prompt_*`). `background/`: the two earlier workstreams. Other files may still name these by bare file name: look in the folder. Put new ones there, not in the root | if cited | if cited | if cited |
 | `docs/` | 1 page | the public web page "What Holds the Market Up" (`index.html`). It is the authoritative overview (E-022, 14 Oct); the ANSWER note is the evidence behind it. It is also the source the claude.ai artifact is published from (E-012). GitHub Pages serves it at https://closeofbusiness.github.io/market-plumbing/ (E-014) | — | if presenting |
 | `data/series.tsv` · `bin/pull_series.py` | — | **query** | **query** | **query** |
 | `data/vintages/` (FINRA, ALFRED snapshots) · `Report/*.html` (outputs) | — | if vintage | if vintage | if presenting |
@@ -361,150 +362,150 @@ the improvised-channel problem. The extracted source text sits in
 | `CALENDAR.tsv` | **query only** (`bin/check.sh --handover` for overdue, `--todo` for the next 45 days) | **always** | **always** | **always** |
 | `HANDOVER.tsv` | **query only** (`bin/check.sh --handover`) — machine-written, append-only, one row per work parcel; never hand-edit | **always** | **always** | **always** |
 | **`RESEARCH_STATE.md`** | **by section — never whole** (exceeds the Read cap; `bin/check.sh --todo` first) | **always** | **always** | **always** |
-| **`2026-08-22-Nexus-WP11289-Read.md`** | **4k** | **always** | **always** | **always** |
-| **`2026-08-22-Parcel-A-Interlock-Return.md`** | 3k | ✓ | ✓ | ✓ |
-| **`2026-08-22-Parcel-B-Numbers-Return.md`** | 3k | ✓ | **✓** | ✓ |
-| **`2026-08-22-Parcel-C-FERC-Return.md`** | 3k | if RTO/FERC | ✓ | ✓ |
-| **`2026-08-22-Parcel-D1-Scouting-Return.md`** | 3k | if D1 | ✓ | ✓ |
-| **`2026-08-22-D1-Bill-Supply-vs-Shadow-Money.md`** | **3k** | **✓** | **✓** | **✓** |
-| **`2026-08-22-D2-Who-Holds-The-AI-Paper.md`** | **3k** | **✓** | **✓** | **✓** |
-| **`2026-08-23-FT-Harvest-ABCP-Conduits-And-Equity-Repo.md`** | 2k | ✓ | ✓ | ✓ |
-| **`2026-08-23-D3-Cash-Pools-vs-Asset-Management-Structure.md`** | **6k** | **✓** | **✓** | **✓** |
-| **`2026-08-23-Parcel-N3-Collateral-Return.md`** | **5k** | **✓ (collateral leg: CCP IM, FICC sponsored, Singh Table 2, re-use negatives)** | ✓ | ✓ |
-| **`2026-08-23-Parcel-D8-Clearing-Return.md`** | **4k** | **✓ (Treasury clearing: the 2026 sponsored plateau answered; mandate dates; CME/ICE status; Actrix; GSD monthly)** | ✓ | ✓ |
-| **`2026-08-24-Parcel-D8b-Conduit-Return.md`** | **3k** | **✓ (verified sponsor→programme map; MMF conduit census 31 Jul; AIR TRF route)** | ✓ | ✓ |
-| **`2026-08-24-D9-Does-The-AI-Complex-Fund-Itself.md`** | **3k** | **✓ (hyperscaler cash pools' corporate-bond holdings; no issuer detail exists)** | ✓ | ✓ |
-| **`2026-08-29-D6-Stablecoins-Fifth-Cash-Pool.md`** | **2k** | **✓ (the fifth pool is the issuer; engine 5 stalled in 2026; C-062 scorecard)** | ✓ | ✓ |
-| **`2026-08-29-N2c-The-Funding-Closure.md`** | **3k** | **✓ BUT READ §7 FIRST — the N2cR review overturned most of its conclusions (C-063/064/065); table survives, causal narrative retracted** | ✓ | ✓ |
-| **`2026-08-25-N3-Singhs-Denominator-Reconciled.md`** | **3k** | **✓ BUT READ §8 — our velocity measurement is mechanism-signed (C-061) and Singh's figure is recorded as a named conflicting measurement; the source base grew substantially** | ✓ | ✓ |
-| **`2026-08-30-D10-Reuse-On-The-Measured-Chain.md`** | **3k** | **✓ (the dealer re-use measurement and its review; §6 = D10R review; C-066/067 strikes)** | ✓ | ✓ |
-| **`2026-08-30-N2a-Offshore-Dollar-Leg.md`** | **3k** | **✓ (the offshore dollar leg measurement: BIS LBS deposits, the Cayman repo hole triangulation, and the FX-swap layer; §7 = N2aR review, C-069 strikes)** | ✓ | ✓ |
-| **`2026-08-31-N2b-zk-The-Wholesale-Share.md`** | **4k** | **✓ READ §7 THEN §8 — §7 is the C-070 correction (v1 headline struck), §8 is the v2 perimeter test that settles the wholesale-share measurement on the widest perimeter, passed adversarial review, carried by N4 15 Sep** | ✓ | ✓ |
-| **`2026-08-31-N3v4-Singh-Reconciliation.md`** | **3k** | **✓ if Singh/velocity — his Figure-3 US panel rebuilt from the 2017 filings; numerator confirmed as the PERMITTED line; §2b carries the vintage rule (C-071) and the C-072/073 strikes** | ✓ | ✓ |
-| `2026-08-30-FERC-EL26-Informational-Reports.md` | 2k | if RTO/FERC or D9 demand-side | ✓ | ✓ |
+| **`findings/2026-08-22-Nexus-WP11289-Read.md`** | **4k** | **always** | **always** | **always** |
+| **`findings/2026-08-22-Parcel-A-Interlock-Return.md`** | 3k | ✓ | ✓ | ✓ |
+| **`findings/2026-08-22-Parcel-B-Numbers-Return.md`** | 3k | ✓ | **✓** | ✓ |
+| **`findings/2026-08-22-Parcel-C-FERC-Return.md`** | 3k | if RTO/FERC | ✓ | ✓ |
+| **`findings/2026-08-22-Parcel-D1-Scouting-Return.md`** | 3k | if D1 | ✓ | ✓ |
+| **`findings/2026-08-22-D1-Bill-Supply-vs-Shadow-Money.md`** | **3k** | **✓** | **✓** | **✓** |
+| **`findings/2026-08-22-D2-Who-Holds-The-AI-Paper.md`** | **3k** | **✓** | **✓** | **✓** |
+| **`findings/2026-08-23-FT-Harvest-ABCP-Conduits-And-Equity-Repo.md`** | 2k | ✓ | ✓ | ✓ |
+| **`findings/2026-08-23-D3-Cash-Pools-vs-Asset-Management-Structure.md`** | **6k** | **✓** | **✓** | **✓** |
+| **`findings/2026-08-23-Parcel-N3-Collateral-Return.md`** | **5k** | **✓ (collateral leg: CCP IM, FICC sponsored, Singh Table 2, re-use negatives)** | ✓ | ✓ |
+| **`findings/2026-08-23-Parcel-D8-Clearing-Return.md`** | **4k** | **✓ (Treasury clearing: the 2026 sponsored plateau answered; mandate dates; CME/ICE status; Actrix; GSD monthly)** | ✓ | ✓ |
+| **`findings/2026-08-24-Parcel-D8b-Conduit-Return.md`** | **3k** | **✓ (verified sponsor→programme map; MMF conduit census 31 Jul; AIR TRF route)** | ✓ | ✓ |
+| **`findings/2026-08-24-D9-Does-The-AI-Complex-Fund-Itself.md`** | **3k** | **✓ (hyperscaler cash pools' corporate-bond holdings; no issuer detail exists)** | ✓ | ✓ |
+| **`findings/2026-08-29-D6-Stablecoins-Fifth-Cash-Pool.md`** | **2k** | **✓ (the fifth pool is the issuer; engine 5 stalled in 2026; C-062 scorecard)** | ✓ | ✓ |
+| **`findings/2026-08-29-N2c-The-Funding-Closure.md`** | **3k** | **✓ BUT READ §7 FIRST — the N2cR review overturned most of its conclusions (C-063/064/065); table survives, causal narrative retracted** | ✓ | ✓ |
+| **`findings/2026-08-25-N3-Singhs-Denominator-Reconciled.md`** | **3k** | **✓ BUT READ §8 — our velocity measurement is mechanism-signed (C-061) and Singh's figure is recorded as a named conflicting measurement; the source base grew substantially** | ✓ | ✓ |
+| **`findings/2026-08-30-D10-Reuse-On-The-Measured-Chain.md`** | **3k** | **✓ (the dealer re-use measurement and its review; §6 = D10R review; C-066/067 strikes)** | ✓ | ✓ |
+| **`findings/2026-08-30-N2a-Offshore-Dollar-Leg.md`** | **3k** | **✓ (the offshore dollar leg measurement: BIS LBS deposits, the Cayman repo hole triangulation, and the FX-swap layer; §7 = N2aR review, C-069 strikes)** | ✓ | ✓ |
+| **`findings/2026-08-31-N2b-zk-The-Wholesale-Share.md`** | **4k** | **✓ READ §7 THEN §8 — §7 is the C-070 correction (v1 headline struck), §8 is the v2 perimeter test that settles the wholesale-share measurement on the widest perimeter, passed adversarial review, carried by N4 15 Sep** | ✓ | ✓ |
+| **`findings/2026-08-31-N3v4-Singh-Reconciliation.md`** | **3k** | **✓ if Singh/velocity — his Figure-3 US panel rebuilt from the 2017 filings; numerator confirmed as the PERMITTED line; §2b carries the vintage rule (C-071) and the C-072/073 strikes** | ✓ | ✓ |
+| `findings/2026-08-30-FERC-EL26-Informational-Reports.md` | 2k | if RTO/FERC or D9 demand-side | ✓ | ✓ |
 | `2026-08-30-Singh-Ask.md` | — | **PRIVATE since 24 Sep (E-011)** — not in this repo; the Dropbox companion's `private/2026-08-30-Singh-Ask.md` | — | — |
 | `_research/D8b_D8c_conduit_sponsor_evidence_2026-08-24.md` | 1k | if re-checking a conduit sponsor | — | — |
-| **`2026-08-22-Nexus-Primary-Sources.md`** | **3k** | **always** | **always** | **always** |
-| **`2026-09-11-Green-Substack-And-Ep61-Synthesis.md`** | 9k | if channel (d), D-G or F1 — the entry point on Green | ✓ | ✓ |
-| **`2026-09-11-Who-Buys-Treasuries-Synthesis.md`** | 7k | if channel (a), (c) or the term premium | ✓ | ✓ |
-| **`2026-09-11-P1-Equity-Net-Buyers.md`** | 4k | if P attribution or any channel's net-buyer role | ✓ | ✓ |
-| **`2026-09-11-P3-Price-Impact-Multiplier.md`** | 4k | if pricing any flow (the M decision) | ✓ | ✓ |
-| **`2026-09-18-EPS-Split.md`** | 4k | if P2a / earnings share / buybacks — EPS split: 69% profit / 13% accretion / 18% multiple of price | ✓ | ✓ |
-| **`2026-09-22-W2-AI-Paper-Composition.md`** | 4k | **READ ITS ADJUDICATION BANNER FIRST** — if AI debt / who funds the build-out / bank money creation. Long money holds the bulk of corporate bonds at sector level, not measured for the AI names (C-139); money funds about $3.4bn under AI names (a name-search floor; ~$4.25bn with Apple; C-138), mostly as repo collateral financing dealers rather than the companies (C-120); bank C&I is industry exposure, ~$250bn of it pre-dating the boom (C-115). Grok drafted, supervisor adjudicated (E-008) | ✓ | ✓ |
-| **`2026-09-27-RV1-Drawdown-Sizing.md`** | 2k | if undrawn bank lines / fragility / fast money creation. Sizes a 2020-type drawdown on the $987bn NDFI and ~$300bn AI-adjacent undrawn stocks (HYPOTHESIS); the precedent figures were re-read at source | ✓ | ✓ |
-| **`2026-09-27-R1-Treasury-10y-Decomposition.md`** | 3k | if rates / Treasury yields / term premium. The first rates pass, corrected after the R12R review (C-125): real yields did almost all of the 10-year's rise, and the front end led after February 2026. The term-premium split is HYPOTHESIS: models and surveys agree on the next four years and disagree on years 5–10. Tables in `data/r1_rates/` | ✓ | ✓ |
-| **`2026-09-27-R2-Treasury-Duration-Supply-And-Holders.md`** | 3k | if Treasury supply / duration / who bought Treasuries. Corrected after the R12R review (C-122 to C-124): the public absorbed ~36% more 10-year equivalents at constant prices, though par-weighted duration grew no faster than face value; the Fed's share is 4% to ~13% by measure; the buyer table's household row is likely to be largely offshore hedge funds that TIC misses. Which buyers took the duration is HYPOTHESIS. Tables in `data/r2_rates/` | ✓ | ✓ |
-| **`2026-09-27-R3-JGB-And-Euro-Area-Bonds.md`** | 4k | if JGBs / euro-area or German government bonds / BoJ or ECB balance sheets. First pass, corrected after the R3R review (C-126 to C-128): the 10-year JGB +243bp, of which breakeven 82-97bp (a third to two-fifths, by issue choice); the Bund +156bp, mostly real over the window (real in 2024–25, measured 8 Oct; C-127 update) but about half or more inflation compensation in 2026 (linker breakevens); Japan's public took 16–25% more JGB rate risk at constant yields (8 Oct follow-up); term premium not measured. Banks and public pensions absorbed the BoJ's net reduction; banks and foreign investors the Eurosystem's. Tables in `data/r3_rates/` | ✓ | ✓ |
-| **`2026-10-12-E021-Where-The-Money-Comes-From-Rates-FX-Commodities.md`** | 4k | if rates, FX or commodity FLOWS: who buys and sells, funding, in or out, free series, how to measure change, literature. First pass (E-021), two lanes (in-house plus Gemini), not yet reviewed from outside; raw returns in `_research/2026-10-12-E021-*` | ✓ | ✓ |
-| **`2026-10-15-R2b-Who-Took-The-Duration-Registered-Funds.md`** | 2k | if who holds Treasury duration / registered funds / N-PORT. Registered funds took $549bn of the public's +$3,218bn of 10-year equivalents on their own N-PORT filings (17%), $450bn scaled to Z.1 (14%): the pre-registered first-order line ($460bn) is straddled, so the verdict is NOT ESTABLISHED; in 2026H1 they took 23-29%, well above their 15% share. Cash Treasuries only. Tables in `data/nport/tsy_*.csv` | ✓ | ✓ |
-| **`2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md`** | 2k | if swap spreads / CPI swaps vs TIPS / cross-currency basis / hedging cost. A daily ledger from the DTCC public swap tape (E-024: scripted against DTCC's terms, derived statistics only), 14 Oct 2024 to 13 Oct 2026: US swap spreads negative at every tenor (10y -39bp, 30y -65bp on 13 Oct), most negative in April 2025; CPI swaps about +13bp over the TIPS breakeven at 10y; the JPY/USD basis halved (-48bp to -22bp). Tables in `data/swap_tape/` | ✓ | ✓ |
-| **`2026-10-18-E021-Builds-3-6-Results.md`** | 1k | if oil positioning lead-lag / yen vs rate gap / gold vs real yields / global yield comovement / JODI world oil ledger. Four tests set in advance plus a JODI dry run (18 Oct): oil positions do not lead next-week prices (AGAINST, WTI and Brent); the US-Japan 2y gap points the other way for the yen since Mar 2024; gold about -7.7% per point of real yield 2006-26, weaker since Dec 2021; yield comovement 0.78 -> 0.71, INCONCLUSIVE. JODI test runs after 21 Oct. Data in `data/cot_horizons/`, `data/fx_rate_gap/`, `data/gold_real_yield/`, `data/r15_yield_comovement/`, `data/jodi_oil/` | ✓ | ✓ |
-| **`2026-11-13-CV1-Result.md`** | 1k | if AI and corporate confidence / idle corporate cash funding capex / the "capital velocity" thesis. The principal's thesis (13 Nov) that AI lowers managers' uncertainty so firms spend idle cash on capex and M&A, tested blind on free data: every leg AGAINST. SBU firms' own sales uncertainty rose (3.03 -> 3.98), non-AI investment flat at about 8% of GDP, ex-AI listed firms' median capex slowed, nonfinancial corporate liquid assets +38% 2022Q4-2025Q4. Ex-post write-down test due 2029. Data in `data/cv1_confidence_velocity/`, `data/cv1_stage2_uncertainty/` | ✓ | ✓ |
-| **`2026-09-21-W3-Tax-Decomposition.md`** | 4k | **READ ITS C-096 BANNER FIRST** — if earnings / tax act / W1 leak. ETR 27.4%→19.6%; tax 9.5% of EPS growth; restated claim 74.5%. Task 1 stands; Task 2's verdict is rescoped to a tighter ceiling, and its firm panel landed 24 Sep (C-097 update; the raw Z.1 pulls did not) | ✓ | ✓ |
-| **`2026-09-20-W1-The-Leak-Objection.md`** | 2k | if the leak / two-circuits / who sold — the ceiling is the $3,643.7bn seller-side flow, and the pension+insurance channel is $938.4bn (C-094) | ✓ | ✓ |
-| `2026-09-18-EPS-Split-POINTER.md` | <1k | pointer only, no figures — read the EPS-Split doc and its C-093 banner | — | — |
-| **`2026-09-11-P2a-Return-Decomposition.md`** | 4k | if the fundamentals benchmark (e) or P attribution | ✓ | ✓ |
-| **`2026-09-11-DG-Green-Numbers-Checked.md`** | 5k | if channel (d), D-G or F1 | ✓ | ✓ |
-| **`2026-09-15-DG-Remainder-Leveraged-ETF-Flows.md`** | 5k | if D-G / Green leveraged ETFs (G-008..G-014) | ✓ | ✓ |
-| `2026-09-11-I1-IPO-Scout.md` | 4k | if I (the IPO boom) | ✓ | — |
-| **`2026-09-12-F1-AI-Funding-Filings.md`** | 5k | if F (AI funding) or channel (d) supply | ✓ | ✓ |
-| **`2026-09-12-P2b-Top10-Earnings-vs-Weight.md`** | 4k | if concentration, channel (d) vs (e) | ✓ | ✓ |
-| **`2026-09-12-I1b-IPO-Prospectus-Facts.md`** | 4k | if I (the IPO boom) — supersedes the scout's 2026 figures | ✓ | ✓ |
-| **`2026-09-12-ATT0-First-Attribution.md`** | 5k | **always, before sizing any channel against prices** | ✓ | ✓ |
-| **`2026-09-12-P2c-Rates-vs-Risk-Premium.md`** | 4k | **always, with ATT0 — what holds valuations up** | ✓ | ✓ |
-| **`2026-09-12-F1-Funding-Table.md`** | 5k | if F (AI funding) — the closure table | ✓ | ✓ |
-| **`2026-09-12-Parcel-RET1-Retirement-Flows-Return.md`** | 6k | if retirement flows or the passive bid — READ THE HEADER FIRST: the net flows are not market flows | ✓ | ✓ |
-| **`2026-09-13-B0-The-Bridge-Frame.md`** | 4k | **always, with P2c — the money-to-price question and the bound on it** | ✓ | ✓ |
-| **`2026-09-13-S1-Supply-Decomposition.md`** | 5k | if supply, issuance, buybacks or the AI build-out — the record issuance is PRIVATE | ✓ | ✓ |
-| **`2026-09-13-P5ii-Growth-Versus-Risk.md`** | 4k | **always, with P2c — whether the compression is risk or growth is UNRESOLVED** | ✓ | ✓ |
-| **`2026-09-13-P5iii-Concentration-And-JVZ.md`** | 4k | if concentration, the passive bid or Green — the pattern is there, the flow link is not | ✓ | ✓ |
-| **`2026-09-13-E2-Earnings-Quality-Useful-Lives.md`** | 3k | if earnings quality or the earnings-share finding (71.0% to 82.3% across the two endpoints, C-100) — 5-12%, main finding survives | ✓ | ✓ |
-| **`2026-09-14-P5iv-Third-Premium-Measure.md`** | 4k | **always, with P2c and P5ii — the third measure; its SPLIT is dead (C-082), the direction is not** | ✓ | ✓ |
-| **`2026-09-14-E1-European-Pensions-Scout.md`** | 4k | if European pensions, the long end or duration demand — the transition is a RELABELLING | ✓ | ✓ |
-| **`2026-09-14-P5i-Event-Study-Result.md`** | 4k | **always, with P5ii and P5iv — 2024 accrued as DRIFT, not on news** | ✓ | ✓ |
-| **`2026-09-14-HR-The-Household-Residual.md`** | 3k | **always — the household line is a PLUG; read ETF1 then LIT1 (C-081/C-083/C-084)** | ✓ | ✓ |
-| **`2026-09-15-ETF1-Identity-Net-Of-ETF.md`** | 4k | **always, with SYN — issuance identity net of ETF shares; bond ETFs are 30% of the wrapper** | ✓ | ✓ |
-| **`2026-09-15-LIT1-Residual-Literature.md`** | 4k | **always, with HR — tax recoding is not an entity census of the plug (C-084)** | ✓ | ✓ |
-| **`2026-09-15-N4-Scale-Timing-Bound.md`** | 4k | **always, with SYN — 2024 wholesale expansion was the RRP handoff; C-085** | ✓ | ✓ |
-| **`2026-09-15-P4-Russell-Elasticity-Pilot.md`** | 4k | **always, with B0/P3 — free-data Russell RD first stage fails; C-086** | ✓ | ✓ |
-| **`2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md`** | 3k | **ALWAYS. The evidence behind the page (E-022): each claim's grade, owning findings doc and caveats. The answer itself is the page, `docs/index.html`, "Where the argument stands"** | **always** | **always** |
-| `2026-09-14-SYN-What-We-Can-Say.md` | <1k | SUPERSEDED — a pointer plus the record of four corrections written against it (C-081/082/084/089) | — | — |
-| **`2026-09-14-A1-Money-Creation-Link.md`** | 3k | if money creation, deposits or the Fed — tested, WEAK, and too small on the recent window | ✓ | ✓ |
-| **`2026-09-14-F1r-AI-Funding-Remainder.md`** | 4k | if AI build-out financing — NVIDIA's tables reconcile; 4 of 6 firms name no vehicle | ✓ | ✓ |
-| **`2026-09-14-I2-IPO-Allocation.md`** | 4k | if the IPO boom or forward supply — 77-93% of proceeds go to unnamed buyers; lockup schedule | ✓ | ✓ |
-| **`Parcel_SYN1_Attack_The_Synthesis_For_Grok_Cursor.md`** | 2k | if running the adversarial check on the synthesis | ✓ | ✓ |
-| `Parcel_QE_Sentiment_25Sep_DRAFT_For_Grok.md` | 2k | **DONE (filename says DRAFT; it was FINAL). Two runs, 25 Sep and 3 Oct, same queries; calls scored against the 30 Sep prints. E-018 ended the series: the December test is prints only, so no further Grok parcel.** Routed to Grok in Cursor, which **cannot read X** (the first RUN 1 attempt was blocked on 24 Sep, C-121); switched to **public web sources** by the principal on 25 Sep (E-015) | — | — |
-| `Parcel_RV1_Revolver_Drawdown_For_Grok_Cursor.md` | 2k | **RETURNED 27 Sep and SIZED** (it was READY 26 Sep; E-015, E-016; return in `_research/2026-10-01-RV1-Revolver-Drawdown-Return.md`, sizing in `2026-09-27-RV1-Drawdown-Sizing.md`): what draws committed credit lines all at once. It covers the March-2020 precedent, drawdown rates by facility type (NDFI lines included), triggers, brakes and free monitor series. Routed to Grok in Cursor; the supervisor applies any rate to today's exposures | — | — |
-| `Parcel_R12R_Rates_Review_For_Grok_Cursor.md` | 2k | **RETURNED and ADJUDICATED 27 Sep**: Grok's adversarial review of R1 and R2. Return and the supervisor's adjudication in `_research/2026-09-27-R12R-Rates-Review-Return.md`; four corrections, C-122 to C-125 | — | — |
-| `Parcel_R3R_JGB_EGB_Review_For_Grok_Cursor.md` | 2k | **RETURNED and ADJUDICATED 28 Sep**: Grok's adversarial review of R3. Return and the supervisor's adjudication in `_research/2026-09-28-R3R-JGB-EGB-Review-Return.md`; three corrections, C-126 to C-128 | — | — |
-| `Parcel_R4R_Oct_Additions_Review_For_Grok_Cursor.md` | 3k | **RETURNED and ADJUDICATED 11 Oct** (`_research/2026-10-11-R4R-Oct-Additions-Review-Return.md`; 4 stand, 4 weakened, C-130). Was READY 9 Oct: Grok's adversarial review of the October additions (JGB duration, the German 2024–25 split, CFTC and C-129, N-PORT Q3, the EFA revision, the multiplier, RV1, z_k). Return to `_research/<date>-R4R-Oct-Additions-Review-Return.md` | — | — |
+| **`findings/2026-08-22-Nexus-Primary-Sources.md`** | **3k** | **always** | **always** | **always** |
+| **`findings/2026-09-11-Green-Substack-And-Ep61-Synthesis.md`** | 9k | if channel (d), D-G or F1 — the entry point on Green | ✓ | ✓ |
+| **`findings/2026-09-11-Who-Buys-Treasuries-Synthesis.md`** | 7k | if channel (a), (c) or the term premium | ✓ | ✓ |
+| **`findings/2026-09-11-P1-Equity-Net-Buyers.md`** | 4k | if P attribution or any channel's net-buyer role | ✓ | ✓ |
+| **`findings/2026-09-11-P3-Price-Impact-Multiplier.md`** | 4k | if pricing any flow (the M decision) | ✓ | ✓ |
+| **`findings/2026-09-18-EPS-Split.md`** | 4k | if P2a / earnings share / buybacks — EPS split: 69% profit / 13% accretion / 18% multiple of price | ✓ | ✓ |
+| **`findings/2026-09-22-W2-AI-Paper-Composition.md`** | 4k | **READ ITS ADJUDICATION BANNER FIRST** — if AI debt / who funds the build-out / bank money creation. Long money holds the bulk of corporate bonds at sector level, not measured for the AI names (C-139); money funds about $3.4bn under AI names (a name-search floor; ~$4.25bn with Apple; C-138), mostly as repo collateral financing dealers rather than the companies (C-120); bank C&I is industry exposure, ~$250bn of it pre-dating the boom (C-115). Grok drafted, supervisor adjudicated (E-008) | ✓ | ✓ |
+| **`findings/2026-09-27-RV1-Drawdown-Sizing.md`** | 2k | if undrawn bank lines / fragility / fast money creation. Sizes a 2020-type drawdown on the $987bn NDFI and ~$300bn AI-adjacent undrawn stocks (HYPOTHESIS); the precedent figures were re-read at source | ✓ | ✓ |
+| **`findings/2026-09-27-R1-Treasury-10y-Decomposition.md`** | 3k | if rates / Treasury yields / term premium. The first rates pass, corrected after the R12R review (C-125): real yields did almost all of the 10-year's rise, and the front end led after February 2026. The term-premium split is HYPOTHESIS: models and surveys agree on the next four years and disagree on years 5–10. Tables in `data/r1_rates/` | ✓ | ✓ |
+| **`findings/2026-09-27-R2-Treasury-Duration-Supply-And-Holders.md`** | 3k | if Treasury supply / duration / who bought Treasuries. Corrected after the R12R review (C-122 to C-124): the public absorbed ~36% more 10-year equivalents at constant prices, though par-weighted duration grew no faster than face value; the Fed's share is 4% to ~13% by measure; the buyer table's household row is likely to be largely offshore hedge funds that TIC misses. Which buyers took the duration is HYPOTHESIS. Tables in `data/r2_rates/` | ✓ | ✓ |
+| **`findings/2026-09-27-R3-JGB-And-Euro-Area-Bonds.md`** | 4k | if JGBs / euro-area or German government bonds / BoJ or ECB balance sheets. First pass, corrected after the R3R review (C-126 to C-128): the 10-year JGB +243bp, of which breakeven 82-97bp (a third to two-fifths, by issue choice); the Bund +156bp, mostly real over the window (real in 2024–25, measured 8 Oct; C-127 update) but about half or more inflation compensation in 2026 (linker breakevens); Japan's public took 16–25% more JGB rate risk at constant yields (8 Oct follow-up); term premium not measured. Banks and public pensions absorbed the BoJ's net reduction; banks and foreign investors the Eurosystem's. Tables in `data/r3_rates/` | ✓ | ✓ |
+| **`findings/2026-10-12-E021-Where-The-Money-Comes-From-Rates-FX-Commodities.md`** | 4k | if rates, FX or commodity FLOWS: who buys and sells, funding, in or out, free series, how to measure change, literature. First pass (E-021), two lanes (in-house plus Gemini), not yet reviewed from outside; raw returns in `_research/2026-10-12-E021-*` | ✓ | ✓ |
+| **`findings/2026-10-15-R2b-Who-Took-The-Duration-Registered-Funds.md`** | 2k | if who holds Treasury duration / registered funds / N-PORT. Registered funds took $549bn of the public's +$3,218bn of 10-year equivalents on their own N-PORT filings (17%), $450bn scaled to Z.1 (14%): the pre-registered first-order line ($460bn) is straddled, so the verdict is NOT ESTABLISHED; in 2026H1 they took 23-29%, well above their 15% share. Cash Treasuries only. Tables in `data/nport/tsy_*.csv` | ✓ | ✓ |
+| **`findings/2026-10-15-ST1-Swap-Spreads-Inflation-Gap-And-Basis.md`** | 2k | if swap spreads / CPI swaps vs TIPS / cross-currency basis / hedging cost. A daily ledger from the DTCC public swap tape (E-024: scripted against DTCC's terms, derived statistics only), 14 Oct 2024 to 13 Oct 2026: US swap spreads negative at every tenor (10y -39bp, 30y -65bp on 13 Oct), most negative in April 2025; CPI swaps about +13bp over the TIPS breakeven at 10y; the JPY/USD basis halved (-48bp to -22bp). Tables in `data/swap_tape/` | ✓ | ✓ |
+| **`findings/2026-10-18-E021-Builds-3-6-Results.md`** | 1k | if oil positioning lead-lag / yen vs rate gap / gold vs real yields / global yield comovement / JODI world oil ledger. Four tests set in advance plus a JODI dry run (18 Oct): oil positions do not lead next-week prices (AGAINST, WTI and Brent); the US-Japan 2y gap points the other way for the yen since Mar 2024; gold about -7.7% per point of real yield 2006-26, weaker since Dec 2021; yield comovement 0.78 -> 0.71, INCONCLUSIVE. JODI test runs after 21 Oct. Data in `data/cot_horizons/`, `data/fx_rate_gap/`, `data/gold_real_yield/`, `data/r15_yield_comovement/`, `data/jodi_oil/` | ✓ | ✓ |
+| **`findings/2026-11-13-CV1-Result.md`** | 1k | if AI and corporate confidence / idle corporate cash funding capex / the "capital velocity" thesis. The principal's thesis (13 Nov) that AI lowers managers' uncertainty so firms spend idle cash on capex and M&A, tested blind on free data: every leg AGAINST. SBU firms' own sales uncertainty rose (3.03 -> 3.98), non-AI investment flat at about 8% of GDP, ex-AI listed firms' median capex slowed, nonfinancial corporate liquid assets +38% 2022Q4-2025Q4. Ex-post write-down test due 2029. Data in `data/cv1_confidence_velocity/`, `data/cv1_stage2_uncertainty/` | ✓ | ✓ |
+| **`findings/2026-09-21-W3-Tax-Decomposition.md`** | 4k | **READ ITS C-096 BANNER FIRST** — if earnings / tax act / W1 leak. ETR 27.4%→19.6%; tax 9.5% of EPS growth; restated claim 74.5%. Task 1 stands; Task 2's verdict is rescoped to a tighter ceiling, and its firm panel landed 24 Sep (C-097 update; the raw Z.1 pulls did not) | ✓ | ✓ |
+| **`findings/2026-09-20-W1-The-Leak-Objection.md`** | 2k | if the leak / two-circuits / who sold — the ceiling is the $3,643.7bn seller-side flow, and the pension+insurance channel is $938.4bn (C-094) | ✓ | ✓ |
+| `findings/2026-09-18-EPS-Split-POINTER.md` | <1k | pointer only, no figures — read the EPS-Split doc and its C-093 banner | — | — |
+| **`findings/2026-09-11-P2a-Return-Decomposition.md`** | 4k | if the fundamentals benchmark (e) or P attribution | ✓ | ✓ |
+| **`findings/2026-09-11-DG-Green-Numbers-Checked.md`** | 5k | if channel (d), D-G or F1 | ✓ | ✓ |
+| **`findings/2026-09-15-DG-Remainder-Leveraged-ETF-Flows.md`** | 5k | if D-G / Green leveraged ETFs (G-008..G-014) | ✓ | ✓ |
+| `findings/2026-09-11-I1-IPO-Scout.md` | 4k | if I (the IPO boom) | ✓ | — |
+| **`findings/2026-09-12-F1-AI-Funding-Filings.md`** | 5k | if F (AI funding) or channel (d) supply | ✓ | ✓ |
+| **`findings/2026-09-12-P2b-Top10-Earnings-vs-Weight.md`** | 4k | if concentration, channel (d) vs (e) | ✓ | ✓ |
+| **`findings/2026-09-12-I1b-IPO-Prospectus-Facts.md`** | 4k | if I (the IPO boom) — supersedes the scout's 2026 figures | ✓ | ✓ |
+| **`findings/2026-09-12-ATT0-First-Attribution.md`** | 5k | **always, before sizing any channel against prices** | ✓ | ✓ |
+| **`findings/2026-09-12-P2c-Rates-vs-Risk-Premium.md`** | 4k | **always, with ATT0 — what holds valuations up** | ✓ | ✓ |
+| **`findings/2026-09-12-F1-Funding-Table.md`** | 5k | if F (AI funding) — the closure table | ✓ | ✓ |
+| **`findings/2026-09-12-Parcel-RET1-Retirement-Flows-Return.md`** | 6k | if retirement flows or the passive bid — READ THE HEADER FIRST: the net flows are not market flows | ✓ | ✓ |
+| **`findings/2026-09-13-B0-The-Bridge-Frame.md`** | 4k | **always, with P2c — the money-to-price question and the bound on it** | ✓ | ✓ |
+| **`findings/2026-09-13-S1-Supply-Decomposition.md`** | 5k | if supply, issuance, buybacks or the AI build-out — the record issuance is PRIVATE | ✓ | ✓ |
+| **`findings/2026-09-13-P5ii-Growth-Versus-Risk.md`** | 4k | **always, with P2c — whether the compression is risk or growth is UNRESOLVED** | ✓ | ✓ |
+| **`findings/2026-09-13-P5iii-Concentration-And-JVZ.md`** | 4k | if concentration, the passive bid or Green — the pattern is there, the flow link is not | ✓ | ✓ |
+| **`findings/2026-09-13-E2-Earnings-Quality-Useful-Lives.md`** | 3k | if earnings quality or the earnings-share finding (71.0% to 82.3% across the two endpoints, C-100) — 5-12%, main finding survives | ✓ | ✓ |
+| **`findings/2026-09-14-P5iv-Third-Premium-Measure.md`** | 4k | **always, with P2c and P5ii — the third measure; its SPLIT is dead (C-082), the direction is not** | ✓ | ✓ |
+| **`findings/2026-09-14-E1-European-Pensions-Scout.md`** | 4k | if European pensions, the long end or duration demand — the transition is a RELABELLING | ✓ | ✓ |
+| **`findings/2026-09-14-P5i-Event-Study-Result.md`** | 4k | **always, with P5ii and P5iv — 2024 accrued as DRIFT, not on news** | ✓ | ✓ |
+| **`findings/2026-09-14-HR-The-Household-Residual.md`** | 3k | **always — the household line is a PLUG; read ETF1 then LIT1 (C-081/C-083/C-084)** | ✓ | ✓ |
+| **`findings/2026-09-15-ETF1-Identity-Net-Of-ETF.md`** | 4k | **always, with SYN — issuance identity net of ETF shares; bond ETFs are 30% of the wrapper** | ✓ | ✓ |
+| **`findings/2026-09-15-LIT1-Residual-Literature.md`** | 4k | **always, with HR — tax recoding is not an entity census of the plug (C-084)** | ✓ | ✓ |
+| **`findings/2026-09-15-N4-Scale-Timing-Bound.md`** | 4k | **always, with SYN — 2024 wholesale expansion was the RRP handoff; C-085** | ✓ | ✓ |
+| **`findings/2026-09-15-P4-Russell-Elasticity-Pilot.md`** | 4k | **always, with B0/P3 — free-data Russell RD first stage fails; C-086** | ✓ | ✓ |
+| **`findings/2026-09-17-ANSWER-What-Is-Driving-Asset-Prices.md`** | 3k | **ALWAYS. The evidence behind the page (E-022): each claim's grade, owning findings doc and caveats. The answer itself is the page, `docs/index.html`, "Where the argument stands"** | **always** | **always** |
+| `findings/2026-09-14-SYN-What-We-Can-Say.md` | <1k | SUPERSEDED — a pointer plus the record of four corrections written against it (C-081/082/084/089) | — | — |
+| **`findings/2026-09-14-A1-Money-Creation-Link.md`** | 3k | if money creation, deposits or the Fed — tested, WEAK, and too small on the recent window | ✓ | ✓ |
+| **`findings/2026-09-14-F1r-AI-Funding-Remainder.md`** | 4k | if AI build-out financing — NVIDIA's tables reconcile; 4 of 6 firms name no vehicle | ✓ | ✓ |
+| **`findings/2026-09-14-I2-IPO-Allocation.md`** | 4k | if the IPO boom or forward supply — 77-93% of proceeds go to unnamed buyers; lockup schedule | ✓ | ✓ |
+| **`parcels/Parcel_SYN1_Attack_The_Synthesis_For_Grok_Cursor.md`** | 2k | if running the adversarial check on the synthesis | ✓ | ✓ |
+| `parcels/Parcel_QE_Sentiment_25Sep_DRAFT_For_Grok.md` | 2k | **DONE (filename says DRAFT; it was FINAL). Two runs, 25 Sep and 3 Oct, same queries; calls scored against the 30 Sep prints. E-018 ended the series: the December test is prints only, so no further Grok parcel.** Routed to Grok in Cursor, which **cannot read X** (the first RUN 1 attempt was blocked on 24 Sep, C-121); switched to **public web sources** by the principal on 25 Sep (E-015) | — | — |
+| `parcels/Parcel_RV1_Revolver_Drawdown_For_Grok_Cursor.md` | 2k | **RETURNED 27 Sep and SIZED** (it was READY 26 Sep; E-015, E-016; return in `_research/2026-10-01-RV1-Revolver-Drawdown-Return.md`, sizing in `findings/2026-09-27-RV1-Drawdown-Sizing.md`): what draws committed credit lines all at once. It covers the March-2020 precedent, drawdown rates by facility type (NDFI lines included), triggers, brakes and free monitor series. Routed to Grok in Cursor; the supervisor applies any rate to today's exposures | — | — |
+| `parcels/Parcel_R12R_Rates_Review_For_Grok_Cursor.md` | 2k | **RETURNED and ADJUDICATED 27 Sep**: Grok's adversarial review of R1 and R2. Return and the supervisor's adjudication in `_research/2026-09-27-R12R-Rates-Review-Return.md`; four corrections, C-122 to C-125 | — | — |
+| `parcels/Parcel_R3R_JGB_EGB_Review_For_Grok_Cursor.md` | 2k | **RETURNED and ADJUDICATED 28 Sep**: Grok's adversarial review of R3. Return and the supervisor's adjudication in `_research/2026-09-28-R3R-JGB-EGB-Review-Return.md`; three corrections, C-126 to C-128 | — | — |
+| `parcels/Parcel_R4R_Oct_Additions_Review_For_Grok_Cursor.md` | 3k | **RETURNED and ADJUDICATED 11 Oct** (`_research/2026-10-11-R4R-Oct-Additions-Review-Return.md`; 4 stand, 4 weakened, C-130). Was READY 9 Oct: Grok's adversarial review of the October additions (JGB duration, the German 2024–25 split, CFTC and C-129, N-PORT Q3, the EFA revision, the multiplier, RV1, z_k). Return to `_research/<date>-R4R-Oct-Additions-Review-Return.md` | — | — |
 | **`_research/SYN1_return_2026-09-15.md`** | 2k | if SYN — Grok hostile return: earnings ok-amended; money-side assembly fails | ✓ | ✓ |
 | **`_research/2026-09-15-PFS-Scout-Corporate-Equity-Line.md`** | 2k | if 6b/C-084 — PFS scout: QHF equity YES; PE equity line NO | ✓ | ✓ |
-| **`Parcel_LIT1_Residual_Literature_For_Gemini_DeepResearch.md`** | 2k | if running the household-residual literature map | ✓ | ✓ |
+| **`parcels/Parcel_LIT1_Residual_Literature_For_Gemini_DeepResearch.md`** | 2k | if running the household-residual literature map | ✓ | ✓ |
 | **`_research/2026-09-13-B5-FirstStage-Spec.md`** | 3k | if running or reading the Tier B first stage — pre-registered, read before touching results | ✓ | ✓ |
 | **`_research/2026-09-14-P5i-EventStudy-Frame.md`** | 3k | if running or reading the 2024 event study — pre-registered frame and decision rule | ✓ | ✓ |
 | **`_research/2026-09-14-N4-Frame.md`** | 2k | historical — restated questions answered in N4 (C-085); read if reconstructing why the percentage form died | ✓ | ✓ |
-| **`Parcel_BR1_Multiplier_Census_For_Gemini_DeepResearch.md`** | 2k | RUN 13 Sep (Gemini Deep Research; cited in C-077 and C-079; no return file is in this repo). Read only if re-running the Tier B literature census | ✓ | ✓ |
-| **`Parcel_BR2_Cross_The_Bridge_For_Grok_Cursor.md`** | 2k | if running the Tier B design challenge | ✓ | ✓ |
+| **`parcels/Parcel_BR1_Multiplier_Census_For_Gemini_DeepResearch.md`** | 2k | RUN 13 Sep (Gemini Deep Research; cited in C-077 and C-079; no return file is in this repo). Read only if re-running the Tier B literature census | ✓ | ✓ |
+| **`parcels/Parcel_BR2_Cross_The_Bridge_For_Grok_Cursor.md`** | 2k | if running the Tier B design challenge | ✓ | ✓ |
 | **`_research/BR2_return_2026-09-15.md`** | 3k | if Tier B / BR2 — Grok return: payment-day IV; aggregate M subset only | ✓ | ✓ |
-| **`2026-09-15-B6-Phase1-Payment-Day-Mechanism.md`** | 4k | if B6 — Phase 1 FAILS kill switch; mechanism absent on free calendar-true dates | ✓ | ✓ |
+| **`findings/2026-09-15-B6-Phase1-Payment-Day-Mechanism.md`** | 4k | if B6 — Phase 1 FAILS kill switch; mechanism absent on free calendar-true dates | ✓ | ✓ |
 | **`_research/2026-09-16-NYSE-Payment-Date-Scout.md`** | 3k | if B6/Tier B — free NYSE pay-date scout VERIFIED NO | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-MDE-Gate.md`** | 3k | if 6c/Tier B — Stage A CLEARS GATE (within-Q design); dead n≈42 fails | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-StageB-Mechanism.md`** | 3k | if 6c/Tier B — Stage B INCONCLUSIVE free test; within-Q gate passed | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-StageB-Sharpen.md`** | 3k | if 6c/Tier B — **UNINFORMATIVE, not a rejection (C-092)**: realised MDE 1.09pp vs predicted 0.53pp | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-Gate-Rerun.md`** | 3k | if 6c — corrected placebo MDE gate FAIL (0.48× / 0.90×); no real-flow run | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-Gate-Rerun-Spec.md`** | 2k | if 6c — C-092 corrected gate brief (200 placebos; no σ/√N) | ✓ | ✓ |
-| **`2026-09-16-TierB-E005-Resolution-Limit.md`** | 4k | if Tier B / bridge / M — E-005 PERMANENTLY CLOSED (gate FAIL; JVZ underpower not rejection) | ✓ | ✓ |
+| **`findings/2026-09-16-TierB-E005-Resolution-Limit.md`** | 4k | if Tier B / bridge / M — E-005 PERMANENTLY CLOSED (gate FAIL; JVZ underpower not rejection) | ✓ | ✓ |
 | **`_research/2026-09-16-JVZ-MDE-Gate-Spec.md`** | 2k | if 6c — Stage A-only brief; MDE before measurement | ✓ | ✓ |
-| **`2026-09-12-N2c-Closure-Refresh-2026Q2.md`** | 4k | if Treasury absorption or net equity supply | ✓ | ✓ |
-| **`2026-09-12-Oracle-RPO-And-Financing.md`** | 3k | if F (AI funding), leases, or the backlog lenses | ✓ | ✓ |
-| `Parcel_P3R_Multiplier_Review_For_Grok_Cursor.md` | 1k | if reviewing the M decision | — | — |
-| **`2026-09-11-Green-Passive-Bid-Corpus-Dossier.md`** | 5k | if channel (d) or D-G | ✓ | ✓ |
+| **`findings/2026-09-12-N2c-Closure-Refresh-2026Q2.md`** | 4k | if Treasury absorption or net equity supply | ✓ | ✓ |
+| **`findings/2026-09-12-Oracle-RPO-And-Financing.md`** | 3k | if F (AI funding), leases, or the backlog lenses | ✓ | ✓ |
+| `parcels/Parcel_P3R_Multiplier_Review_For_Grok_Cursor.md` | 1k | if reviewing the M decision | — | — |
+| **`findings/2026-09-11-Green-Passive-Bid-Corpus-Dossier.md`** | 5k | if channel (d) or D-G | ✓ | ✓ |
 | `_research/2026-09-11-Channel-Map-Gaps.md` | 2k | if re-planning | — | ✓ |
-| `Where_The_Two_Workstreams_Meet.md` | 2k | ✓ | ✓ | ✓ |
-| **2026-08-22-Guarantee-Stack.md** | 4k | if guarantees | ✓ | ✓ |
-| **2026-08-22-Grok-External-Review.md** | 4k | — | ✓ | ✓ |
-| **2026-08-21-Singh-And-The-Two-Circuits.md** | 6k | if circuit | ✓ | ✓ |
-| **2026-08-21-Safe-Asset-Share-Reexamined.md** | 7k | if safe assets | ✓ | ✓ |
-| **2026-08-21-Offshore-Dollar-And-Money-Like.md** | 11k | if offshore | ✓ | grep |
+| `background/Where_The_Two_Workstreams_Meet.md` | 2k | ✓ | ✓ | ✓ |
+| **findings/2026-08-22-Guarantee-Stack.md** | 4k | if guarantees | ✓ | ✓ |
+| **findings/2026-08-22-Grok-External-Review.md** | 4k | — | ✓ | ✓ |
+| **findings/2026-08-21-Singh-And-The-Two-Circuits.md** | 6k | if circuit | ✓ | ✓ |
+| **findings/2026-08-21-Safe-Asset-Share-Reexamined.md** | 7k | if safe assets | ✓ | ✓ |
+| **findings/2026-08-21-Offshore-Dollar-And-Money-Like.md** | 11k | if offshore | ✓ | grep |
 | `2026-08-21-Inbox-Harvest-And-Research-Plan.md` | — | **PRIVATE since 24 Sep (E-011)** — not in this repo; the Dropbox companion's `private/2026-08-21-Inbox-Harvest-And-Research-Plan.md` | — | — |
-| `Review_Prompt_For_Gemini.md` | 3k | — | — | if reviewing |
-| **`Review_Prompt_For_Gemini_Retrieval.md`** | 3k | **if retrieving** | — | if reviewing |
-| `Review_Prompt_For_Grok.md` | 3k | historical — superseded by the dated topic parcels below | — | — |
-| `Parcel_A_Interlock_For_Gemini.md` | 2k | if interlock | — | — |
-| `Parcel_B_Essay_Numbers_For_Gemini.md` | 2k | if essay numbers | — | — |
-| `Parcel_C_FERC_Dockets_For_Gemini.md` | 2k | if RTO/FERC | — | — |
-| `Parcel_D1_BillSupply_Scouting_For_Gemini.md` | 3k | if D1 | — | — |
-| `Parcel_D3_CashPool_Drivers_Scouting_For_Gemini.md` | 2k | if D3 | — | — |
-| `Parcel_N3_CollateralLeg_Scouting_For_Gemini.md` | 3k | if N3/D10 | — | — |
-| `Parcel_D8_TreasuryClearing_Scouting_For_Gemini.md` | 3k | if D8 | — | — |
-| `Parcel_D8b_Conduits_For_Grok.md` | 3k | if D8/ABCP | — | — |
-| `Parcel_D8c_Sponsors_For_Grok.md` | 3k | if D8/ABCP | — | — |
-| `Parcel_N3R_Velocity_Review_For_Grok.md` | 2k | if N3 review | — | — |
-| `Parcel_D6_Stablecoins_For_Gemini.md` | 3k | if D6/engine 5 | — | — |
-| `Parcel_N2cR_Funding_Closure_Review_For_Grok.md` | 2k | if N2c review | — | — |
-| `Parcel_N2a_Offshore_Scouting_For_Gemini.md` | 1k | if N2a/offshore | — | — |
-| `Parcel_N2aR_Offshore_Review_For_Grok.md` | 2k | if N2a review | — | — |
-| `Parcel_N2bR_zk_Review_For_Grok.md` | 2k | if N2b/z_k review | — | — |
-| `Parcel_D10R_Reuse_Review_For_Grok.md` | 1k | if D10 review | — | — |
+| `parcels/Review_Prompt_For_Gemini.md` | 3k | — | — | if reviewing |
+| **`parcels/Review_Prompt_For_Gemini_Retrieval.md`** | 3k | **if retrieving** | — | if reviewing |
+| `parcels/Review_Prompt_For_Grok.md` | 3k | historical — superseded by the dated topic parcels below | — | — |
+| `parcels/Parcel_A_Interlock_For_Gemini.md` | 2k | if interlock | — | — |
+| `parcels/Parcel_B_Essay_Numbers_For_Gemini.md` | 2k | if essay numbers | — | — |
+| `parcels/Parcel_C_FERC_Dockets_For_Gemini.md` | 2k | if RTO/FERC | — | — |
+| `parcels/Parcel_D1_BillSupply_Scouting_For_Gemini.md` | 3k | if D1 | — | — |
+| `parcels/Parcel_D3_CashPool_Drivers_Scouting_For_Gemini.md` | 2k | if D3 | — | — |
+| `parcels/Parcel_N3_CollateralLeg_Scouting_For_Gemini.md` | 3k | if N3/D10 | — | — |
+| `parcels/Parcel_D8_TreasuryClearing_Scouting_For_Gemini.md` | 3k | if D8 | — | — |
+| `parcels/Parcel_D8b_Conduits_For_Grok.md` | 3k | if D8/ABCP | — | — |
+| `parcels/Parcel_D8c_Sponsors_For_Grok.md` | 3k | if D8/ABCP | — | — |
+| `parcels/Parcel_N3R_Velocity_Review_For_Grok.md` | 2k | if N3 review | — | — |
+| `parcels/Parcel_D6_Stablecoins_For_Gemini.md` | 3k | if D6/engine 5 | — | — |
+| `parcels/Parcel_N2cR_Funding_Closure_Review_For_Grok.md` | 2k | if N2c review | — | — |
+| `parcels/Parcel_N2a_Offshore_Scouting_For_Gemini.md` | 1k | if N2a/offshore | — | — |
+| `parcels/Parcel_N2aR_Offshore_Review_For_Grok.md` | 2k | if N2a review | — | — |
+| `parcels/Parcel_N2bR_zk_Review_For_Grok.md` | 2k | if N2b/z_k review | — | — |
+| `parcels/Parcel_D10R_Reuse_Review_For_Grok.md` | 1k | if D10 review | — | — |
 | `Parcel_SB1_Briefing_Verify_For_Grok_Cursor.md` | — | **PRIVATE since 24 Sep (E-011)** — not in this repo; the Dropbox companion's `private/Parcel_SB1_Briefing_Verify_For_Grok_Cursor.md` | — | — |
 | `Parcel_SB2_Briefing_Verify_For_Grok_Cursor.md` | — | **PRIVATE since 24 Sep (E-011)** — not in this repo; the Dropbox companion's `private/Parcel_SB2_Briefing_Verify_For_Grok_Cursor.md` | — | — |
-| `Parcel_ATT1_Premium_Attack_For_Grok_Cursor.md` | 1k | if attacking the premium finding | — | — |
-| `Parcel_RET1_Retirement_Flows_For_Gemini_AGY.md` | 1k | if retirement flows (D-G remainder) | — | — |
-| `Parcel_ZK2_DoubleCount_Lens_For_Gemini_AGY.md` | 2k | if z_k/double-count | — | — |
+| `parcels/Parcel_ATT1_Premium_Attack_For_Grok_Cursor.md` | 1k | if attacking the premium finding | — | — |
+| `parcels/Parcel_RET1_Retirement_Flows_For_Gemini_AGY.md` | 1k | if retirement flows (D-G remainder) | — | — |
+| `parcels/Parcel_ZK2_DoubleCount_Lens_For_Gemini_AGY.md` | 2k | if z_k/double-count | — | — |
 | `Personas/*.md` | — | **PRIVATE since 24 Sep (E-010)** — not in this repo; the Dropbox companion's `private/Personas/` (simulates named real people) | — | — |
-| `Third_Derivative_Concept_Map.md` | 5k | if cascade | if cascade | ✓ |
-| `Funding_Identity_First_Principles.md` | 11k | if funding | if funding | ✓ |
-| `Shadow_Debt_Measurement_Handbook.md` | 10k | if measuring | if measuring | ✓ |
-| `Collateral_State_of_Argument.md` | 1k | if workstream B | ✓ | ✓ |
-| `Collateral_Open_Questions.md` | 1k | if workstream B | — | ✓ |
-| `Collateral_Data_Inventory.md` | 2k | if measuring | — | — |
-| `Third_Derivative_Case_Library.md` | 11k | if cascade | if cascade | grep |
+| `background/Third_Derivative_Concept_Map.md` | 5k | if cascade | if cascade | ✓ |
+| `background/Funding_Identity_First_Principles.md` | 11k | if funding | if funding | ✓ |
+| `background/Shadow_Debt_Measurement_Handbook.md` | 10k | if measuring | if measuring | ✓ |
+| `background/Collateral_State_of_Argument.md` | 1k | if workstream B | ✓ | ✓ |
+| `background/Collateral_Open_Questions.md` | 1k | if workstream B | — | ✓ |
+| `background/Collateral_Data_Inventory.md` | 2k | if measuring | — | — |
+| `background/Third_Derivative_Case_Library.md` | 11k | if cascade | if cascade | grep |
 | `Analysis/Panel_Synthesis.md` | — | **PRIVATE since 24 Sep (E-010)** — not in this repo; the Dropbox companion's `private/Analysis/Panel_Synthesis.md` (simulates named real people) | — | — |
 | `Analysis/Forward_Prediction_Register.md` | 10k | — | ✓ | ✓ |
 | `Analysis/Panel_Individual_Reads.md` | — | **PRIVATE since 24 Sep (E-010)** — not in this repo; the Dropbox companion's `private/Analysis/Panel_Individual_Reads.md` (simulates named real people) | — | — |
 | `Analysis/Input_Substrate_Forward_Thinkers.md` | 28k | grep | grep | grep |
-| **`Shadow_Debt_Channel_Map.md`** | **106k** | **NEVER whole — grep only** | **grep only** | **grep only** |
+| **`background/Shadow_Debt_Channel_Map.md`** | **106k** | **NEVER whole — grep only** | **grep only** | **grep only** |
 | `_research/**` | ~500k | **never** unless cited by id | sample | never |
 
 A **synthesist** should be given a curated digest by the orchestrator, not sent to read.
@@ -701,9 +702,9 @@ registration time*, not because the score will mean anything.
 | `RESEARCH_STATE.md` | **The live argument.** Settled / contested / load-bearing / open. The logic map |
 | `CORRECTIONS.md` | **Dead claims.** Append-only. Read first, every session |
 | `CALENDAR.tsv` | **Dated obligations.** Seeded from prose, not from the register |
-| `Where_The_Two_Workstreams_Meet.md` | The join. Start here for orientation |
+| `background/Where_The_Two_Workstreams_Meet.md` | The join. Start here for orientation |
 | `Third_Derivative_*.md` | Workstream A: framework, 24-case library |
-| `Funding_Identity_First_Principles.md` | Workstream B: the identity, the residual, the illusion chain formalised |
+| `background/Funding_Identity_First_Principles.md` | Workstream B: the identity, the residual, the illusion chain formalised |
 | `Shadow_Debt_*.md` | Workstream B: nine-channel map, measurement handbook |
 | `Collateral_*.md` | Workstream B: inherited state of argument, data inventory, open questions |
 | `Personas/` | Private since 24 Sep (E-010): the Dropbox companion's `private/Personas/` |

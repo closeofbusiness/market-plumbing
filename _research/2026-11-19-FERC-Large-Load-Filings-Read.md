@@ -2,7 +2,7 @@
 
 19 November 2026, updated 21 November. Five grid operators filed their large-load proposals at FERC on 13-16 November 2026, answering the show-cause
 orders in dockets EL26-67 (PJM), EL26-69 (NYISO), EL26-70 (MISO), EL26-71 (CAISO) and EL26-72 (ISO-NE). SPP (EL26-68) filed on
-18-19 November. The question carried here since August ([the Parcel C note](../2026-08-22-Parcel-C-FERC-Return.md), section 6.4) is
+18-19 November. The question carried here since August ([the Parcel C note](../findings/2026-08-22-Parcel-C-FERC-Return.md), section 6.4) is
 whether any of them creates a large-load or flexible-load service whose rights can be **sold, assigned or traded** to another load.
 Grok found the filings and read them first; its three returns are kept verbatim in
 [the readings note](2026-11-19-FERC-Large-Load-Grok-Readings.md). Every finding below was re-read by the supervisor in the filed document itself, downloaded from the operator's own site or from

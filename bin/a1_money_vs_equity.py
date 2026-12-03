@@ -354,7 +354,7 @@ def main():
                 "STOCK deltas = quarter-end level(quarter_end) minus quarter-end level(quarter_base), $mn->$bn, "
                 "so the delta spans exactly the quarter_start..quarter_end flow window; "
                 "household figure = sum of quarterly FLOWs over quarter_start..quarter_end (matches Z.1 FU153064105.Q, "
-                "e.g. HR window reproduces the +3,069.4bn figure in 2026-09-14-HR-The-Household-Residual.md exactly); "
+                "e.g. HR window reproduces the +3,069.4bn figure in findings/2026-09-14-HR-The-Household-Residual.md exactly); "
                 "this is a scale/upper-bound comparison only, proves nothing about direction -- see brief.",
             ])
     print(f"Wrote {scale_path}")

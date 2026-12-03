@@ -5,9 +5,9 @@
 - **Corrected 27 Sep (C-125)** after Grok's adversarial review (R12R). The levels, the real-yield split and the model reads
   survived. The survey check did not: it now uses the true survey deadlines and splits the horizon at four years. The holder's
   return is now fully revalued and compounded. The adjudication is at the end of
-  [`_research/2026-09-27-R12R-Rates-Review-Return.md`](_research/2026-09-27-R12R-Rates-Review-Return.md).
-- **Script:** [`bin/r1_treasury_decomposition.py`](bin/r1_treasury_decomposition.py).
-- **Tables:** [`data/r1_rates/`](data/r1_rates/).
+  [`_research/2026-09-27-R12R-Rates-Review-Return.md`](../_research/2026-09-27-R12R-Rates-Review-Return.md).
+- **Script:** [`bin/r1_treasury_decomposition.py`](../bin/r1_treasury_decomposition.py).
+- **Tables:** [`data/r1_rates/`](../data/r1_rates/).
 - **Inputs,** fetched by the script and not redistributed:
   - the US Treasury's daily nominal and real par yield curves;
   - the New York Fed's ACM term-premium estimates;
@@ -82,7 +82,7 @@ Over the whole ten years, ACM's expected rate fell 81bp and Kim-Wright's 33bp, w
 
 **The survey covers 2026.** The years 1–4 forecasts are asked every quarter. From the 2026Q1 survey to the 2026Q3 survey
 (deadline 11 Aug 2026), the SPF's four-year average rose 35bp, ACM's four-year expected rate 58bp and Kim-Wright's 47bp, while
-the 10-year par yield rose 65bp. All levels are in [`data/r1_rates/survey_check.csv`](data/r1_rates/survey_check.csv).
+the 10-year par yield rose 65bp. All levels are in [`data/r1_rates/survey_check.csv`](../data/r1_rates/survey_check.csv).
 
 **Caveats:**
 - Years 1–4 for the survey are its annual forecasts for the current and next three calendar years, which approximate the four
@@ -100,7 +100,7 @@ which is now re-pulled from the Fed Board's own file.
 ## Second opinions, added 14 Oct
 
 These come from Grok batch g4, item 6. The supervisor re-read them at source; the record is in
-[`_research/2026-10-14-Grok-G4-Returns.md`](_research/2026-10-14-Grok-G4-Returns.md).
+[`_research/2026-10-14-Grok-G4-Returns.md`](../_research/2026-10-14-Grok-G4-Returns.md).
 
 - **The Cleveland Fed's model.** Its 10-year expected inflation plus inflation risk premium rose **25.1bp** from Dec 2023 to
   Sep 2026, from 2.759% to 3.010%. That is its own workbook in the October 2026 run. The TIPS breakeven above rose +17bp. The

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the weekly primary-dealer Treasury "collateral multiplier" c = SO / (SO - SI).
 
-Recipe: Shadow_Debt_Channel_Map.md, "SERIES 1 - WEEKLY US TREASURY COLLATERAL MULTIPLIER FROM FR 2004C"
+Recipe: background/Shadow_Debt_Channel_Map.md, "SERIES 1 - WEEKLY US TREASURY COLLATERAL MULTIPLIER FROM FR 2004C"
 (Michl-Park / Infante et al.: R_T = SO - SI, c = SO / R_T).  NY Fed Primary Dealer Statistics API,
 markets.newyorkfed.org/api/pd, US Treasuries excluding TIPS, $ millions, weekly (Wednesday).
 
