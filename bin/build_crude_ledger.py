@@ -1017,7 +1017,7 @@ def main():
     P("")
     P("6. THE BRENT PRINT OF 2026-10-02 (reported, not corrected)")
     P(f"   EIA Europe Brent spot: {bc['prev_date']} ${bc['prev']:.2f} -> {bc['spike_date']} ${bc['spike']:.2f} ({bc['jump_pct']:+.1f}%), while Cushing WTI went ${bc['wti_prev']:.2f} -> ${bc['wti_spike']:.2f}.")
-    P("   It PERSISTS in the data: " + "; ".join(f"{d} Brent ${b:.2f} (WTI ${w:.2f}, spread ${s:.2f})" for d, b, w, s in bc["after"]) + f". The file ends {max(BRENT)}; there is no later print.")
+    P("   It PERSISTS in the data: " + "; ".join(f"{d} Brent ${b:.2f} (WTI {'$' + format(w, '.2f') if w is not None else 'n/a, no WTI print'}, spread {'$' + format(s, '.2f') if s is not None else 'n/a'})" for d, b, w, s in bc["after"]) + f". The file ends {max(BRENT)}; there is no later print.")
     P(f"   Brent minus WTI: ${bc['spread_prev']:.2f} on {bc['prev_date']}, ${bc['spread_spike']:.2f} on {bc['spike_date']}: rank {bc['rank_spread']} of {bc['n_spread']:,} days with both prices since {min(set(WTI) & set(BRENT))}.")
     P("   Largest spreads on record: " + "; ".join(f"${v:.2f} {d}" for v, d in bc["top_spreads"]) + ". (2020-04-20 is the day WTI settled at -$36.98.)")
     pm = bc["prior_max_ex2020"]

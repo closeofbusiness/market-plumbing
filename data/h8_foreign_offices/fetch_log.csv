@@ -1,4 +1,4 @@
-# source: Board of Governors of the Federal Reserve System (www.federalreserve.gov) retrieved 2026-10-23, 2026-10-25, 2026-11-01, 2026-11-06, 2026-11-13, 2026-11-21, 2026-11-27; request log of bin/h8_foreign_offices.py fetch (one row per request)
+# source: Board of Governors of the Federal Reserve System (www.federalreserve.gov) retrieved 2026-10-23, 2026-10-25, 2026-11-01, 2026-11-06, 2026-11-13, 2026-11-21, 2026-11-27, 2026-12-06; request log of bin/h8_foreign_offices.py fetch (one row per request)
 utc_time,host,path_and_query,status,bytes,sha256
 2026-10-23T13:16:31.574Z,www.federalreserve.gov,/releases/h8/data/FRB_h8_xml.zip,200,8438469,2ce2d425cdc21fe7fe3623aec6fe0dc273438e6887cdea813a69e188344c222b
 2026-10-23T13:16:34.629Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=0e569516edadaa66168c115e5016ff16&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,657564,450307fee2d2f2e5dbc0d87a4f2393c3d62daeb658bdafb1562b3a18ff18cad6
@@ -42,3 +42,9 @@ utc_time,host,path_and_query,status,bytes,sha256
 2026-11-27T21:42:37.471Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=c8dfa96ef1d2db40ce57121ffdddf59d&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,778547,baff436a8ca3f26e4c71bd70633b04b657bf124e32a27008835b9032635587b4
 2026-11-27T21:42:40.531Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=53b903ce661b8534202a6d5e36db960d&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,662029,94ed7c080f80078943f189c777459f5332e247e440100d6f83e5aebe0925d1a2
 2026-11-27T21:42:43.583Z,www.federalreserve.gov,/releases/h8/h8notes.htm,200,249445,a56c9be9ea6bb53e17928178146cd6d508a112c75fd6c8c3f2910c5a25555db1
+2026-12-06T16:00:35.123Z,www.federalreserve.gov,/releases/h8/data/FRB_h8_xml.zip,200,8467508,1db2aa682fb756673d10125cf27fc729191470ff5d4fa7ea64ab85d2457f51b1
+2026-12-06T16:00:38.178Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=0e569516edadaa66168c115e5016ff16&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,659906,bcc112da6d810a20ebad1e4f8233882380d07bd86fe4aeea76d910e9fcbd2e6f
+2026-12-06T16:00:41.233Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=18461c27aa45d43aa804016497d92ece&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,775958,4a464b7509aa3593b25d27c99b26d961285cf9adb41535d93cd00ca563290bb5
+2026-12-06T16:00:44.288Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=c8dfa96ef1d2db40ce57121ffdddf59d&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,778960,5293bf233ac5181f6a7e7db1edf35612357deb57262ae3408242c7273bfbf8bd
+2026-12-06T16:00:47.339Z,www.federalreserve.gov,/datadownload/Output.aspx?rel=H8&series=53b903ce661b8534202a6d5e36db960d&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,662365,187e1a0a587b742e59da92a1935eff63b63190a933593e16fcdc034241f1feb1
+2026-12-06T16:00:50.394Z,www.federalreserve.gov,/releases/h8/h8notes.htm,200,249844,b25e3ee4bdb5715d5d6578c55ceb5dd8d1fe79d65578b8bc729d8010378c3f60

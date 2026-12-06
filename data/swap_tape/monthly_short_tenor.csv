@@ -1,4 +1,4 @@
-# source: DTCC Public Price Dissemination, CFTC cumulative rates reports (pddata.dtcc.com); statistics only, no DTCC record is reproduced; non-commercial research (THE_ASK.md E-024); DTCC files retrieved 2026-10-14 to 2026-11-06; monthly medians of single-tenor cells (3-month and 1-year), published at n >= 10 per cell, month = month of the UTC execution date; computed by `monthly`, offline from the cached files
+# source: DTCC Public Price Dissemination, CFTC cumulative rates reports (pddata.dtcc.com); statistics only, no DTCC record is reproduced; non-commercial research (THE_ASK.md E-024); DTCC files retrieved 2026-10-14 to 2026-12-06; monthly medians of single-tenor cells (3-month and 1-year), published at n >= 10 per cell, month = month of the UTC execution date; computed by `monthly`, offline from the cached files
 month,series,tenor,n,median,q1,q3,iqr,status,n_days_with_trades
 2024-10,sofr_ois,3m,168,4.621250,4.585600,4.632250,4.665,ok,13
 2024-10,sofr_ois,1y,579,4.165700,4.125580,4.182565,5.699,ok,14
@@ -250,3 +250,13 @@ month,series,tenor,n,median,q1,q3,iqr,status,n_days_with_trades
 2026-10,xccy_jpyusd,1y,134,-20.375,-21.125,-20.000,1.125,ok,19
 2026-10,xccy_eurusd,3m,32,-2.875,-3.719,-2.344,1.375,ok,15
 2026-10,xccy_eurusd,1y,153,-4.000,-4.500,-3.500,1.000,ok,21
+2026-11,sofr_ois,3m,519,4.174670,4.073135,4.204500,13.136,ok,19
+2026-11,sofr_ois,1y,1555,4.543530,4.380600,4.590900,21.030,ok,20
+2026-11,estr_ois,3m,122,2.603400,2.565750,2.627700,6.195,ok,21
+2026-11,estr_ois,1y,141,2.904670,2.885000,2.929500,4.450,ok,21
+2026-11,tona_ois,3m,23,1.375000,1.360800,1.381500,2.070,ok,14
+2026-11,tona_ois,1y,233,1.620000,1.593750,1.646250,5.250,ok,20
+2026-11,xccy_jpyusd,3m,58,-23.875,-24.391,-23.031,1.359,ok,12
+2026-11,xccy_jpyusd,1y,46,-20.562,-21.094,-20.375,0.719,ok,15
+2026-11,xccy_eurusd,3m,29,-2.375,-2.750,-2.250,0.500,ok,12
+2026-11,xccy_eurusd,1y,92,-3.250,-3.625,-2.969,0.656,ok,19

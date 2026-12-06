@@ -1,6 +1,6 @@
-# source: World Bank Commodity Price Data (the Pink Sheet), monthly workbook retrieved 2026-11-06 (derived statistics only; the gold price is not redistributed); US Department of the Treasury, par real yield curve rates, retrieved 2026-11-06; Board of Governors of the Federal Reserve System, Data Download Program, H.10 nominal broad dollar index, retrieved 2026-11-06
+# source: World Bank Commodity Price Data (the Pink Sheet), monthly workbook retrieved 2026-12-06 (derived statistics only; the gold price is not redistributed); US Department of the Treasury, par real yield curve rates, retrieved 2026-12-06; Board of Governors of the Federal Reserve System, Data Download Program, H.10 nominal broad dollar index, retrieved 2026-12-06
 check_id,description,expected,observed,status
-I01,Revision report against the previous vintage,no revision above 0.5% (gold) or 0.0005 (dollar),gold column revision: largest over 801 shared months is 0.0000% at 2026-09  ok | dollar index revision: largest over 249 shared months is 0.00000 at 2026-09  ok,PASS
+I01,Revision report against the previous vintage,no revision above 0.5% (gold) or 0.0005 (dollar),gold column revision: largest over 802 shared months is 0.0000% at 2026-10  ok | dollar index revision: largest over 250 shared months is 0.00000 at 2026-10  ok,PASS
 I02,B1 at trim 0.15: regime residual variances (the Bai interval is labelled approximate if they differ by more than 2x),ratio <= 2,ratio 1.06,INFO
 K01a,Gold header and ($/troy oz) units sit in the same column,same column,same column (parse_gold),PASS
 K01b,"Gold months 2006M01 to 2026M09, no blanks","249 months, 0 blank","249 months, 0 blank",PASS

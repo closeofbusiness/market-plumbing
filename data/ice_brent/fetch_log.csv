@@ -30,3 +30,5 @@ requested_at_utc,host,path,http_status,outcome,bytes,sha256
 2026-11-21T12:00:41.947Z,www.ice.com,/publicdocs/futures/COTHist2026.csv,200,saved,334148,bc413328e4ef233ccc34acdc1dbfe9bf8fe3f0c75be195ee06a2a3abc8dcb070
 2026-11-21T12:00:47.002Z,www.eia.gov,/dnav/pet/hist_xls/RBRTEd.xls,200,saved,453632,099cc50c88f3f28452b597744ca4c79147211cf15f9bbe3d7e232107d4e94672
 2026-11-21T12:11:00.205Z,www.ice.com,/publicdocs/cot_report/automated/COTHist2026.csv,200,saved,350079,9f739dd6dcc6a6f6e539fb6ecc0fd60cc288de098a0963660fdd1f3318b1e377
+2026-12-06T15:57:41.422Z,www.ice.com,/publicdocs/cot_report/automated/COTHist2026.csv,200,saved,365068,c58391aa3e46b983c26f43884a49f9dca3fccc61ce9f3849a8a81fe072b1ad04
+2026-12-06T15:57:46.475Z,www.eia.gov,/dnav/pet/hist_xls/RBRTEd.xls,200,saved,454144,248f7d27a77de3e8fcfe72053c7b2206351c2396ac86f09d4591aacfb1df9bee
