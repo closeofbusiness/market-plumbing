@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSCSBND-G10",
         "value": "-7007"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSCSBND-G10",
+        "value": "-7479"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSCSBND-G10",
+        "value": "-7701"
       }
     ]
   }

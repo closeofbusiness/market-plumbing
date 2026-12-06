@@ -1,6 +1,6 @@
 id,status,prediction,outcome,credence,brier_score
-T1,PENDING,fires,n/a,0.45,
-T2,PENDING,fires,n/a,0.25,
-C2,PENDING,fires,n/a,0.35,
-C3,PENDING,fires,n/a,0.35,
-BRIER_SCORE,PENDING,n/a,n/a,,
+T1,NOT_FIRED,fires,WRONG,0.45,
+T2,NOT_FIRED,fires,WRONG,0.25,
+C2,NOT_FIRED,fires,WRONG,0.35,
+C3,NOT_FIRED,fires,WRONG,0.35,
+BRIER_SCORE,SCORED,n/a,n/a,,0.127500

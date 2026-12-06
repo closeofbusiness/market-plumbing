@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSGST-TOT",
         "value": "456007"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSGST-TOT",
+        "value": "452842"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSGST-TOT",
+        "value": "520028"
       }
     ]
   }

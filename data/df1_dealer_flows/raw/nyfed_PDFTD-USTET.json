@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDFTD-USTET",
         "value": "68252"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDFTD-USTET",
+        "value": "93295"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDFTD-USTET",
+        "value": "73545"
       }
     ]
   }

@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSTIPS-L2",
         "value": "27330"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "27639"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSTIPS-L2",
+        "value": "26471"
       }
     ]
   }

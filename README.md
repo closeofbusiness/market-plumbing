@@ -37,7 +37,7 @@ It has interactive charts, a timeline, and a table grading every claim that carr
 
 ### Latest test: who sold in the November 2026 sell-off?
 
-Predictions were published on 24 November, before the futures positions came out, and [scored on 3 December](_research/2026-12-03-Selloff-Positioning-Primary-Score.md), misses included.
+Predictions were published on 24 November, before the futures positions came out, and [scored on 3 December](_research/2026-12-03-Selloff-Positioning-Primary-Score.md), misses included. Four predictions on the bond dealers, written on 29 November, were [scored on 6 December](_research/2026-12-06-DF1-Dealer-Flows-Score.md): none came true.
 
 <a href="https://closeofbusiness.github.io/market-plumbing/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/sellndx-dark.png"><img src="docs/img/sellndx-light.png" alt="Bar chart of change in net Nasdaq-100 futures contracts, 10 to 24 November 2026. Leveraged funds -22,904, dealers -6,402, asset managers +13,685."></picture></a>
 

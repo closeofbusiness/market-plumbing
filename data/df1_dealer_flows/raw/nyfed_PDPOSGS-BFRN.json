@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSGS-BFRN",
         "value": "3167"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSGS-BFRN",
+        "value": "2089"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSGS-BFRN",
+        "value": "11550"
       }
     ]
   }

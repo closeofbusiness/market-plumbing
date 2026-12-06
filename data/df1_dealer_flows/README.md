@@ -92,3 +92,10 @@ after registration) adds the TIPS buckets and closes. No scored line uses either
 
 The data in `raw/` were fetched with the default cap (as-of dates up to 11 November 2026), so every scored line is
 PENDING. The scoring run on 3 December 2026 uses `fetch --no-cap` and then `build`.
+
+### Scored (6 December 2026)
+
+`fetch --no-cap` ran on 6 December (as-of dates to 25 November) and `build` scored the four lines once: T1, T2, C2 and C3
+all NOT_FIRED, Brier score 0.1275. The supervisor and a blind agent recomputed them from `raw/`; see
+`_research/2026-12-06-DF1-Dealer-Flows-Score.md`. A later fetch would add weeks after 25 November but cannot change the
+score: the yardsticks end at 11 November and the baselines at 11 November.

@@ -37,8 +37,9 @@ HANDOFF
    Dropbox share have lost every "$" figure, so the prompt asks for "USD" written out.
 4. The supervisor resolves every URL and re-derives every number before a single row is used.
 
-BLIND RULE: the DF1 dealer-flow test is still open. The prompt excludes New York Fed primary-dealer
-statistics after 11 November 2026.
+BLIND RULE: lifted 6 December 2026, when DF1 was scored (_research/2026-12-06-DF1-Dealer-Flows-Score.md). The
+out-of-scope line on New York Fed primary-dealer statistics was removed from the prompt the same day; a copy pasted
+before then still carries it, which does no harm.
 
 ---
 
@@ -86,7 +87,6 @@ QUESTIONS
 OUT OF SCOPE
 - Forecasts, price targets, trade ideas and any view on what to buy or sell.
 - Paid data (Bloomberg, Refinitiv, SRP, EPFR and the like), except to say that a series exists only there.
-- New York Fed primary-dealer statistics for any week after 11 November 2026.
 - Free data only. If a series needs a licence, say so and stop there.
 
 RETURN EXACTLY THIS

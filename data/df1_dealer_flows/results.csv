@@ -1,75 +1,75 @@
 id,window,measure,value,yardstick,n,percentile,rule,status
-T1,primary,PDGSWOEXT trading ratio AND per-session level,,auction_weeks,25,,ratio>=0.90 AND level>=0.90 (scored),PENDING
-T1_ratio,primary,PDGSWOEXT trading ratio,,auction_weeks,25,,component>=0.90,PENDING
-T1_level,primary,PDGSWOEXT trading per-session level ($M),,auction_weeks,28,,component>=0.90,PENDING
-T1_allweeks_ratio,primary,PDGSWOEXT trading ratio,,all_weeks,110,,reported_no_verdict,PENDING
-T1_allweeks_level,primary,PDGSWOEXT trading per-session level ($M),,all_weeks,124,,reported_no_verdict,PENDING
-T1s,secondary,PDGSWOEXT trading ratio AND per-session level,,auction_weeks,25,,reported_no_verdict (was T1s),PENDING
-T1s_ratio,secondary,PDGSWOEXT trading ratio,,auction_weeks,25,,reported_no_verdict,PENDING
-T1s_level,secondary,PDGSWOEXT trading per-session level ($M),,auction_weeks,28,,reported_no_verdict,PENDING
-T1s_allweeks_ratio,secondary,PDGSWOEXT trading ratio,,all_weeks,110,,reported_no_verdict,PENDING
-T1s_allweeks_level,secondary,PDGSWOEXT trading per-session level ($M),,all_weeks,124,,reported_no_verdict,PENDING
-T2,primary,PDFTD-USTET + PDFTR-USTET fails sum ratio AND >=1 leg ratio,,all_weeks,110,,sum>=0.90 AND (ftd>=0.90 OR ftr>=0.90) (scored),PENDING
-T2_sum_ratio,primary,PDFTD-USTET + PDFTR-USTET fails sum ratio,,all_weeks,110,,component>=0.90,PENDING
-T2_ftd_ratio,primary,PDFTD-USTET fails to deliver ratio,,all_weeks,110,,component>=0.90,PENDING
-T2_ftr_ratio,primary,PDFTR-USTET fails to receive ratio,,all_weeks,110,,component>=0.90,PENDING
-T2_sec,secondary,PDFTD-USTET + PDFTR-USTET fails sum ratio AND >=1 leg ratio,,all_weeks,110,,reported_no_verdict,PENDING
-T2_sec_sum_ratio,secondary,PDFTD-USTET + PDFTR-USTET fails sum ratio,,all_weeks,110,,reported_no_verdict,PENDING
-T2_sec_ftd_ratio,secondary,PDFTD-USTET fails to deliver ratio,,all_weeks,110,,reported_no_verdict,PENDING
-T2_sec_ftr_ratio,secondary,PDFTR-USTET fails to receive ratio,,all_weeks,110,,reported_no_verdict,PENDING
-C2,primary,IG corporate 4-bucket position sum change ($M),,all_weeks,123,,change>=0.90 (scored),PENDING
-C2_sec,secondary,IG corporate 4-bucket position sum change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-C3,primary,Below-IG corporate 4-bucket position sum change ($M),,all_weeks,123,,change>=0.90 (scored),PENDING
-C3_sec,secondary,Below-IG corporate 4-bucket position sum change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-C1_pdwocs_ratio,primary,PDWOCS corporate trading with others ratio (incl. CP),,all_weeks,110,,reported_no_verdict,PENDING
-C1_pdwocs_ratio,secondary,PDWOCS corporate trading with others ratio (incl. CP),,all_weeks,110,,reported_no_verdict,PENDING
-C1_pdwocs_level,primary,"PDWOCS corporate trading with others per-session ($M, incl. CP)",,all_weeks,124,,reported_no_verdict,PENDING
-C1_pdwocs_level,secondary,"PDWOCS corporate trading with others per-session ($M, incl. CP)",,all_weeks,124,,reported_no_verdict,PENDING
-ust_trading_tot_ratio,primary,PDGSWOEXTTOT Treasury trading total ratio,,all_weeks,110,,reported_no_verdict,PENDING
-ust_trading_tot_ratio,secondary,PDGSWOEXTTOT Treasury trading total ratio,,all_weeks,110,,reported_no_verdict,PENDING
-ust_trading_tot_level,primary,PDGSWOEXTTOT Treasury trading total per-session ($M),,all_weeks,124,,reported_no_verdict,PENDING
-ust_trading_tot_level,secondary,PDGSWOEXTTOT Treasury trading total per-session ($M),,all_weeks,124,,reported_no_verdict,PENDING
-ust_trading_idb_ratio,primary,PDGSIDBEXT Treasury trading with IDBs ratio,,all_weeks,110,,reported_no_verdict,PENDING
-ust_trading_idb_ratio,secondary,PDGSIDBEXT Treasury trading with IDBs ratio,,all_weeks,110,,reported_no_verdict,PENDING
-ust_trading_idb_level,primary,PDGSIDBEXT Treasury trading with IDBs per-session ($M),,all_weeks,124,,reported_no_verdict,PENDING
-ust_trading_idb_level,secondary,PDGSIDBEXT Treasury trading with IDBs per-session ($M),,all_weeks,124,,reported_no_verdict,PENDING
-corp_fails_sum_ratio,primary,PDFTD-CS + PDFTR-CS corporate fails sum ratio,,all_weeks,110,,reported_no_verdict,PENDING
-corp_fails_sum_ratio,secondary,PDFTD-CS + PDFTR-CS corporate fails sum ratio,,all_weeks,110,,reported_no_verdict,PENDING
-corp_ftd_ratio,primary,PDFTD-CS corporate fails to deliver ratio,,all_weeks,110,,reported_no_verdict,PENDING
-corp_ftd_ratio,secondary,PDFTD-CS corporate fails to deliver ratio,,all_weeks,110,,reported_no_verdict,PENDING
-corp_ftr_ratio,primary,PDFTR-CS corporate fails to receive ratio,,all_weeks,110,,reported_no_verdict,PENDING
-corp_ftr_ratio,secondary,PDFTR-CS corporate fails to receive ratio,,all_weeks,110,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGST-TOT,primary,PDPOSGST-TOT Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGST-TOT,secondary,PDPOSGST-TOT Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGS-B,primary,PDPOSGS-B Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGS-B,secondary,PDPOSGS-B Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGS-BFRN,primary,PDPOSGS-BFRN Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGS-BFRN,secondary,PDPOSGS-BFRN Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-L2,primary,PDPOSGSC-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-L2,secondary,PDPOSGSC-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G2L3,primary,PDPOSGSC-G2L3 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G2L3,secondary,PDPOSGSC-G2L3 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G3L6,primary,PDPOSGSC-G3L6 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G3L6,secondary,PDPOSGSC-G3L6 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G6L7,primary,PDPOSGSC-G6L7 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G6L7,secondary,PDPOSGSC-G6L7 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G7L11,primary,PDPOSGSC-G7L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G7L11,secondary,PDPOSGSC-G7L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G11L21,primary,PDPOSGSC-G11L21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G11L21,secondary,PDPOSGSC-G11L21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G21,primary,PDPOSGSC-G21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSGSC-G21,secondary,PDPOSGSC-G21 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-L2,primary,PDPOSTIPS-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-L2,secondary,PDPOSTIPS-L2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G2,primary,PDPOSTIPS-G2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G2,secondary,PDPOSTIPS-G2 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G6L11,primary,PDPOSTIPS-G6L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G6L11,secondary,PDPOSTIPS-G6L11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G11,primary,PDPOSTIPS-G11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-ust_pos_chg_PDPOSTIPS-G11,secondary,PDPOSTIPS-G11 Treasury position change ($M),,all_weeks,123,,reported_no_verdict,PENDING
-identity_1_ust_trading,primary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",,none,0,,identity_reported_only,PENDING
-identity_1_ust_trading,secondary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",,none,0,,identity_reported_only,PENDING
-identity_2_ust_positions,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",,none,0,,identity_reported_only,PENDING
-identity_2_ust_positions,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",,none,0,,identity_reported_only,PENDING
-identity_3_ust_positions_incl_tips,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",,none,0,,identity_reported_only,PENDING
-identity_3_ust_positions_incl_tips,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",,none,0,,identity_reported_only,PENDING
+T1,primary,PDGSWOEXT trading ratio AND per-session level,1.097189,auction_weeks,25,0.720000,ratio>=0.90 AND level>=0.90 (scored),NOT_FIRED
+T1_ratio,primary,PDGSWOEXT trading ratio,1.097189,auction_weeks,25,0.720000,component>=0.90,NOT_HIGH
+T1_level,primary,PDGSWOEXT trading per-session level ($M),163563.200000,auction_weeks,28,0.928571,component>=0.90,HIGH
+T1_allweeks_ratio,primary,PDGSWOEXT trading ratio,1.097189,all_weeks,110,0.663636,reported_no_verdict,REPORTED
+T1_allweeks_level,primary,PDGSWOEXT trading per-session level ($M),163563.200000,all_weeks,124,0.911290,reported_no_verdict,REPORTED
+T1s,secondary,PDGSWOEXT trading ratio AND per-session level,1.039100,auction_weeks,25,0.560000,reported_no_verdict (was T1s),REPORTED
+T1s_ratio,secondary,PDGSWOEXT trading ratio,1.039100,auction_weeks,25,0.560000,reported_no_verdict,REPORTED
+T1s_level,secondary,PDGSWOEXT trading per-session level ($M),150395.000000,auction_weeks,28,0.857143,reported_no_verdict,REPORTED
+T1s_allweeks_ratio,secondary,PDGSWOEXT trading ratio,1.039100,all_weeks,110,0.554545,reported_no_verdict,REPORTED
+T1s_allweeks_level,secondary,PDGSWOEXT trading per-session level ($M),150395.000000,all_weeks,124,0.806452,reported_no_verdict,REPORTED
+T2,primary,PDFTD-USTET + PDFTR-USTET fails sum ratio AND >=1 leg ratio,0.717811,all_weeks,110,0.136364,sum>=0.90 AND (ftd>=0.90 OR ftr>=0.90) (scored),NOT_FIRED
+T2_sum_ratio,primary,PDFTD-USTET + PDFTR-USTET fails sum ratio,0.717811,all_weeks,110,0.136364,component>=0.90,NOT_HIGH
+T2_ftd_ratio,primary,PDFTD-USTET fails to deliver ratio,0.672057,all_weeks,110,0.109091,component>=0.90,NOT_HIGH
+T2_ftr_ratio,primary,PDFTR-USTET fails to receive ratio,0.759997,all_weeks,110,0.209091,component>=0.90,NOT_HIGH
+T2_sec,secondary,PDFTD-USTET + PDFTR-USTET fails sum ratio AND >=1 leg ratio,0.870555,all_weeks,110,0.390909,reported_no_verdict,REPORTED
+T2_sec_sum_ratio,secondary,PDFTD-USTET + PDFTR-USTET fails sum ratio,0.870555,all_weeks,110,0.390909,reported_no_verdict,REPORTED
+T2_sec_ftd_ratio,secondary,PDFTD-USTET fails to deliver ratio,0.829340,all_weeks,110,0.327273,reported_no_verdict,REPORTED
+T2_sec_ftr_ratio,secondary,PDFTR-USTET fails to receive ratio,0.908906,all_weeks,110,0.454545,reported_no_verdict,REPORTED
+C2,primary,IG corporate 4-bucket position sum change ($M),-1607.000000,all_weeks,123,0.219512,change>=0.90 (scored),NOT_FIRED
+C2_sec,secondary,IG corporate 4-bucket position sum change ($M),-1243.000000,all_weeks,123,0.284553,reported_no_verdict,REPORTED
+C3,primary,Below-IG corporate 4-bucket position sum change ($M),-1376.000000,all_weeks,123,0.056911,change>=0.90 (scored),NOT_FIRED
+C3_sec,secondary,Below-IG corporate 4-bucket position sum change ($M),273.000000,all_weeks,123,0.634146,reported_no_verdict,REPORTED
+C1_pdwocs_ratio,primary,PDWOCS corporate trading with others ratio (incl. CP),0.997043,all_weeks,110,0.463636,reported_no_verdict,REPORTED
+C1_pdwocs_ratio,secondary,PDWOCS corporate trading with others ratio (incl. CP),0.996343,all_weeks,110,0.463636,reported_no_verdict,REPORTED
+C1_pdwocs_level,primary,"PDWOCS corporate trading with others per-session ($M, incl. CP)",39849.400000,all_weeks,124,0.903226,reported_no_verdict,REPORTED
+C1_pdwocs_level,secondary,"PDWOCS corporate trading with others per-session ($M, incl. CP)",38638.800000,all_weeks,124,0.870968,reported_no_verdict,REPORTED
+ust_trading_tot_ratio,primary,PDGSWOEXTTOT Treasury trading total ratio,1.078529,all_weeks,110,0.645455,reported_no_verdict,REPORTED
+ust_trading_tot_ratio,secondary,PDGSWOEXTTOT Treasury trading total ratio,1.019387,all_weeks,110,0.500000,reported_no_verdict,REPORTED
+ust_trading_tot_level,primary,PDGSWOEXTTOT Treasury trading total per-session ($M),209443.600000,all_weeks,124,0.887097,reported_no_verdict,REPORTED
+ust_trading_tot_level,secondary,PDGSWOEXTTOT Treasury trading total per-session ($M),192608.000000,all_weeks,124,0.774194,reported_no_verdict,REPORTED
+ust_trading_idb_ratio,primary,PDGSIDBEXT Treasury trading with IDBs ratio,1.016874,all_weeks,110,0.518182,reported_no_verdict,REPORTED
+ust_trading_idb_ratio,secondary,PDGSIDBEXT Treasury trading with IDBs ratio,0.954849,all_weeks,110,0.409091,reported_no_verdict,REPORTED
+ust_trading_idb_level,primary,PDGSIDBEXT Treasury trading with IDBs per-session ($M),45880.400000,all_weeks,124,0.741935,reported_no_verdict,REPORTED
+ust_trading_idb_level,secondary,PDGSIDBEXT Treasury trading with IDBs per-session ($M),42213.000000,all_weeks,124,0.604839,reported_no_verdict,REPORTED
+corp_fails_sum_ratio,primary,PDFTD-CS + PDFTR-CS corporate fails sum ratio,0.940117,all_weeks,110,0.345455,reported_no_verdict,REPORTED
+corp_fails_sum_ratio,secondary,PDFTD-CS + PDFTR-CS corporate fails sum ratio,1.200365,all_weeks,110,0.709091,reported_no_verdict,REPORTED
+corp_ftd_ratio,primary,PDFTD-CS corporate fails to deliver ratio,1.018109,all_weeks,110,0.500000,reported_no_verdict,REPORTED
+corp_ftd_ratio,secondary,PDFTD-CS corporate fails to deliver ratio,1.230335,all_weeks,110,0.763636,reported_no_verdict,REPORTED
+corp_ftr_ratio,primary,PDFTR-CS corporate fails to receive ratio,0.850099,all_weeks,110,0.254545,reported_no_verdict,REPORTED
+corp_ftr_ratio,secondary,PDFTR-CS corporate fails to receive ratio,1.165488,all_weeks,110,0.654545,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGST-TOT,primary,PDPOSGST-TOT Treasury position change ($M),67186.000000,all_weeks,123,0.991870,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGST-TOT,secondary,PDPOSGST-TOT Treasury position change ($M),-3165.000000,all_weeks,123,0.455285,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGS-B,primary,PDPOSGS-B Treasury position change ($M),29366.000000,all_weeks,123,0.959350,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGS-B,secondary,PDPOSGS-B Treasury position change ($M),27289.000000,all_weeks,123,0.951220,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGS-BFRN,primary,PDPOSGS-BFRN Treasury position change ($M),9461.000000,all_weeks,123,0.975610,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGS-BFRN,secondary,PDPOSGS-BFRN Treasury position change ($M),-1078.000000,all_weeks,123,0.463415,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-L2,primary,PDPOSGSC-L2 Treasury position change ($M),6475.000000,all_weeks,123,0.796748,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-L2,secondary,PDPOSGSC-L2 Treasury position change ($M),-21732.000000,all_weeks,123,0.008130,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G2L3,primary,PDPOSGSC-G2L3 Treasury position change ($M),808.000000,all_weeks,123,0.569106,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G2L3,secondary,PDPOSGSC-G2L3 Treasury position change ($M),10461.000000,all_weeks,123,0.975610,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G3L6,primary,PDPOSGSC-G3L6 Treasury position change ($M),3119.000000,all_weeks,123,0.715447,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G3L6,secondary,PDPOSGSC-G3L6 Treasury position change ($M),-10267.000000,all_weeks,123,0.048780,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G6L7,primary,PDPOSGSC-G6L7 Treasury position change ($M),5558.000000,all_weeks,123,0.943089,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G6L7,secondary,PDPOSGSC-G6L7 Treasury position change ($M),2884.000000,all_weeks,123,0.869919,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G7L11,primary,PDPOSGSC-G7L11 Treasury position change ($M),3282.000000,all_weeks,123,0.804878,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G7L11,secondary,PDPOSGSC-G7L11 Treasury position change ($M),-7243.000000,all_weeks,123,0.040650,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G11L21,primary,PDPOSGSC-G11L21 Treasury position change ($M),5875.000000,all_weeks,123,0.975610,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G11L21,secondary,PDPOSGSC-G11L21 Treasury position change ($M),-3221.000000,all_weeks,123,0.081301,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G21,primary,PDPOSGSC-G21 Treasury position change ($M),4692.000000,all_weeks,123,0.926829,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSGSC-G21,secondary,PDPOSGSC-G21 Treasury position change ($M),-33.000000,all_weeks,123,0.439024,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-L2,primary,PDPOSTIPS-L2 Treasury position change ($M),-1168.000000,all_weeks,123,0.170732,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-L2,secondary,PDPOSTIPS-L2 Treasury position change ($M),309.000000,all_weeks,123,0.577236,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G2,primary,PDPOSTIPS-G2 Treasury position change ($M),-1206.000000,all_weeks,123,0.178862,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G2,secondary,PDPOSTIPS-G2 Treasury position change ($M),-449.000000,all_weeks,123,0.349593,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G6L11,primary,PDPOSTIPS-G6L11 Treasury position change ($M),587.000000,all_weeks,123,0.796748,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G6L11,secondary,PDPOSTIPS-G6L11 Treasury position change ($M),410.000000,all_weeks,123,0.739837,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G11,primary,PDPOSTIPS-G11 Treasury position change ($M),337.000000,all_weeks,123,0.861789,reported_no_verdict,REPORTED
+ust_pos_chg_PDPOSTIPS-G11,secondary,PDPOSTIPS-G11 Treasury position change ($M),-495.000000,all_weeks,123,0.032520,reported_no_verdict,REPORTED
+identity_1_ust_trading,primary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",0.000000,none,126,,identity_reported_only,REPORTED
+identity_1_ust_trading,secondary,"PDGSWOEXTTOT vs PDGSIDBEXT + PDGSWOEXT abs discrepancy ($M, tol=$2M)",0.000000,none,126,,identity_reported_only,REPORTED
+identity_2_ust_positions,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",38423.000000,none,126,,identity_reported_only,REPORTED
+identity_2_ust_positions,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets abs discrepancy ($M, tol=$9M)",39873.000000,none,126,,identity_reported_only,REPORTED
+identity_3_ust_positions_incl_tips,primary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",0.000000,none,126,,identity_reported_only,REPORTED
+identity_3_ust_positions_incl_tips,secondary,"PDPOSGST-TOT vs bills + FRNs + 7 coupon buckets + 4 TIPS buckets (added 29 Nov, after registration) abs discrepancy ($M, tol=$13M)",0.000000,none,126,,identity_reported_only,REPORTED

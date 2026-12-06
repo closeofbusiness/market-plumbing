@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSTIPS-G11",
         "value": "968"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSTIPS-G11",
+        "value": "473"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSTIPS-G11",
+        "value": "810"
       }
     ]
   }

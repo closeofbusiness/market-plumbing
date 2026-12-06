@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDPOSCSBND-BELG10",
         "value": "1044"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDPOSCSBND-BELG10",
+        "value": "1331"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDPOSCSBND-BELG10",
+        "value": "921"
       }
     ]
   }

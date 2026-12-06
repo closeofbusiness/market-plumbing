@@ -594,7 +594,7 @@
       {
         "asofdate": "2026-10-07",
         "keyid": "PDGSWOEXT",
-        "value": "698319"
+        "value": "698266"
       },
       {
         "asofdate": "2026-10-14",
@@ -604,7 +604,7 @@
       {
         "asofdate": "2026-10-21",
         "keyid": "PDGSWOEXT",
-        "value": "596025"
+        "value": "595885"
       },
       {
         "asofdate": "2026-10-28",
@@ -620,6 +620,16 @@
         "asofdate": "2026-11-11",
         "keyid": "PDGSWOEXT",
         "value": "710885"
+      },
+      {
+        "asofdate": "2026-11-18",
+        "keyid": "PDGSWOEXT",
+        "value": "751975"
+      },
+      {
+        "asofdate": "2026-11-25",
+        "keyid": "PDGSWOEXT",
+        "value": "817816"
       }
     ]
   }
