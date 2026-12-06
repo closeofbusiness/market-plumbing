@@ -19,7 +19,7 @@ wording, stop — that is the failure this file prevents.
 Changing it here without changing it there — or the reverse — fails the check.
 
 ```goal
-Establish, in numbers with ranges rather than false precision, what is driving asset prices and where the money is coming from: above all the run-up in US equities and the funding of the AI build-out and the IPO boom, and also rates, FX, commodities and inflation. Track AI adoption and its effects with a standing set of AI metrics, and keep a register of the theses about what AI is doing to the economy and to markets — among them that it raises business investment, the formation of new companies, productivity and profits; that it changes the demand for labour; that the build-out pushes prices up where its inputs are short, such as copper, power and skilled labour, while automation, robotics and higher productivity later bring unit costs down; and that government debt and the AI build-out feed each other through tax receipts, public spending and the cost of borrowing — testing each thesis as its own hypothesis. Test every channel against fundamentals (earnings, interest rates and risk premia) as the benchmark — direct money creation, shadow banking and shadow money, the collateral channel, market structure such as the passive bid and ETF creation, the leverage that AI financing structures pass from business to business and into insurers (data-centre and lease debt, private credit, guarantees and reinsurance), and any other driver the evidence reveals — and record a channel that turns out not to matter as a result. For each driver, say how much of it is cyclical and how much structural, and what would reverse it. For every flow, name the buyer, the seller and the funding; treat every claim as a hypothesis until it is tested; use free data only; and publish the work openly.
+Establish, in numbers with ranges rather than false precision, what is driving asset prices and where the money is coming from: above all the run-up in US equities and the funding of the AI build-out and the IPO boom, and also rates, FX, commodities and inflation. Track AI adoption and its effects with a standing set of AI metrics, and keep a register of the theses about what AI is doing to the economy and to markets — among them that it raises business investment, the formation of new companies, productivity and profits; that it changes the demand for labour; that the build-out pushes prices up where its inputs are short, such as copper, power and skilled labour, while automation, robotics and higher productivity later bring unit costs down; and that government debt and the AI build-out feed each other through tax receipts, public spending and the cost of borrowing — testing each thesis as its own hypothesis. Test every channel against fundamentals (earnings, interest rates and risk premia) as the benchmark — direct money creation, shadow banking and shadow money, the collateral channel, market structure such as the passive bid and ETF creation, the leverage that AI financing structures pass from business to business and into insurers, pension funds and banks' insurance arms (data-centre and lease debt, private credit, guarantees and reinsurance), and any other driver the evidence reveals — and record a channel that turns out not to matter as a result. For each driver, say how much of it is cyclical and how much structural, and what would reverse it. For every flow, name the buyer, the seller and the funding; treat every claim as a hypothesis until it is tested; use free data only; and publish the work openly.
 ```
 
 **The principal asked on 25 Sep for one clear mission statement to be the standing goal (E-015).** The agent worded it from
@@ -27,6 +27,20 @@ E-003 (the goal), E-004 (the confirmed additions), E-005 (the standard of eviden
 tested) and E-015 (the scope). **The principal confirmed this exact wording on 26 Sep (E-016).** The 11 Sep string it replaces is
 quoted in E-015. If you believe the mission no longer matches the verbatim record, **do not rewrite it**: raise it with the
 principal and append a new entry.
+
+---
+
+## E-032 · 6 December 2026 — the E-031 inflation wording confirmed; pension funds and banks' insurance arms added
+
+The supervisor asked two questions left open by E-031: is the inflation wording right as written, and should "insurers" also
+cover pension funds or banks' insurance arms. He replied:
+
+> *"1) Yes, 2) yes"*
+
+**Reading notes.** (1) confirms the E-031 inflation wording exactly as it stands in the canonical goal. (2) widens the insurer
+channel: the goal now reads "into insurers, pension funds and banks' insurance arms". That phrase is the agent's wording of his
+"yes" and is open to his correction. The channel write-up in `dossiers/long-money-holders.md` and the DR2 parcel (not yet pasted)
+are widened to match. The free-data limit stated in E-031 applies to the new holders too: sector and filer level only.
 
 ---
 

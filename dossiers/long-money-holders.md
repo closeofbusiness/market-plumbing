@@ -21,16 +21,17 @@ Pensions were net sellers of the equity instrument over 2024:Q1–2026:Q2 on dir
 No free census allocates the 2026 hyperscaler deals by investor type; order books are published, allocations are not (Grok K4,
 13 Oct, in `_research/2026-10-13-Grok-Wave-Reviews-Return.md`). Insurer holdings by issuer (NAIC Schedule D) are not free. A free census that puts a large share of the AI paper in cash pools or in leveraged holders. The 2026:Q3 N-PORT pass ran on 9 October (Beignet flat at about $9.7bn, 36% of the deal in registered funds); the next is the 2026:Q4 bulk file. A duration holder table on the same basis does not exist yet.
 
-## Insurer leverage from AI structures (E-031)
+## Insurer and pension leverage from AI structures (E-031, widened E-032)
 
-**Hypothesis.** AI financing structures pass leverage from business to business and into insurers: the hyperscaler signs a
+**Hypothesis.** AI financing structures pass leverage from business to business and into insurers, pension funds and banks' insurance arms
+(E-032): the hyperscaler signs a
 lease or guarantee, a project vehicle or developer borrows against it, private credit arranges or holds the debt, and life
 insurers (often owned by or allied with private-credit managers, and often reinsured offshore) end up holding it. Status:
 **proposed, not measured**.
 
 **What free data can and cannot show.** Insurer holdings by issuer (NAIC Schedule D) are not free, and most project bonds are
 private placements that never reach EDGAR, so a bond-by-bond census is out of reach. Free routes, at sector and filer level:
-Fed Z.1 tables for life and property-casualty insurers; NAIC Capital Markets Bureau special reports (industry aggregates);
+Fed Z.1 tables for life and property-casualty insurers and for private and public pension funds; NAIC Capital Markets Bureau special reports (industry aggregates);
 the Bermuda Monetary Authority's insurance market reports (offshore reinsurance); insurers' and asset managers' 10-K and 10-Q
 disclosures of private credit, asset-backed and data-centre exposure; and on the other side, the hyperscalers' own lease,
 guarantee and VIE disclosures already summed in the guarantee-layer work (RESEARCH_STATE.md, the contingent-obligations

@@ -1,6 +1,6 @@
 # Parcel DR2 — AI and inflation, insurer exposure, fiscal effects: free data and prior work (Gemini DEEP RESEARCH)
 
-VERSION: v1, 6 December 2026, after one adversarial review (Sonnet). Template: Parcel DR1 v2 (same header, rules block and return format).
+VERSION: v1.1, 6 December 2026: IL1 widened to pension funds and banks' insurance arms (THE_ASK.md E-032). v1, the same day, after one adversarial review (Sonnet). Template: Parcel DR1 v2 (same header, rules block and return format).
 Changes from the draft: the claims are stated neutrally (no "material share", no direction of price effect); prior work capped at 3 per
 question and each table at 8 rows; defence spending removed (DR1 and PT4 cover it); Z.1 named as already held; example amounts made small
 so they do not anchor.
@@ -16,7 +16,8 @@ THE_ASK.md E-031 (6 Dec 2026) added to the goal: inflation from the AI build-out
 and the AI build-out, and insurer leverage from AI financing structures. Registered as T7 to T9 in dossiers/ai-theses.md and the
 insurer channel in dossiers/long-money-holders.md, none yet tested. This parcel asks for one thing per item: which free, public data
 would measure it, who has already measured it, and what observation would show it wrong. It does not ask whether any item is true.
-IL1 and IL2 are NEW register ids (insurer leg of the E-031 channel); they are not in the register yet.
+IL1 and IL2 are NEW register ids (insurer and pension leg of the E-031 channel, widened by E-032 to pension funds and banks'
+insurance arms); they are not in the register yet.
 
 SCOPE (decided by the supervisor)
 - IL1, IL2: measurement, definitions, prior work, falsifier, dates.
@@ -53,14 +54,14 @@ already tried.
 
 THE CLAIMS (each is a hypothesis, not an established fact)
 
-IL1. Life insurers' holdings of AI and data-centre related private debt (project bonds, lease-backed and asset-backed paper, private credit) have changed since 2023.
+IL1. Holdings by life insurers, pension funds and banks' insurance arms of AI and data-centre related private debt (project bonds, lease-backed and asset-backed paper, private credit) have changed since 2023.
 IL2. Some of that exposure sits in insurers owned by or affiliated with private-credit managers, or in reinsurance ceded to offshore reinsurers.
 T9. Automation, robotics and other AI productivity gains change unit costs and prices.
 T8. The AI build-out affects prices of its inputs: copper, power, construction and skilled labour.
 T7-fiscal. Government debt and the AI build-out feed each other through tax receipts, public spending and the cost of borrowing. Ignore the cost-of-borrowing part; it is covered elsewhere.
 
 QUESTIONS
-- IL1, IL2: Which free regulator, central-bank or supervisory publications, statistics or filings measure this at sector or company level (for example financial stability reports, insurance supervisors' reports, statistical releases, company filings)? Which definitions compete (what counts as "AI-related", "private credit", "reinsured offshore")? Prior work: 0 to 3. What observation would show each claim wrong? Which scheduled releases between December 2026 and March 2027 bear on it? If no free series isolates AI-related holdings, say NONE FOUND for that part rather than naming a broader proxy. The Federal Reserve's Z.1 tables are already held; do not report them.
+- IL1, IL2: Which free regulator, central-bank or supervisory publications, statistics or filings measure this at sector or company level (for example financial stability reports, insurance and pension supervisors' reports, statistical releases, company filings)? Which definitions compete (what counts as "AI-related", "private credit", "reinsured offshore")? Prior work: 0 to 3. What observation would show each claim wrong? Which scheduled releases between December 2026 and March 2027 bear on it? If no free series isolates AI-related holdings, say NONE FOUND for that part rather than naming a broader proxy. The Federal Reserve's Z.1 tables are already held; do not report them.
 - T9: How has this been, or could it be, measured with free data: which series, and which identification (what separates automation from other causes of falling prices)? Who has tried (0 to 3)? What would show it wrong? Do not repeat BLS productivity and unit labour cost series generally; name only series or work that tie price or cost changes to automation or AI specifically.
 - T8: Do not list data series. Which prior work (0 to 3) isolates data-centre or AI demand in the prices of copper, power, construction or skilled labour, and with what method? What would show the claim wrong? State the falsifier in words, not in terms of series.
 - T7-fiscal: Which official bodies (budget offices, finance ministries, central banks, international organisations) have published estimates of AI's effect on tax receipts, deficits or debt, and by what method? Which free series report public spending on AI-related chips and power? (Defence spending is covered elsewhere; do not list it.)
