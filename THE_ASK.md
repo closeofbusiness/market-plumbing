@@ -19,7 +19,7 @@ wording, stop — that is the failure this file prevents.
 Changing it here without changing it there — or the reverse — fails the check.
 
 ```goal
-Establish, in numbers with ranges rather than false precision, what is driving asset prices and where the money is coming from: above all the run-up in US equities and the funding of the AI build-out and the IPO boom, and also rates, FX and commodities. Track AI adoption and its effects with a standing set of AI metrics, and keep a register of the theses about what AI is doing to the economy and to markets — among them that it raises business investment, the formation of new companies, productivity and profits, and that it changes the demand for labour — testing each thesis as its own hypothesis. Test every channel against fundamentals (earnings, interest rates and risk premia) as the benchmark — direct money creation, shadow banking and shadow money, the collateral channel, market structure such as the passive bid and ETF creation, and any other driver the evidence reveals — and record a channel that turns out not to matter as a result. For every flow, name the buyer, the seller and the funding; treat every claim as a hypothesis until it is tested; use free data only; and publish the work openly.
+Establish, in numbers with ranges rather than false precision, what is driving asset prices and where the money is coming from: above all the run-up in US equities and the funding of the AI build-out and the IPO boom, and also rates, FX, commodities and inflation. Track AI adoption and its effects with a standing set of AI metrics, and keep a register of the theses about what AI is doing to the economy and to markets — among them that it raises business investment, the formation of new companies, productivity and profits; that it changes the demand for labour; that the build-out pushes prices up where its inputs are short, such as copper, power and skilled labour, while automation, robotics and higher productivity later bring unit costs down; and that government debt and the AI build-out feed each other through tax receipts, public spending and the cost of borrowing — testing each thesis as its own hypothesis. Test every channel against fundamentals (earnings, interest rates and risk premia) as the benchmark — direct money creation, shadow banking and shadow money, the collateral channel, market structure such as the passive bid and ETF creation, the leverage that AI financing structures pass from business to business and into insurers (data-centre and lease debt, private credit, guarantees and reinsurance), and any other driver the evidence reveals — and record a channel that turns out not to matter as a result. For each driver, say how much of it is cyclical and how much structural, and what would reverse it. For every flow, name the buyer, the seller and the funding; treat every claim as a hypothesis until it is tested; use free data only; and publish the work openly.
 ```
 
 **The principal asked on 25 Sep for one clear mission statement to be the standing goal (E-015).** The agent worded it from
@@ -27,6 +27,30 @@ E-003 (the goal), E-004 (the confirmed additions), E-005 (the standard of eviden
 tested) and E-015 (the scope). **The principal confirmed this exact wording on 26 Sep (E-016).** The 11 Sep string it replaces is
 quoted in E-015. If you believe the mission no longer matches the verbatim record, **do not rewrite it**: raise it with the
 principal and append a new entry.
+
+---
+
+## E-031 · 6 December 2026 — the goal adds inflation, the debt and AI loop, insurer leverage and cyclicality
+
+Given at the recurring read-back (CALENDAR row 2026-12-06), after the supervisor pasted the canonical mission verbatim:
+
+> *"How would you update the goal to include the potential escalation of government debt in combination with AI feedback loop and also the overall "cyclicality" and the building b2b leverage into insurance sector through AI structures?"*
+
+The supervisor proposed three additions (a thesis that government debt and the AI build-out feed each other; a channel for the
+leverage AI financing structures pass from business to business and into insurers; a cyclical-or-structural question for every
+driver). He replied:
+
+> *"Ok, we also need to integrate inflation into this whole thing, both demand side from AI build-out (i.e. shortage of copper, labour, etc...) and the supply side (i.e. robotics etc.. eventually brinign down unit prices and other AI effects raising productivity)"*
+
+**Reading notes.** "Ok" confirms the three additions as proposed. The inflation wording (inflation added to the scope list; one
+thesis clause covering both the build-out's price pressure where inputs are short and the later fall in unit costs from
+automation, robotics and productivity) **is the agent's and awaits his confirmation**, as E-028 did. Two readings are the agent's
+and open to his correction: "b2b leverage" is read as the chain from hyperscaler to project vehicle or developer, lease or
+guarantee, private credit and a life insurer, often reinsured offshore; "insurers" is taken literally (pension funds and banks'
+insurance arms are not added). The register gains T7 to T9 in `dossiers/ai-theses.md`, proposed with no test yet; the insurer
+channel is written up in `dossiers/long-money-holders.md`, with the data limit stated: insurer holdings by issuer (NAIC Schedule D)
+are not free, and most project bonds are private placements that never reach EDGAR, so free data measure it at sector and filer
+level only. CHARTER.md's quoted mission, stale since E-028, is brought up to date. The next read-back is calendared.
 
 ---
 
