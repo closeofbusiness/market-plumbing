@@ -42,4 +42,4 @@ Hyperscaler free cash flow crossing zero and staying there. Further bank borrowi
 
 ## Data used
 
-SEC filings (10-K, 10-Q, 8-K) for six firms, hand-read lease notes, XBRL cash and debt where tagged. There is no standing pull script for the lease stack. The next hand-read is the 25 November 2026 calendar row; it waits on NVIDIA's 10-Q, not yet filed on 26 November.
+SEC filings (10-K, 10-Q, 8-K) for six firms, hand-read lease notes, XBRL cash and debt where tagged. There is no standing pull script for the lease stack. The next hand-read is the 10 December 2026 calendar row. It waits on NVIDIA's October-quarter 10-Q: NVIDIA filed a notice of late filing on 4 December (board investigation; material weaknesses in internal control over financial reporting; earlier statements not misstated), so the 10-Q is due by 9 December ([_research/2026-12-06-NVIDIA-Late-10-Q.md](../_research/2026-12-06-NVIDIA-Late-10-Q.md)).
