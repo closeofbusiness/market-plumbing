@@ -1,0 +1,5 @@
+id,thesis,status,observed,rule_sha256_prefix,detail
+R1,PT1a,PENDING,H.10 to 2026-11-27; coverage to 2026-09-30,9fd90f190a9e,no round on or after 2026-11-27 within coverage to 2026-09-30
+R2,PT7a,PENDING,ECB file read 2026-12-06; last value 2026-12-03,9fd90f190a9e,no value labelled 2027-03-31 yet
+R3,PT9,PENDING,H.10 broad read 2026-12-06,9fd90f190a9e,2026Q4 not yet readable (file read 2026-12-06)
+R4,PT3,PENDING,OMB pairs: 2027,9fd90f190a9e,no OMB pair with FY2026 as an actual

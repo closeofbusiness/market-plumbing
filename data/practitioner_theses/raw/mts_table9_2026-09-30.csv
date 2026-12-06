@@ -1,0 +1,5 @@
+# source: api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9; retrieved 2026-12-06; record_date 2026-09-30, lines 12, 31 and 33, dollars
+src_line_nbr,classification_desc,month_amount_usd,fytd_amount_usd
+12,Total,557874519238.24,5403326758960.81
+31,Net Interest,34787531902.86,1051753969311.11
+33,Total,584774866340.26,7395799983313.23

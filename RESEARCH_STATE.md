@@ -632,11 +632,13 @@ Do not restate findings here. Status and detail stay in the home section named o
                                                        effect +3.2 baseline residual SDs net of EPU, VIX and SPF CPI dispersion; supervisor re-derived the means);
                                                        S4 unlabelled by rule; UK DMP ratio 1.04 (descriptive). Result note: 2026-11-13-CV1-Result.md. Only P7 (2029) remains.
 
-       PRACTITIONER THEORIES (DR1): REGISTER READY 5 Dec -> dossiers/practitioner-theses.md (PT1a-PT9, eighteen rows, none yet scored). DR1 v2 goes to Deep Research
+       PRACTITIONER THEORIES (DR1): REGISTER READY 5 Dec -> dossiers/practitioner-theses.md (PT1a-PT9, eighteen rows; eight in-house tests landed 6 Dec 2026 in data/practitioner_theses/; forward rules R1 to R4 frozen the same day). DR1 v2 goes to Deep Research
                                                        (parcels/Parcel_DR1_Practitioner_Theses_For_Gemini_DeepResearch.md) for PT1c, PT2a-c, PT4, PT5a-b only; return due 14 Dec, audited under C-055.
-                                                       In-house tests queued for PT1a, PT1b, PT1d, PT3, PT6a, PT6b, PT7a, PT9 (data held or one free fetch away). PT6c, PT7b and PT8 are
-                                                       forecasts with dates. PT1b and PT3 figures were re-derived three times from the public source on 5 Dec 2026; PT1a and part of PT1d rest on one checking agent's reading (see each row); the inputs are not stored in the repo. Serves A13 (what drove prices and where the money came from).
-                                                       Spec: _research/2026-12-05-DR1-Integration-Spec.md.
+                                                       In-house results (6 Dec): PT1a, PT1d do not fit; PT1b fits June 2026, not now; PT3 fails on actuals so far; PT6a, PT6b open
+                                                       (levels do not settle them); PT7a open, measurement fixed; PT9 open, history does not support it. PT6c, PT7b and PT8 are
+                                                       forecasts with dates. Every figure is derived 2 to 4 times at source (see each row) and recomputed from stored inputs by
+                                                       bin/practitioner_theses.py build. Serves A13 (what drove prices and where the money came from).
+                                                       Specs: _research/2026-12-05-DR1-Integration-Spec.md; _research/2026-12-06-PT-InHouse-Tests-Spec.md.
 
    D5   Securities lenders' cash-collateral reinvestment ... flagged directions; "sharpest test of the nexus"
    D7a  Goldsmith layering ratio (Z.1) ..................... flagged directions

@@ -1,0 +1,14 @@
+# source: www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details; retrieved 2026-12-06; typed rows; 12 of 12 rows found with the same amounts on the page
+period_start,period_end,reinvestment_usd_bn,rmp_usd_bn
+2025-12-12,2026-01-14,14.4,40
+2026-01-15,2026-02-12,15.4,40
+2026-02-13,2026-03-12,13.4,40
+2026-03-13,2026-04-13,13.8,40
+2026-04-14,2026-05-13,15.5,25
+2026-05-14,2026-06-11,16.3,10
+2026-06-12,2026-07-13,16.5,10
+2026-07-14,2026-08-13,17.6,10
+2026-08-14,2026-09-14,17.0,0
+2026-09-15,2026-10-14,15.6,0
+2026-10-15,2026-11-13,14.6,0
+2026-11-16,2026-12-11,14.0,0

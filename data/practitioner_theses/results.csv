@@ -1,0 +1,142 @@
+id,thesis,measure,grade,unit,date_a,value_a,date_b,value_b,value,n,n_of,note
+PT1a.days_in_band_since_2024.n,PT1a,observed days since 2024-01-01 inside 160.00 to 162.00,MEASURED,days,,,,,32,32,728,
+PT1a.round.2022-09-22.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2022-09-21,144.14,,,144.14,1,,round of 1 operation days
+PT1a.round.2022-10-21.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2022-10-20,149.82,,,149.82,2,,round of 2 operation days
+PT1a.round.2024-04-29.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2024-04-26,157.62,,,157.62,2,,round of 2 operation days
+PT1a.round.2024-07-11.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2024-07-10,161.73,,,161.73,2,,round of 2 operation days
+PT1a.round.2026-04-30.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2026-04-29,160.23,,,160.23,3,,round of 3 operation days
+PT1a.round.2026-07-30.prev_h10,PT1a,last observed H.10 rate before first operation day,MEASURED,JPY per USD,2026-07-29,163.86,,,163.86,3,,round of 3 operation days
+PT1a.rounds.n,PT1a,operation rounds in the file,MEASURED,count,,,,,6,6,6,
+PT1a.rounds_since_2024.inside_band,PT1a,rounds since 2024 preceded by a rate inside 160.00 to 162.00,MEASURED,count,,,,,2,2,4,
+PT1a.rounds_since_2024.n,PT1a,operation rounds since 2024-01-01,MEASURED,count,,,,,4,4,6,
+PT1a.run_ge160.longest_2026.n_days,PT1a,longest 2026 run of observed days at or above 160.00,MEASURED,days,2026-06-05,,2026-07-29,,37,37,,
+PT1a.run_ge160.longest_2026.n_ops,PT1a,operation days inside that run,MEASURED,days,,,,,0,0,,
+PT1b.lf_am_contracts.2026-06-16,PT1b,Leveraged Funds plus Asset Managers net contracts,MEASURED,contracts,2026-06-16,,,,-178423,,,
+PT1b.lf_am_contracts.2026-09-01,PT1b,Leveraged Funds plus Asset Managers net contracts,MEASURED,contracts,2026-09-01,,,,-126709,,,
+PT1b.lf_am_contracts.2026-12-01,PT1b,Leveraged Funds plus Asset Managers net contracts,MEASURED,contracts,2026-12-01,,,,27535,,,
+PT1b.lf_am_usd_bn.2026-06-16,PT1b,Leveraged Funds plus Asset Managers net,MEASURED,USD bn,2026-06-16,-178423,2026-06-16,160.39,-13.91,,,contracts at last H.10 rate on or before report date
+PT1b.lf_am_usd_bn.2026-09-01,PT1b,Leveraged Funds plus Asset Managers net,MEASURED,USD bn,2026-09-01,-126709,2026-09-01,160.03,-9.90,,,contracts at last H.10 rate on or before report date
+PT1b.lf_am_usd_bn.2026-12-01,PT1b,Leveraged Funds plus Asset Managers net,MEASURED,USD bn,2026-12-01,27535,2026-11-27,159.52,2.16,,,contracts at last H.10 rate on or before report date
+PT1b.rate.2026-06-16,PT1b,H.10 rate used,MEASURED,JPY per USD,2026-06-16,,,,160.39,,,
+PT1b.rate.2026-09-01,PT1b,H.10 rate used,MEASURED,JPY per USD,2026-09-01,,,,160.03,,,
+PT1b.rate.2026-12-01,PT1b,H.10 rate used,MEASURED,JPY per USD,2026-11-27,,,,159.52,,,
+PT1b.weeks_in_band_12.5_17.5.n,PT1b,weeks with LF+AM between -12.5 and -17.5 USD bn,MEASURED,weeks,,,,,17,17,153,
+PT1d.am_contracts.2025-12-02,PT1d,Asset Managers net contracts,MEASURED,contracts,2025-12-02,,,,71976,,,
+PT1d.am_contracts.2026-09-01,PT1d,Asset Managers net contracts,MEASURED,contracts,2026-09-01,,,,-24521,,,
+PT1d.am_contracts.2026-12-01,PT1d,Asset Managers net contracts,MEASURED,contracts,2026-12-01,,,,53047,,,
+PT1d.am_contracts_chg.2025-12-02_2026-12-01,PT1d,am change in contracts,MEASURED,contracts,2025-12-02,71976,2026-12-01,53047,-18929,,,
+PT1d.am_contracts_chg.2026-09-01_2026-12-01,PT1d,am change in contracts,MEASURED,contracts,2026-09-01,-24521,2026-12-01,53047,77568,,,
+PT1d.am_usd_bn.2025-12-02,PT1d,Asset Managers net,MEASURED,USD bn,2025-12-02,71976,2025-12-02,155.92,5.77,,,contracts at last H.10 rate on or before report date
+PT1d.am_usd_bn.2026-09-01,PT1d,Asset Managers net,MEASURED,USD bn,2026-09-01,-24521,2026-09-01,160.03,-1.92,,,contracts at last H.10 rate on or before report date
+PT1d.am_usd_bn.2026-12-01,PT1d,Asset Managers net,MEASURED,USD bn,2026-12-01,53047,2026-11-27,159.52,4.16,,,contracts at last H.10 rate on or before report date
+PT1d.am_usd_chg.2025-12-02_2026-12-01,PT1d,am change; each end at its own rate,MEASURED,USD bn,2025-12-02,5.77,2026-12-01,4.16,-1.61,,,
+PT1d.am_usd_chg.2026-09-01_2026-12-01,PT1d,am change; each end at its own rate,MEASURED,USD bn,2026-09-01,-1.92,2026-12-01,4.16,6.07,,,
+PT1d.dealer_contracts.2025-12-02,PT1d,CFTC dealer class net contracts,MEASURED,contracts,2025-12-02,,,,-91516,,,
+PT1d.dealer_contracts.2026-09-01,PT1d,CFTC dealer class net contracts,MEASURED,contracts,2026-09-01,,,,79321,,,
+PT1d.dealer_contracts.2026-12-01,PT1d,CFTC dealer class net contracts,MEASURED,contracts,2026-12-01,,,,-74205,,,
+PT1d.dealer_contracts_chg.2025-12-02_2026-12-01,PT1d,dealer change in contracts,MEASURED,contracts,2025-12-02,-91516,2026-12-01,-74205,17311,,,
+PT1d.dealer_contracts_chg.2026-09-01_2026-12-01,PT1d,dealer change in contracts,MEASURED,contracts,2026-09-01,79321,2026-12-01,-74205,-153526,,,
+PT1d.dealer_usd_bn.2025-12-02,PT1d,CFTC dealer class net,MEASURED,USD bn,2025-12-02,-91516,2025-12-02,155.92,-7.34,,,contracts at last H.10 rate on or before report date
+PT1d.dealer_usd_bn.2026-09-01,PT1d,CFTC dealer class net,MEASURED,USD bn,2026-09-01,79321,2026-09-01,160.03,6.20,,,contracts at last H.10 rate on or before report date
+PT1d.dealer_usd_bn.2026-12-01,PT1d,CFTC dealer class net,MEASURED,USD bn,2026-12-01,-74205,2026-11-27,159.52,-5.81,,,contracts at last H.10 rate on or before report date
+PT1d.dealer_usd_chg.2025-12-02_2026-12-01,PT1d,dealer change; each end at its own rate,MEASURED,USD bn,2025-12-02,-7.34,2026-12-01,-5.81,1.52,,,
+PT1d.dealer_usd_chg.2026-09-01_2026-12-01,PT1d,dealer change; each end at its own rate,MEASURED,USD bn,2026-09-01,6.20,2026-12-01,-5.81,-12.01,,,
+PT1d.lf_contracts.2025-12-02,PT1d,Leveraged Funds net contracts,MEASURED,contracts,2025-12-02,,,,-61475,,,
+PT1d.lf_contracts.2026-09-01,PT1d,Leveraged Funds net contracts,MEASURED,contracts,2026-09-01,,,,-102188,,,
+PT1d.lf_contracts.2026-12-01,PT1d,Leveraged Funds net contracts,MEASURED,contracts,2026-12-01,,,,-25512,,,
+PT1d.lf_contracts_chg.2025-12-02_2026-12-01,PT1d,lf change in contracts,MEASURED,contracts,2025-12-02,-61475,2026-12-01,-25512,35963,,,
+PT1d.lf_contracts_chg.2026-09-01_2026-12-01,PT1d,lf change in contracts,MEASURED,contracts,2026-09-01,-102188,2026-12-01,-25512,76676,,,
+PT1d.lf_usd_bn.2025-12-02,PT1d,Leveraged Funds net,MEASURED,USD bn,2025-12-02,-61475,2025-12-02,155.92,-4.93,,,contracts at last H.10 rate on or before report date
+PT1d.lf_usd_bn.2026-09-01,PT1d,Leveraged Funds net,MEASURED,USD bn,2026-09-01,-102188,2026-09-01,160.03,-7.98,,,contracts at last H.10 rate on or before report date
+PT1d.lf_usd_bn.2026-12-01,PT1d,Leveraged Funds net,MEASURED,USD bn,2026-12-01,-25512,2026-11-27,159.52,-2.00,,,contracts at last H.10 rate on or before report date
+PT1d.lf_usd_chg.2025-12-02_2026-12-01,PT1d,lf change; each end at its own rate,MEASURED,USD bn,2025-12-02,-4.93,2026-12-01,-2.00,2.93,,,
+PT1d.lf_usd_chg.2026-09-01_2026-12-01,PT1d,lf change; each end at its own rate,MEASURED,USD bn,2026-09-01,-7.98,2026-12-01,-2.00,5.98,,,
+PT1d.rate.2025-12-02,PT1d,H.10 rate used,MEASURED,JPY per USD,2025-12-02,,,,155.92,,,
+PT3.fy_ge_106.n,PT3,fiscal years at or above 106 percent,MEASURED,years,,,,,3,3,64,
+PT3.fy_in_106_108.n,PT3,fiscal years between 106 and 108 percent,MEASURED,years,,,,,0,0,64,
+PT3.mixed_FY2026.ratio_pct,PT3,mixed bases; never scored,MEASURED,percent,,,,,105.13,,,OMB Table 8.1 FY2026 estimate of mandatory outlays 4628.7 plus MTS net interest 1051.754 over MTS receipts 5403.327
+PT3.mts_net_interest_fytd_bn,PT3,Treasury net interest FYTD to 2026-09-30,MEASURED,USD bn,,,,,1051.8,,,
+PT3.mts_receipts_fytd_bn,PT3,Treasury total receipts FYTD to 2026-09-30,MEASURED,USD bn,,,,,5403.3,,,
+PT3.ratio_pct.FY2009,PT3,mandatory plus net interest over receipts,MEASURED,percent,FY2009,2280.1,FY2009,2104989,108.32,,,
+PT3.ratio_pct.FY2020,PT3,mandatory plus net interest over receipts,MEASURED,percent,FY2020,4888.9,FY2020,3421164,142.90,,,
+PT3.ratio_pct.FY2021,PT3,mandatory plus net interest over receipts,MEASURED,percent,FY2021,5184.3,FY2021,4047111,128.10,,,
+PT3.ratio_pct.FY2024,PT3,mandatory plus net interest over receipts,MEASURED,percent,FY2024,4925.1,FY2024,4919884,100.11,,,
+PT3.ratio_pct.FY2025,PT3,mandatory plus net interest over receipts,MEASURED,percent,FY2025,5136.0,FY2025,5236421,98.08,,,
+PT6a.bills_chg.2025-12-10_2026-12-02,PT6a,bills change,MEASURED,USD bn,2025-12-10,,2026-12-02,,393.9,,,
+PT6a.currency_chg.2025-12-10_2026-12-02,PT6a,currency change,MEASURED,USD bn,2025-12-10,,2026-12-02,,93.2,,,
+PT6a.identity_gap.2025-12-10_2026-12-02,PT6a,reserves change minus (supplying change minus absorbing change),IDENTITY,USD bn,2025-12-10,,2026-12-02,,0.000,,,closing identity carries no evidence
+PT6a.mbs_chg.2025-12-10_2026-12-02,PT6a,mbs change,MEASURED,USD bn,2025-12-10,,2026-12-02,,-184.1,,,
+PT6a.other_absorbing_chg.2025-12-10_2026-12-02,PT6a,other absorbing (residual: total absorbing minus TGA; reverse repos; currency),MEASURED,USD bn,2025-12-10,,2026-12-02,,27.4,,,residual
+PT6a.other_supplying_chg.2025-12-10_2026-12-02,PT6a,other supplying (residual: total supplying minus securities),MEASURED,USD bn,2025-12-10,,2026-12-02,,-24.3,,,residual
+PT6a.reinvestment_planned_total,PT6a,planned reinvestment purchases; all periods,MEASURED,USD bn,,,,,184.1,,,
+PT6a.reserves_chg.avg.2025-12-10_2026-12-02,PT6a,reserves change; week averages,MEASURED,USD bn,2025-12-10,,2026-12-02,,-26.7,,,
+PT6a.reserves_chg.mean13.2025-12-10_2026-12-02,PT6a,reserves change; mean of 13 Wednesdays ending at each end,MEASURED,USD bn,2025-12-10,,2026-12-02,,24.6,,,
+PT6a.reserves_chg.mean4.2025-12-10_2026-12-02,PT6a,reserves change; mean of 4 Wednesdays ending at each end,MEASURED,USD bn,2025-12-10,,2026-12-02,,36.1,,,
+PT6a.reserves_chg.wed.2025-09-10_2025-12-10,PT6a,reserves change; Wednesday levels,MEASURED,USD bn,2025-09-10,,2025-12-10,,-177.1,,,
+PT6a.reserves_chg.wed.2025-12-10_2026-08-12,PT6a,reserves change; Wednesday levels,MEASURED,USD bn,2025-12-10,,2026-08-12,,-26.1,,,
+PT6a.reserves_chg.wed.2025-12-10_2026-12-02,PT6a,reserves change; Wednesday levels,MEASURED,USD bn,2025-12-10,,2026-12-02,,-62.5,,,
+PT6a.reserves_chg.wed.2026-08-12_2026-12-02,PT6a,reserves change; Wednesday levels,MEASURED,USD bn,2026-08-12,,2026-12-02,,-36.4,,,
+PT6a.reserves_level.2025-12-10,PT6a,reserve balances; Wednesday level,MEASURED,USD bn,2025-12-10,,,,2973.8,,,
+PT6a.reserves_level.2026-12-02,PT6a,reserve balances; Wednesday level,MEASURED,USD bn,2026-12-02,,,,2911.2,,,
+PT6a.rmp_planned_through_2026-07-13,PT6a,planned reserve management purchases through the period ending 2026-07-13,MEASURED,USD bn,,,,,205.0,,,
+PT6a.rmp_planned_total,PT6a,planned reserve management purchases; all periods,MEASURED,USD bn,,,,,215.0,12,,
+PT6a.rrp_chg.2025-12-10_2026-12-02,PT6a,rrp change,MEASURED,USD bn,2025-12-10,,2026-12-02,,2.6,,,
+PT6a.s4_max_dev,PT6a,largest gap between accepted par and plan over checked periods,MEASURED,USD bn,,,,,0.08,,,periods ended by the fetch date only
+PT6a.sd_weekly_chg_52,PT6a,sample sd of the last 52 weekly changes,MEASURED,USD bn,2025-12-03,,2026-12-02,,80.4,52,,
+PT6a.securities_chg.2025-12-10_2026-12-02,PT6a,securities change,MEASURED,USD bn,2025-12-10,,2026-12-02,,223.8,,,
+PT6a.tga_chg.2025-12-10_2026-12-02,PT6a,tga change,MEASURED,USD bn,2025-12-10,,2026-12-02,,138.8,,,
+PT6a.treasuries_chg.2025-12-10_2026-12-02,PT6a,treasuries change,MEASURED,USD bn,2025-12-10,,2026-12-02,,407.9,,,
+PT6a.wednesdays.n,PT6a,Wednesdays in window A,MEASURED,count,,,,,52,52,,51 weekly steps
+PT6b.tbills_cad_bn.2025-12-10,PT6b,Bank of Canada Treasury bills,MEASURED,CAD bn,2025-12-10,,,,0.0,,,
+PT6b.tbills_cad_bn.2025-12-17,PT6b,Bank of Canada Treasury bills,MEASURED,CAD bn,2025-12-17,,,,1.1,,,
+PT6b.tbills_cad_bn.2026-11-25,PT6b,Bank of Canada Treasury bills,MEASURED,CAD bn,2026-11-25,,,,4.7,,,
+PT6b.total_assets_cad_bn.2025-03-05,PT6b,Bank of Canada total assets,MEASURED,CAD bn,2025-03-05,,,,245.9,,,
+PT6b.total_assets_cad_bn.2025-12-17,PT6b,Bank of Canada total assets,MEASURED,CAD bn,2025-12-17,,,,235.0,,,
+PT6b.total_assets_cad_bn.2026-11-25,PT6b,Bank of Canada total assets,MEASURED,CAD bn,2026-11-25,,,,235.9,,,
+PT6b.total_assets_cad_bn.low_since_2025-12-17,PT6b,lowest total assets since 2025-12-17,MEASURED,CAD bn,2026-04-22,,,,213.0,,,
+PT6b.total_assets_chg.2025-03-05_2026-11-25,PT6b,total assets change,MEASURED,CAD bn,2025-03-05,,2026-11-25,,-10.0,,,
+PT6b.total_assets_chg.2025-12-17_2026-11-25,PT6b,total assets change,MEASURED,CAD bn,2025-12-17,,2026-11-25,,0.8,,,
+PT6b.total_assets_chg.2026-04-22_2026-11-25,PT6b,total assets change,MEASURED,CAD bn,2026-04-22,,2026-11-25,,22.9,,,
+PT7a.daily_chg.max_abs_eur_bn,PT7a,largest absolute daily change,MEASURED,EUR bn,,,,,38.1,,,
+PT7a.daily_chg.n_nonzero,PT7a,non-zero daily changes,MEASURED,count,,,,,237,237,336,
+PT7a.daily_chg.sd_eur_bn,PT7a,sample sd of the non-zero daily changes,MEASURED,EUR bn,,,,,12.7,237,,
+PT7a.exliq_chg_eur_bn.2026-09-30_2026-12-01,PT7a,change,MEASURED,EUR bn,2026-09-30,,2026-12-01,,-76.6,,,
+PT7a.exliq_eur_m.2026-09-30,PT7a,euro-area excess liquidity,MEASURED,EUR million,2026-09-30,,,,2109152,,,
+PT7a.exliq_eur_m.2026-12-01,PT7a,euro-area excess liquidity,MEASURED,EUR million,2026-12-01,,,,2032537,,,
+PT7a.exliq_eur_m.2026-12-03,PT7a,euro-area excess liquidity,MEASURED,EUR million,2026-12-03,,,,2030588,,,
+PT7a.pairs_120d.n,PT7a,pairs of dates 120 calendar days apart,MEASURED,pairs,,,,,217,217,,
+PT7a.pairs_120d.n_fell,PT7a,pairs where the later value is lower,MEASURED,pairs,,,,,217,217,217,
+PT7a.status_R.n,PT7a,observations with status R,MEASURED,count,,,,,44,44,337,
+PT9.basis.2024Q4.EURUSD,PT9,start median; end median of the first and last 5 values,MEASURED,bp,2024-10-15,-5.38,2024-12-30,0.25,0,49,,NOT WIDENED
+PT9.basis.2024Q4.GBPUSD,PT9,start median; end median of the first and last 5 values,MEASURED,bp,2024-10-18,-0.38,2024-12-20,-0.06,0,32,,NOT WIDENED
+PT9.basis.2024Q4.JPYUSD,PT9,start median; end median of the first and last 5 values,MEASURED,bp,2024-10-15,-42.63,2024-12-25,-45.13,1,43,,WIDENED
+PT9.basis.2024Q4.pairs_widened,PT9,pairs widened in 2024Q4,MEASURED,pairs,,,,,1,,3,
+PT9.broad_last_obs,PT9,broad dollar index; last observed day of the window,MEASURED,index,2026-11-27,,,,123.9881,,,
+PT9.broad_qe.2026-09-30,PT9,broad dollar index; last observed day of 2026Q3,MEASURED,index,2026-09-30,,,,120.9693,,,
+PT9.q4_2026.to_last_obs.ratio_pct,PT9,2026Q4 rise to the last observed day,MEASURED,percent,2026-11-27,,,,2.50,,,indicative only
+PT9.quarters.n,PT9,quarterly changes of the broad index,MEASURED,count,,,,,82,82,,
+PT9.tic_fell_all.n,PT9,quarters with holdings down; all,MEASURED,quarters,,,,,19,19,82,
+PT9.tic_fell_in_nontrigger.n,PT9,other quarters with holdings down,MEASURED,quarters,,,,,16,16,73,
+PT9.tic_fell_in_nontrigger_old2006Q2.n,PT9,same with 2006Q2 on the old series (2006Q3 left on the new),MEASURED,quarters,,,,,15,15,73,
+PT9.tic_fell_in_nontrigger_old2006Q2_Q3.n,PT9,same with 2006Q2 and 2006Q3 both on the old June,MEASURED,quarters,,,,,16,16,73,2006Q3 flips the other way so the count returns to the base
+PT9.tic_fell_in_nontrigger_old2007_2011.n,PT9,same with the June quarters 2007 to 2011 and the following September quarters on the old June,MEASURED,quarters,,,,,16,16,73,no flip against the base
+PT9.tic_fell_in_trigger.n,PT9,trigger quarters with holdings down,MEASURED,quarters,,,,,3,3,9,
+PT9.trigger.2008Q3.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2008-09-30,,,,6.47,,,
+PT9.trigger.2008Q3.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2008Q3,,,,215.0,,,
+PT9.trigger.2008Q4.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2008-12-31,,,,6.79,,,
+PT9.trigger.2008Q4.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2008Q4,,,,274.8,,,
+PT9.trigger.2011Q3.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2011-09-30,,,,6.38,,,
+PT9.trigger.2011Q3.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2011Q3,,,,221.5,,,
+PT9.trigger.2015Q1.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2015-03-31,,,,5.04,,,
+PT9.trigger.2015Q1.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2015Q1,,,,14.6,,,
+PT9.trigger.2016Q4.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2016-12-31,,,,5.40,,,
+PT9.trigger.2016Q4.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2016Q4,,,,-153.1,,,
+PT9.trigger.2018Q2.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2018-06-30,,,,5.38,,,
+PT9.trigger.2018Q2.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2018Q2,,,,1.6,,,
+PT9.trigger.2020Q1.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2020-03-31,,,,6.86,,,
+PT9.trigger.2020Q1.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2020Q1,,,,105.3,,,
+PT9.trigger.2022Q3.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2022-09-30,,,,5.41,,,
+PT9.trigger.2022Q3.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2022Q3,,,,-165.4,,,
+PT9.trigger.2024Q4.rise_pct,PT9,broad dollar index rise over the quarter,MEASURED,percent,2024-12-31,,,,6.59,,,
+PT9.trigger.2024Q4.tic_chg,PT9,Major Foreign Holders grand total change,MEASURED,USD bn,2024Q4,,,,-145.5,,,
+PT9.trigger_end.n,PT9,quarters with a rise above 5 percent,MEASURED,quarters,,,,,9,9,82,2008Q3 2008Q4 2011Q3 2015Q1 2016Q4 2018Q2 2020Q1 2022Q3 2024Q4
