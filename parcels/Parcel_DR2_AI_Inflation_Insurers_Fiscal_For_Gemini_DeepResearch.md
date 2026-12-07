@@ -42,7 +42,8 @@ NOT COVERED: cyclicality (handled in-house). Defence spending series (DR1, PT4).
 
 HANDOFF
 1. gemini.google.com, Deep Research mode, after the TIMING condition above is met.
-2. Paste everything below the line. Use "continue" if it truncates.
+2. Paste everything below the line, as text only. Do NOT attach any file (no dossier, no parcel file): the DR1 return cited our own
+   dossier as a source because it was attached, which undid the no-own-figures rule (_research/2026-12-07-DR1-Return-Audit.md). Use "continue" if it truncates.
 3. Save the return verbatim to _research/ (date-stamped). Known landing issue: returns copied through the Dropbox share have lost every "$" figure, so the prompt asks for "USD" written out.
 4. The supervisor resolves every URL and re-derives every number before a single row is used; audit under C-055.
 
