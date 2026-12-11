@@ -1,4 +1,4 @@
-# source: Ministry of Finance Japan, "International Transactions in Securities" (designated reporters, monthly; monthb1-b4.csv), https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/, PDL1.0, retrieved 2026-10-19, 2026-11-10. Processed by the Third Derivative project (re-laid out and summed; values unchanged).
+# source: Ministry of Finance Japan, "International Transactions in Securities" (designated reporters, monthly; monthb1-b4.csv), https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/, PDL1.0, retrieved 2026-10-19, 2026-11-10, 2026-12-11. Processed by the Third Derivative project (re-laid out and summed; values unchanged).
 utc_time,host,path,status,bytes,sha256
 2026-10-19T13:24:11.726Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb3.csv,200,113821,5c70e53f3c95d5c7cdb5041195d386cec46e67860cd142e6f3f825bb72d26cc1
 2026-10-19T13:24:13.781Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb1.csv,200,116077,f9d96ca4553ff7dbe211fbc2d2667276dc25e027cc8f54906ca8290602d28584
@@ -20,3 +20,7 @@ utc_time,host,path,status,bytes,sha256
 2026-11-10T05:26:23.478Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb1.csv,200,116408,75f39d8545b8af53a8d304e5ae6fde280df24d25e3dc3650dc3baf142ca51216
 2026-11-10T05:26:25.956Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb2.csv,200,96501,42b996f4d8f858d7d54d6d56c5ffd4738961fc3ae605b90355bc265e4bb5e77a
 2026-11-10T05:26:29.380Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb4.csv,200,84845,d8a84b7bbd08bdd1b6ab69fcd3c36e7a2b596ac18428cfe7bd14dc3d5f0cb2a2
+2026-12-11T19:38:55.815Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb3.csv,200,114433,9bcad058b4bdcb36e521da176704285589fe2e08da248fe96914874b74d1ebf0
+2026-12-11T19:38:57.870Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb1.csv,200,116726,2f996178fe584e702b71b8d5b13b83d129bfdb0606a81ad30fd2b3ebc9dc2f70
+2026-12-11T19:38:59.922Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb2.csv,200,96848,a0290596f21790095499ddc5cbd594cad411577180b8a756271aebea19aec50e
+2026-12-11T19:39:01.973Z,www.mof.go.jp,/policy/international_policy/reference/itn_transactions_in_securities/monthb4.csv,200,85065,cb2d00eec782be694ba469716126f77238217c91db4f7e40e89bf882c11a8820

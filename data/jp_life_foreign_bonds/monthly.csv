@@ -1,4 +1,4 @@
-# source: Ministry of Finance Japan, "International Transactions in Securities" (designated reporters, monthly; monthb1-b4.csv), https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/, PDL1.0, retrieved 2026-10-19, 2026-11-10. Processed by the Third Derivative project (re-laid out and summed; values unchanged).
+# source: Ministry of Finance Japan, "International Transactions in Securities" (designated reporters, monthly; monthb1-b4.csv), https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/, PDL1.0, retrieved 2026-10-19, 2026-11-10, 2026-12-11. Processed by the Third Derivative project (re-laid out and summed; values unchanged).
 month,instrument,sector,acquisition_100m_yen,disposal_100m_yen,net_100m_yen,basis
 2005-01,ltd,designated_reporters_total,89060,83172,5888,old_to_2013
 2005-01,ltd,banks_banking,39989,39692,297,old_to_2013
@@ -6288,3 +6288,27 @@ month,instrument,sector,acquisition_100m_yen,disposal_100m_yen,net_100m_yen,basi
 2026-10,all,life,22688,21517,1170,new_from_2014
 2026-10,all,nonlife,3,13,-9,new_from_2014
 2026-10,all,inv_trust,66032,55196,10837,new_from_2014
+2026-11,ltd,designated_reporters_total,343821,348412,-4591,new_from_2014
+2026-11,ltd,banks_banking,39779,43881,-4102,new_from_2014
+2026-11,ltd,trust_accounts,67331,65114,2218,new_from_2014
+2026-11,ltd,life,6986,8314,-1328,new_from_2014
+2026-11,ltd,nonlife,0,9,-9,new_from_2014
+2026-11,ltd,inv_trust,11317,12808,-1491,new_from_2014
+2026-11,equity_funds,designated_reporters_total,133509,132476,1033,new_from_2014
+2026-11,equity_funds,banks_banking,5578,8082,-2505,new_from_2014
+2026-11,equity_funds,trust_accounts,38359,42079,-3720,new_from_2014
+2026-11,equity_funds,life,6713,7637,-924,new_from_2014
+2026-11,equity_funds,nonlife,3,0,3,new_from_2014
+2026-11,equity_funds,inv_trust,52996,41671,11325,new_from_2014
+2026-11,std,designated_reporters_total,38065,35826,2239,new_from_2014
+2026-11,std,banks_banking,3300,2902,399,new_from_2014
+2026-11,std,trust_accounts,2263,2445,-182,new_from_2014
+2026-11,std,life,9450,8901,550,new_from_2014
+2026-11,std,nonlife,0,0,0,new_from_2014
+2026-11,std,inv_trust,2435,1832,603,new_from_2014
+2026-11,all,designated_reporters_total,515395,516714,-1319,new_from_2014
+2026-11,all,banks_banking,48658,54866,-6208,new_from_2014
+2026-11,all,trust_accounts,107954,109638,-1684,new_from_2014
+2026-11,all,life,23149,24851,-1703,new_from_2014
+2026-11,all,nonlife,3,10,-7,new_from_2014
+2026-11,all,inv_trust,66749,56312,10437,new_from_2014
