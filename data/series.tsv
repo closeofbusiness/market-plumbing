@@ -638,3 +638,13 @@ pulled_at	series_key	as_of	value	unit	source	note
 2026-12-11T07:15Z	bgcr_pct	2026-12-09	3.89	%	NY Fed Markets API rates/secured/bgcr percentRate	daily reference rate
 2026-12-11T07:15Z	fed_on_rrp_bn	2026-12-10	2.6	$bn	NY Fed Markets API rp/results (ON RRP fixed-rate overnight operations, Treasury accepted, summed by date)	daily; replaces FRED RRPONTSYD
 2026-12-11T07:15Z	fed_soma_tbills_bn	2026-12-09	594.7	$bn	NY Fed Markets API soma/summary bills	weekly, Wednesday; replaces FRED WSHOBL
+2026-12-11T07:19Z	microsoft_cash_equivalents_bn	2026-09-30	20.3	$bn	SEC XBRL companyfacts CIK789019 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	alphabet_cash_equivalents_bn	2026-09-30	56.3	$bn	SEC XBRL companyfacts CIK1652044 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	alphabet_marketable_securities_current_bn	2026-09-30	208.8	$bn	SEC XBRL companyfacts CIK1652044 MarketableSecuritiesCurrent	10-Q
+2026-12-11T07:19Z	amazon_cash_equivalents_bn	2026-09-30	55.8	$bn	SEC XBRL companyfacts CIK1018724 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	amazon_marketable_securities_current_bn	2026-09-30	58.4	$bn	SEC XBRL companyfacts CIK1018724 MarketableSecuritiesCurrent	10-Q
+2026-12-11T07:19Z	meta_cash_equivalents_bn	2026-09-30	11.2	$bn	SEC XBRL companyfacts CIK1326801 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	meta_marketable_securities_current_bn	2026-09-30	71.2	$bn	SEC XBRL companyfacts CIK1326801 MarketableSecuritiesCurrent	10-Q
+2026-12-11T07:19Z	oracle_cash_equivalents_bn	2026-08-31	36.4	$bn	SEC XBRL companyfacts CIK1341439 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	nvidia_cash_equivalents_bn	2026-10-25	29.1	$bn	SEC XBRL companyfacts CIK1045810 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-11T07:19Z	nvidia_marketable_securities_current_bn	2025-10-26	49.1	$bn	SEC XBRL companyfacts CIK1045810 MarketableSecuritiesCurrent	10-Q
