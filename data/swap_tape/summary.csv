@@ -1,17 +1,17 @@
-# source: DTCC Public Price Dissemination, CFTC cumulative rates reports (pddata.dtcc.com); statistics only, no DTCC record is reproduced; non-commercial research (THE_ASK.md E-024); DTCC files retrieved 2026-10-14 to 2026-12-06; recomputed from the ledger files at every build
+# source: DTCC Public Price Dissemination, CFTC cumulative rates reports (pddata.dtcc.com); statistics only, no DTCC record is reproduced; non-commercial research (THE_ASK.md E-024); DTCC files retrieved 2026-10-14 to 2026-12-11; recomputed from the ledger files at every build
 key,value,n
-ledger_dates,558,558
-cmt_dates_in_ledger,230,230
-share_cmt_dates_headline_10y_n_ge_10,0.9826,230
-share_30y_quoted_spread_negative,1.0000,225
-dod_sd_quoted_bp_2y,1.308,161
-ols_slope_dspread_on_dcmt_2y,-0.0536,161
-dod_sd_quoted_bp_5y,0.991,219
-ols_slope_dspread_on_dcmt_5y,-0.0697,219
-dod_sd_quoted_bp_10y,1.097,221
-ols_slope_dspread_on_dcmt_10y,-0.0914,221
-dod_sd_quoted_bp_10y_cmt_move_le_2bp,0.916,92
-share_dod_abs_change_10y_lt_10bp,1.0000,221
+ledger_dates,563,563
+cmt_dates_in_ledger,235,235
+share_cmt_dates_headline_10y_n_ge_10,0.9830,235
+share_30y_quoted_spread_negative,1.0000,230
+dod_sd_quoted_bp_2y,1.301,164
+ols_slope_dspread_on_dcmt_2y,-0.0548,164
+dod_sd_quoted_bp_5y,0.984,224
+ols_slope_dspread_on_dcmt_5y,-0.0677,224
+dod_sd_quoted_bp_10y,1.105,226
+ols_slope_dspread_on_dcmt_10y,-0.0936,226
+dod_sd_quoted_bp_10y_cmt_move_le_2bp,0.912,95
+share_dod_abs_change_10y_lt_10bp,1.0000,226
 dod_outliers_10y_ge_10bp,,0
-dod_sd_quoted_bp_30y,1.296,219
-ols_slope_dspread_on_dcmt_30y,-0.1489,219
+dod_sd_quoted_bp_30y,1.289,224
+ols_slope_dspread_on_dcmt_30y,-0.1479,224
