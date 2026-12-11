@@ -1,3 +1,4 @@
-# source: request log of bin/z1_corporate_bond_holders.py fetch against www.federalreserve.gov, retrieved 2026-10-27; one row per request
+# source: request log of bin/z1_corporate_bond_holders.py fetch against www.federalreserve.gov, retrieved 2026-10-27, 2026-12-11; one row per request
 utc_time,host,path,status,bytes,sha256,last_modified
 2026-10-27T05:44:03Z,www.federalreserve.gov,/releases/z1/20260911/z1_csv_files.zip,200,8336582,b63af9755437df0fb88b7cf346f8f9eaeb22bf1aa2b5df1709334135c43de4b6,2026-09-11T16:00:19Z
+2026-12-11T07:13:21Z,www.federalreserve.gov,/releases/z1/20261210/z1_csv_files.zip,200,8369225,4e203bd1e3140a190fd4f27ce583b5167fc2e051a021e963c9c6ad34df5f1878,2026-12-10T17:00:22Z

@@ -1,3 +1,4 @@
-# source: Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), release 20260911, tables F3.5 and S1281; retrieved 2026-10-27 (fetch_log.csv)
+# source: Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), releases 20260911, 20261210, tables F3.5 and S1281; retrieved 2026-10-27, 2026-12-11 (fetch_log.csv)
 release,url_path,sha256,bytes,last_modified,retrieved_utc
 20260911,/releases/z1/20260911/z1_csv_files.zip,b63af9755437df0fb88b7cf346f8f9eaeb22bf1aa2b5df1709334135c43de4b6,8336582,2026-09-11T16:00:19Z,2026-10-27T05:44:03Z
+20261210,/releases/z1/20261210/z1_csv_files.zip,4e203bd1e3140a190fd4f27ce583b5167fc2e051a021e963c9c6ad34df5f1878,8369225,2026-12-10T17:00:22Z,2026-12-11T07:13:21Z

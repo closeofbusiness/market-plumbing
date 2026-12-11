@@ -21,6 +21,7 @@ The specification is `_research/2026-10-26-Z1-Corporate-Bond-Holders-Spec.md`, c
 | UTC | host | path | status | bytes | sha256 | Last-Modified |
 |---|---|---|---|---|---|---|
 | 2026-10-27T05:44:03Z | www.federalreserve.gov | /releases/z1/20260911/z1_csv_files.zip | 200 | 8336582 | b63af9755437df0fb88b7cf346f8f9eaeb22bf1aa2b5df1709334135c43de4b6 | 2026-09-11T16:00:19Z |
+| 2026-12-11T07:13:21Z | www.federalreserve.gov | /releases/z1/20261210/z1_csv_files.zip | 200 | 8369225 | 4e203bd1e3140a190fd4f27ce583b5167fc2e051a021e963c9c6ad34df5f1878 | 2026-12-10T17:00:22Z |
 
 ## Disclosure: what was seen before any build
 
@@ -48,7 +49,7 @@ Checked on every quarter from 1990:Q1 (FAIL from 2017:Q1, WARN before), within 2
 
 ## Wording of every series code
 
-From the data dictionaries of release 20260911 (the FU, FA and level code of every line; the four S1281 codes). Level codes beginning LM are market value; FL codes state no basis.
+From the data dictionaries of release 20261210 (the FU, FA and level code of every line; the four S1281 codes). Level codes beginning LM are market value; FL codes state no basis.
 
 | Series code | Line | Dictionary text |
 |---|---|---|

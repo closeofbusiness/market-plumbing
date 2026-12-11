@@ -584,3 +584,57 @@ pulled_at	series_key	as_of	value	unit	source	note
 2026-11-06T09:30Z	wfc_collateral_repledged_bn	2026-09-30	462.1	$bn	WFC 10-Q acc 0000072971-26-000327 (XBRL ...ThatHaveBeenResoldOrRepledged)	sold or repledged; XBRL fact, data.sec.gov companyfacts/frames CY2026Q3I, 6 Nov
 2026-11-08T11:19Z	bac_collateral_permitted_bn	2026-09-30	1300	$bn	BAC 10-Q acc 0000070858-26-000548 (text, Note on collateral; www.sec.gov read by the supervisor 8 Nov)	disclosed only as rounded 1.3 trillion; one significant digit (31 Dec 2025: 1.1 trillion)
 2026-11-08T11:19Z	bac_collateral_repledged_bn	2026-09-30	1200	$bn	BAC 10-Q acc 0000070858-26-000548 (text, Note on collateral; www.sec.gov read by the supervisor 8 Nov)	disclosed only as rounded 1.2 trillion (31 Dec 2025: 1.0 trillion)
+2026-12-11T07:15Z	pd_ust_repo_out_bn	2026-11-25	3169.3	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	pd_ust_reverse_in_bn	2026-12-02	2917.8	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	pd_ust_rev_sponsored_dvp_bn	2026-12-02	674.8	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	pd_ust_repo_sponsored_bn	2026-08-26	364.8	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	pd_ust_repo_triparty_gc_bn	2026-12-02	919.5	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	pd_ust_rev_uncleared_bilateral_bn	2026-12-02	1520.5	$bn	NY Fed Primary Dealer statistics API (markets.newyorkfed.org/api/pd), SBN2024 break, UST ex-TIPS	weekly Wed; gross outstanding; PDs only; venue split per 2026-08-30-D10 doc
+2026-12-11T07:15Z	bills_outstanding_total_bn	2026-11-30	7608.6	$bn	FiscalData MSPD Table 1, Marketable/Bills, total	month-end
+2026-12-11T07:15Z	mmf_total_investments_bn	2026-10-31	8473.4	$bn	OFR MMF Monitor API MMF-MMF_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_treasuries_bn	2026-10-31	3620.5	$bn	OFR MMF Monitor API MMF-MMF_T_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_treasury_repo_bn	2026-10-31	1687.7	$bn	OFR MMF Monitor API MMF-MMF_RP_T_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_repo_with_fed_bn	2026-09-30	6.1	$bn	OFR MMF Monitor API MMF-MMF_RP_wFR-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_repo_ficc_cleared_bn	2026-10-31	1081.7	$bn	OFR MMF Monitor API MMF-MMF_RP_wFICC-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_repo_other_collateral_bn	2026-10-31	159.0	$bn	OFR MMF Monitor API MMF-MMF_RP_OA_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_agency_repo_bn	2026-10-31	942.6	$bn	OFR MMF Monitor API MMF-MMF_RP_AG_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_agency_securities_bn	2026-10-31	1236.6	$bn	OFR MMF Monitor API MMF-MMF_AG_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_bank_related_assets_bn	2026-10-31	484.2	$bn	OFR MMF Monitor API MMF-MMF_BRA_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	mmf_other_assets_bn	2026-10-31	342.7	$bn	OFR MMF Monitor API MMF-MMF_OA_TOT-M	N-MFP based, month-end
+2026-12-11T07:15Z	hf_qhf_net_assets_bn	2026-06-30	5511.0	$bn	OFR Hedge Fund Monitor API FPF-ALLQHF_NAV_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_qhf_gross_assets_bn	2026-06-30	13863.0	$bn	OFR Hedge Fund Monitor API FPF-ALLQHF_GAV_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_collateral_posted_cashlike_bn	2026-06-30	3137.0	$bn	OFR Hedge Fund Monitor API FPF-COLLATERALTYPE_CASH_COLLATERAL_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_collateral_posted_securities_bn	2026-06-30	5627.0	$bn	OFR Hedge Fund Monitor API FPF-COLLATERALTYPE_SECURITIES_COLLATERAL_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_collateral_posted_other_bn	2026-06-30	404.0	$bn	OFR Hedge Fund Monitor API FPF-COLLATERALTYPE_OTHER_COLLATERAL_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_repo_borrowing_bn	2026-06-30	3382.0	$bn	OFR Hedge Fund Monitor API FPF-BORROW_REPO_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_prime_brokerage_borrowing_bn	2026-06-30	3688.0	$bn	OFR Hedge Fund Monitor API FPF-BORROW_PRIMEBROKER_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_other_secured_borrowing_bn	2026-06-30	882.0	$bn	OFR Hedge Fund Monitor API FPF-BORROW_OTHERSECURED_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_reverse_repo_exposure_bn	2026-06-30	1320.0	$bn	OFR Hedge Fund Monitor API FPF-ASSETCLASS_REPO_REVERSEREPO_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_long_treasury_exposure_bn	2026-06-30	2362.0	$bn	OFR Hedge Fund Monitor API FPF-ASSETCLASS_LTREASURY_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_short_treasury_exposure_bn	2026-06-30	1498.0	$bn	OFR Hedge Fund Monitor API FPF-ASSETCLASS_STREASURY_SUM	Form PF, qualifying hedge funds, quarter-end
+2026-12-11T07:15Z	hf_unencumbered_cash_bn	2026-06-30	685.0	$bn	OFR Hedge Fund Monitor API, sum over 9 strategies of FPF-STRATEGY_*_CASHRATIO_NAVWMEAN x FPF-STRATEGY_*_NAV_SUM	derived: Form PF Q33/Q9; NAV-weighted mean ratio x strategy NAV = strategy unencumbered cash
+2026-12-11T07:15Z	ccp_im_required_15ccp_fia_bn	2026-06-30	1063.6	$bn	FIA CCP Tracker API (PQD 6.1.1), sum over 15 CCPs of house_net+client_gross	quarter-end; derivatives CCPs only, no FICC; FIA USD conversion
+2026-12-11T07:15Z	ficc_sponsored_repo_bn	2026-12-08	1201.0	$bn	DTCC Sponsored Membership Volume CSV (cms-prod.dtcc.com/data/SponsoredVolume.csv)	daily; sponsored members borrowing cash (hedge-fund side)
+2026-12-11T07:15Z	ficc_sponsored_reverse_repo_bn	2026-12-08	1446.7	$bn	DTCC Sponsored Membership Volume CSV (cms-prod.dtcc.com/data/SponsoredVolume.csv)	daily; sponsored members lending cash (money-fund side)
+2026-12-11T07:15Z	ficc_sponsored_dvp_bn	2026-12-08	1787.7	$bn	DTCC Sponsored Membership Volume CSV (cms-prod.dtcc.com/data/SponsoredVolume.csv)	daily; DVP leg
+2026-12-11T07:15Z	ficc_sponsored_gc_bn	2026-12-08	860.1	$bn	DTCC Sponsored Membership Volume CSV (cms-prod.dtcc.com/data/SponsoredVolume.csv)	daily; GC leg
+2026-12-11T07:15Z	ficc_sponsored_total_bn	2026-12-08	2647.8	$bn	DTCC Sponsored Membership Volume CSV (cms-prod.dtcc.com/data/SponsoredVolume.csv)	daily; total sponsored activity
+2026-12-11T07:15Z	finra_margin_debit_balances_bn	2026-11	1360.7	$bn	FINRA Margin Statistics workbook (finra.org, column B); dated copy saved to data/vintages/finra/	monthly from 1997-01; source file is OVERWRITTEN each month
+2026-12-11T07:15Z	finra_free_credit_cash_bn	2026-11	214.4	$bn	FINRA Margin Statistics workbook (finra.org, column C); dated copy saved to data/vintages/finra/	monthly from 1997-01; source file is OVERWRITTEN each month
+2026-12-11T07:15Z	finra_free_credit_margin_bn	2026-11	212.7	$bn	FINRA Margin Statistics workbook (finra.org, column D); dated copy saved to data/vintages/finra/	monthly from 1997-01; source file is OVERWRITTEN each month
+2026-12-11T07:15Z	stablecoin_total_outstanding_bn	2026-12-11	281.0	$bn	DeFiLlama stablecoins.llama.fi/stablecoincharts/all	daily from 2017; USD-pegged circulating
+2026-12-11T07:15Z	uninsured_deposits_all_insts_bn	2026-09-30	8855.8	$bn	FDIC BankFind API, DEPUNINS summed over all institutions	quarter-end; Schedule RC-O estimated uninsured
+2026-12-11T07:15Z	abcp_outstanding_bn	2026-12-09	509.3	$bn	Fed Board CP release, weekly outstandings, SA, DDP package faf3b103a688c3c574d7e243d84decf4, series CP/OUTST/DTBSPCKA.WW	weekly, Wednesday; replaces FRED ABCOMP/FINCP/COMPOUT
+2026-12-11T07:15Z	financial_cp_bn	2026-12-09	605.5	$bn	Fed Board CP release, weekly outstandings, SA, DDP package faf3b103a688c3c574d7e243d84decf4, series CP/OUTST/DTBSPCKF.WW	weekly, Wednesday; replaces FRED ABCOMP/FINCP/COMPOUT
+2026-12-11T07:15Z	cp_total_bn	2026-12-09	1479.7	$bn	Fed Board CP release, weekly outstandings, SA, DDP package faf3b103a688c3c574d7e243d84decf4, series CP/OUTST/DTBSPCK.WW	weekly, Wednesday; replaces FRED ABCOMP/FINCP/COMPOUT
+2026-12-11T07:15Z	h8_ci_loans_weekly_bn	2026-11-25	3018.3	$bn	Fed Board H.8, all commercial banks, SA, weekly, DDP package 17951c643555bee48d63bb6957a4a92e, series H8/H8/B1023NCBA	weekly, Wednesday level; C&I and loans to nondepository financial institutions
+2026-12-11T07:15Z	h8_ndfi_loans_weekly_bn	2026-11-25	2131.6	$bn	Fed Board H.8, all commercial banks, SA, weekly, DDP package 17951c643555bee48d63bb6957a4a92e, series H8/H8/B1030NCBA	weekly, Wednesday level; C&I and loans to nondepository financial institutions
+2026-12-11T07:15Z	large_time_deposits_bn	2026-10-01	2617.5	$bn	Fed Board H.8, all commercial banks, NSA, monthly, DDP package b89440cb2b2390a07f094fdeeed0d3cb, series H8/H8/B1072NCBDM	monthly; replaces FRED LTDACBM027NBOG
+2026-12-11T07:15Z	sofr_pct	2026-12-09	3.91	%	NY Fed Markets API rates/secured/sofr percentRate	daily reference rate
+2026-12-11T07:15Z	sofr_p1_pct	2026-12-09	3.85	%	NY Fed Markets API rates/secured/sofr percentPercentile1	daily reference rate
+2026-12-11T07:15Z	sofr_p99_pct	2026-12-09	3.99	%	NY Fed Markets API rates/secured/sofr percentPercentile99	daily reference rate
+2026-12-11T07:15Z	sofr_volume_bn	2026-12-09	3255.0	$bn	NY Fed Markets API rates/secured/sofr volumeInBillions	daily
+2026-12-11T07:15Z	tgcr_pct	2026-12-09	3.89	%	NY Fed Markets API rates/secured/tgcr percentRate	daily reference rate
+2026-12-11T07:15Z	bgcr_pct	2026-12-09	3.89	%	NY Fed Markets API rates/secured/bgcr percentRate	daily reference rate
+2026-12-11T07:15Z	fed_on_rrp_bn	2026-12-10	2.6	$bn	NY Fed Markets API rp/results (ON RRP fixed-rate overnight operations, Treasury accepted, summed by date)	daily; replaces FRED RRPONTSYD
+2026-12-11T07:15Z	fed_soma_tbills_bn	2026-12-09	594.7	$bn	NY Fed Markets API soma/summary bills	weekly, Wednesday; replaces FRED WSHOBL

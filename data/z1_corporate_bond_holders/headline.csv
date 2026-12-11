@@ -1,4 +1,4 @@
-# source: Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), release 20260911, tables F3.5 and S1281; retrieved 2026-10-27 (fetch_log.csv)
+# source: Board of Governors of the Federal Reserve System, Financial Accounts of the United States (Z.1), releases 20260911, 20261210, tables F3.5 and S1281; retrieved 2026-10-27, 2026-12-11 (fetch_log.csv)
 release,statistic,window,basis,group,flow_usd_mn,value,unit
 20260911,ins_share_wave_pct,wave,fu,ins,741258.000,33.264,pct
 20260911,group_share_wave_pct,wave,fu,ins,741258.000,33.264,pct
@@ -21,3 +21,24 @@ release,statistic,window,basis,group,flow_usd_mn,value,unit
 20260911,rank_wave,wave,fu,banks,90297.000,5,rank
 20260911,rank_wave,wave,fu,hh_residual,-848639.000,7,rank
 20260911,rank_wave,wave,fu,private_funds,52305.000,6,rank
+20261210,ins_share_wave_pct,wave,fu,ins,746573.000,31.193,pct
+20261210,group_share_wave_pct,wave,fu,ins,746573.000,31.193,pct
+20261210,group_share_wave_pct,wave,fu,pen,25092.000,1.048,pct
+20261210,group_share_wave_pct,wave,fu,funds,1135002.000,47.423,pct
+20261210,group_share_wave_pct,wave,fu,row,932806.000,38.975,pct
+20261210,group_share_wave_pct,wave,fu,banks,90269.000,3.772,pct
+20261210,group_share_wave_pct,wave,fu,hh_residual,-583536.000,-24.381,pct
+20261210,group_share_wave_pct,wave,fu,private_funds,-17129.000,-0.716,pct
+20261210,group_share_wave_pct,wave,fu,gse_bd,14718.000,0.615,pct
+20261210,group_share_wave_pct,wave,fu,other,49569.000,2.071,pct
+20261210,group_share_wave_pct,wave,fu,hh_plus_private_funds,-600665.000,-25.097,pct
+20261210,iss_share_wave_pct,wave,fu,iss_nfc,943140.000,39.406,pct
+20261210,iss_share_wave_pct,wave,fu,iss_domfin,814470.000,34.030,pct
+20261210,iss_share_wave_pct,wave,fu,iss_row,635754.000,26.563,pct
+20261210,rank_wave,wave,fu,ins,746573.000,3,rank
+20261210,rank_wave,wave,fu,pen,25092.000,5,rank
+20261210,rank_wave,wave,fu,funds,1135002.000,1,rank
+20261210,rank_wave,wave,fu,row,932806.000,2,rank
+20261210,rank_wave,wave,fu,banks,90269.000,4,rank
+20261210,rank_wave,wave,fu,hh_residual,-583536.000,7,rank
+20261210,rank_wave,wave,fu,private_funds,-17129.000,6,rank
