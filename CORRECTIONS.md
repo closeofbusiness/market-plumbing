@@ -485,6 +485,7 @@ ranked by the wrong criterion. Raised by the principal, not by a verifier.**
 - **Killed by:** FDIC BankFind API, field `DEPUNINS`, aggregated over all 4,411 reporting institutions, pulled 22 Aug 2026 — `2026-08-22-D1-Bill-Supply-vs-Shadow-Money.md` §2.
 - **Source of the dead figure:** the omnibus Gemini return (item C1, "~$7.12trn as of 2025Q4 / early 2026"). Never promoted into a findings document; registered so it cannot be.
 - **Correct position:** **$8,138bn at 2025Q4; $8,373bn at 2026Q1.** The series troughed at ~$7.2trn in mid-2024 after the 2023 bank failures (from $8.8trn at YE2021) and has since recovered. **Always state the base date** — the 2021→2026 change is negative, the 2023→2026 change is +$1trn.
+- **Update 11 Dec 2026:** $8,855.8bn at 2026Q3, now $51.8bn above YE2021; the "2021→2026 change is negative" clause no longer holds (_research/2026-12-11-D1-D2-D3-Series-Refresh.md).
 - **Still standing at:** nothing.
 
 ## C-053 · "Registered funds hold perhaps $2–4bn of the $27bn Beignet notes; PIMCO's registered funds hold $0.7bn, so ~96% of its $18bn sits in separate accounts"

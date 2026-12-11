@@ -121,6 +121,7 @@ money.
    YE2021 → $7.2trn trough (mid-2024, post-SVB) → **$8.4trn at 2026Q1**. Measured from the June-2023
    start the window shows +$1.0trn; measured from YE2021 it shows −$0.4trn. **State the base.** The
    omnibus return's "~$7.1trn at 2025Q4" is wrong — FDIC says $8.14trn (C-052).
+   *Update 11 Dec 2026:* at 2026Q3 uninsured deposits are $8,855.8bn (FDIC, pulled 11 Dec), $51.8bn **above** YE2021 ($8,804.0bn) and +$1.53trn from June 2023; the YE2021-base figure is no longer negative (_research/2026-12-11-D1-D2-D3-Series-Refresh.md).
 
 ## 6. What v1 does not do — stated, with the size of each hole
 

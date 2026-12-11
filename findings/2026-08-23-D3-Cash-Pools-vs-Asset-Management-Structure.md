@@ -189,6 +189,7 @@ secured borrowing, the nearest thing in Form PF to derivatives margin plus hairc
 and grew +55%, roughly with gross assets. **So the doubling is the basis trade and prime-brokerage
 leverage, not overlay margin.** Long Treasury exposure $1.0trn → $2.3trn against short $0.8trn →
 $1.6trn over the same window.
+*Update 11 Dec 2026:* on the OFR 2026Q2 data (Q1 restated) the residual is $1,216bn, +95% from YE2021, against +67% for gross assets: it no longer grows "roughly with gross assets" but faster (_research/2026-12-11-D1-D2-D3-Series-Refresh.md).
 
 **For the nexus, this is the other end of D8's pipe.** MMF repo cleared at FICC rose $335bn →
 $1,298bn (Jun-23 → Dec-25, D8); hedge-fund repo borrowing rose $1.2trn → $3.2trn. Cash pools lend
