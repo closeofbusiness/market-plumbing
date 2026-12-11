@@ -1,6 +1,6 @@
 # Sources and build decisions: US-dollar international debt securities (BIS)
 
-Specification: `_research/2026-10-23-BIS-IDS-Dollar-Spec.md` (committed at 203112e, with its rulings of rounds 1 to 4). Script: `bin/bis_ids_dollar.py`. Pull dates: 2026-10-23. The second reviewer and Grok computed the five comparison rows (P1 75.56%, P2 91.78%, P3 92.63%, P4 90.69%, N1 71.85%) on real data before this build, so the comparison is not blind; the window and the 65-85% band were not changed afterwards.
+Specification: `_research/2026-10-23-BIS-IDS-Dollar-Spec.md` (committed at 203112e, with its rulings of rounds 1 to 4). Script: `bin/bis_ids_dollar.py`. Pull dates: 2026-10-23, 2026-12-11. The second reviewer and Grok computed the five comparison rows (P1 75.56%, P2 91.78%, P3 92.63%, P4 90.69%, N1 71.85%) on real data before this build, so the comparison is not blind; the window and the 65-85% band were not changed afterwards.
 
 ## Requests (all to stats.bis.org, GET, at least 2 s apart, no redirect followed)
 
