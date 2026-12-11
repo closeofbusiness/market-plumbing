@@ -5,6 +5,8 @@ Standard library plus xlrd (EIA .xls) and openpyxl (EIA STEO .xlsx), both in req
 
   python3 bin/build_crude_ledger.py             # pull every source, save the raw files, write every output, print the report
   python3 bin/build_crude_ledger.py --offline   # rebuild every output from the saved raw files (no network); byte-identical
+  (test hook: the environment variable CRUDE_TEST_ROOT=<folder> makes the script read and write <folder>/data/... instead of the repository's;
+   used only to test the gap rule on a scratch copy)
 
 SOURCES (all US government, free, no key, scripted with the neutral User-Agent below; one request at a time, 1 s apart; the script
 retries only where the server says to (429/503, honouring Retry-After), then stops, and never works around a block). The EIA API needs
@@ -18,10 +20,8 @@ a key and is NOT used; no key found in any page is used.
        flows, thousand barrels per day (kb/d):  WCRFPUS2 field production of crude oil     WCRIMUS2 imports of crude oil
          WCREXUS2 exports of crude oil    WCRNTUS2 net imports of crude oil (including SPR)    WCRRIUS2 refiner net input of crude oil
          WRPUPUS2 product supplied, total petroleum products    WTTNTUS2 net imports of crude oil and petroleum products
-  2. EIA Weekly Petroleum Status Report (WPSR) Table 1 in machine-readable form, https://ir.eia.gov/wpsr/psw01.xls ("U.S. Petroleum
-     Balance Sheet", full weekly history from 1982; EIA answers with a redirect to a time-limited signed address on the same host, which is
-     followed; no login). It is the only free key-free source of the lines the dnav workbooks do not carry (the dnav "weekly supply
-     estimates" page has no crude adjustment and no transfers line; their hist_xls files return 404):
+  2. EIA Weekly Petroleum Status Report (WPSR) Table 1 ("U.S. Petroleum Balance Sheet"). It is the only free key-free source of the lines the dnav
+     workbooks do not carry (the dnav "weekly supply estimates" page has no crude adjustment and no transfers line; their hist_xls files return 404):
          WCRAUUS2 "Unaccounted for crude oil" = Table 1 line (16) "Adjustment"           kb/d, weekly from 2001-11-09
          W_EPC0_TVP_NUS_MBBLD "Transfers to crude oil supply" = Table 1 line (4)         kb/d, weekly from 2023-11-10 ONLY
            (W_EPLLCL2A_TVP_NUS_MBBLD Alaskan NGL and condensate, W_EPLLNGPU_TVP_NUS_MBBLD natural gasoline and unfinished oils are its two parts;
@@ -31,8 +31,32 @@ a key and is NOT used; no key found in any page is used.
            renewable fuels/oxygenates + WPGNPUS2 refinery processing gain (asserted within 1 kb/d; EIA's own title for the first one says "less"
            these three, which its numbers contradict)                                                              kb/d, from 2010-06-04
          WPESCUS2 products stock change (line 27), W_EPP0_VUA_NUS_MBBLD adjustment of total petroleum excluding crude (line 28)    kb/d
-     Every series that is in both routes (13 of the 14 above, all but Cushing) is asserted IDENTICAL, date by date, between the dnav file and psw01.xls.
-     https://ir.eia.gov/wpsr/table1.csv (the latest release's Table 1: this week, last week, a year earlier) is kept for the spot check.
+     THE ROUTE CHANGED ON 9 DECEMBER 2026. EIA retired the legacy WPSR files that day ("table names and file formats have changed"):
+     https://ir.eia.gov/wpsr/psw01.xls (the full weekly history from 1982) and https://ir.eia.gov/wpsr/table1.csv now answer HTTP 403 and are no
+     longer requested. Table 1 is now https://ir.eia.gov/wpsr/psw01.2.csv (long format: Release_Date, Date, Description, Sourcekey, Frequency,
+     Value, Units, Suppression_Flag), and it holds ONLY the latest release's week (Frequency "Weekly" and "4-Week" rows). EIA answers with a redirect
+     to a time-limited signed address on the same host, which is followed (its normal delivery, as for the old file); no login. So:
+       a. FROZEN LEGACY FILES (committed, never re-downloaded, never deleted): data/crude/raw/eia_wpsr_psw01.xls, the full Table 1 history to its last
+          week (the script asserts that week is 2026-11-27, release 2 Dec 2026, and prints it), and data/crude/raw/eia_wpsr_table1.csv (the 3-column
+          latest-release table of that date, no longer used). The history of the lines only Table 1 carries (unaccounted-for, transfers, line 13 stock
+          change, line 18, line 28) can no longer be re-downloaded; this file IS that history.
+       b. VINTAGE FOLDER data/crude/raw/wpsr2/: each run fetches psw01.2.csv and saves it as psw01.2_<Release_Date>.csv (Release_Date read from the file,
+          which must hold exactly one Release_Date and one Date, a Friday). A saved vintage is never overwritten: if the same Release_Date is fetched again
+          with different bytes (EIA revised a release) the script STOPS and a person decides. Every fetch is logged in pull_log.tsv. A release that nobody
+          fetched the week it came out cannot be recovered from EIA; keep running the script weekly.
+       c. Each Table 1 series is the legacy history plus the "Weekly" value of every saved vintage (the "4-Week" rows are ignored for the series). Where a
+          week is in both the legacy file and a vintage (or in two vintages) the values must be IDENTICAL; if not, the script STOPS and prints both.
+       d. GAP RULE: if the dnav files have a week later than the last legacy week that no saved vintage covers, nothing is interpolated or filled. The
+          script prints "GAP <week_end>: Table 1 lines missing (no psw01.2 vintage saved for that release)", leaves the Table-1-only terms of that week empty
+          in the outputs (unaccounted-for, transfers, published stock change, line 18, line 28), and the balance for that week is "not computable"
+          (bal_status = table1_gap_not_computable; no residual is written and no identity is asserted for it). The dnav-only columns (stocks, flows, prices) stay.
+          A vintage week the dnav files do not have yet is not in the ledger until they do.
+     Every series that is in both routes (13 of the 14 above, all but Cushing) is asserted IDENTICAL, date by date, between the dnav file and Table 1 (legacy
+     plus vintages), over every week Table 1 covers.
+     SPOT CHECK: the ledger is compared with the newest saved vintage's own Weekly rows (stocks, flows and the Table 1 lines, whichever the ledger carries).
+     WHAT WAS LOST: the old spot check compared three weeks (latest, previous, a year earlier) from table1.csv, an independent publication of Table 1. EIA no
+     longer publishes that 3-column table under the old name and no replacement was looked for; the new check covers ONE week, and for the Table-1-only
+     lines it compares the file with itself (only the dnav-carried series are an independent test). Cushing is not in psw01.2.csv and is not checked.
   3. EIA Short-Term Energy Outlook, https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx, tab 3atab (world petroleum and other liquid fuels
      production, consumption, inventories), tab 2tab (spot prices) and tab Dates (the workbook's own "Last Historical Month" and per-month
      historical flag). STEO mixes history and forecast: months flagged historical in the file are labelled "historical", the rest "forecast".
@@ -105,7 +129,7 @@ KNOWN DATA ISSUES (reported, not corrected):
   * EIA's Europe Brent spot print of $135.51 on 2026-10-02 (from $114.82 the day before, while WTI fell) is analysed in the report, not adjusted.
   * EIA's WTI spot print of $85.23 on 2026-09-25 sits between $95.88 and $99.37; it is in the weekly average for that week, not adjusted.
   * The EIA daily spot files run to 2026-10-06, a week before the pull; the latest stock week is 2026-10-02 (released 7 Oct), so no week lacks a price.
-  * psw01.xls and table1.csv are rebuilt by EIA each Wednesday; the saved copies are the vintage. The latest week's figures can be revised in later releases.
+  * EIA publishes each WPSR on Wednesday (Wednesday release, data for the Friday before); the saved psw01.2 vintages are the record of each release. The latest week's figures can be revised in later releases; a revision of a saved week STOPS the script.
 
 TERM STRUCTURE. EIA's NYMEX futures series (RCLC1 ... RCLC4) end on 2024-04-05 and the page says so (RCLC1 and the page are kept as raw evidence). CME refused scripted
 access in the first pass (HTTP 403) and was not retried. CFTC data carry no prices. Beyond those two files, EIA's STEO landing page and the "What drives crude oil prices"
@@ -125,12 +149,12 @@ OUTPUTS
   data/crude/brent_spread_check.csv      the last 60 daily WTI and Brent prints, the spread, and the one-day changes
   data/history/crude_us_commercial_stocks_kb.csv, crude_us_spr_stocks_kb.csv, crude_us_cushing_stocks_kb.csv, crude_us_field_production_kbd.csv,
   data/history/crude_us_exports_kbd.csv, crude_us_balance_residual_kb.csv        two columns, as_of,value, the full available weekly history
-  data/crude/raw/                        every EIA file pulled, and pull_log.tsv (url, UTC time, sha256, size of each)
+  data/crude/raw/                        every EIA file pulled, wpsr2/psw01.2_<Release_Date>.csv (one per WPSR release), and pull_log.tsv (url, UTC time, sha256, size of each)
   LOCAL (git-ignored): data/vintages/crude/worldbank_CMO-Historical-Data-Monthly.xlsx, data/vintages/crude/derived/brent_worldbank_check.csv
 """
 import os, re, sys, csv, ssl, math, time, bisect, hashlib, calendar, argparse, datetime, statistics, urllib.request, urllib.error
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.environ.get("CRUDE_TEST_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST = os.path.join(ROOT, "data", "history")
 OUT = os.path.join(ROOT, "data", "crude")
 RAW = os.path.join(OUT, "raw")
@@ -144,10 +168,14 @@ ONE_WEEK = datetime.timedelta(days=7)
 
 DNAV_W = "https://www.eia.gov/dnav/pet/hist_xls/{}w.xls"
 DNAV_D = "https://www.eia.gov/dnav/pet/hist_xls/{}d.xls"
-PSW01_URL = "https://ir.eia.gov/wpsr/psw01.xls"
+PSW2_URL = "https://ir.eia.gov/wpsr/psw01.2.csv"       # replaced psw01.xls and table1.csv (HTTP 403 since 9 Dec 2026)
+LEGACY_PSW = os.path.join(RAW, "eia_wpsr_psw01.xls")  # frozen, never re-downloaded
+WPSR2 = os.path.join(RAW, "wpsr2")                    # one saved vintage per release
+LEGACY_LAST = datetime.date(2026, 11, 27)             # last week in the frozen legacy file (release 2 Dec 2026)
 # STEO November 2026 (modelling 5 Nov) WTIPUUS Oct 2026 = 102.93; RWTCd.xls mean of 22 October prints = 102.0664
-KNOWN_STEO_GAPS = {(202610, "wti"): 0.8636}
-TABLE1_URL = "https://ir.eia.gov/wpsr/table1.csv"
+# The 12 Nov pin {(202610, "wti"): 0.8636} was removed on 11 Dec 2026: the December STEO (modelling 3 Dec) now matches EIA's daily WTI file for Oct 2026
+# to $0.004, so the build's own instruction ("re-read and re-pin or remove") applies; the 0.011 test now covers every historical month.
+KNOWN_STEO_GAPS = {}
 STEO_URL = "https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx"
 FUT_PAGE_URL = "https://www.eia.gov/dnav/pet/pet_pri_fut_s1_d.htm"
 WB_PAGE = "https://www.worldbank.org/en/research/commodity-markets"
@@ -253,19 +281,46 @@ def save(path, data, url, log=True):
     print(f"  saved {os.path.relpath(path, ROOT)}  {len(data):,} bytes")
     time.sleep(1.0)
 
+def psw2_header(data):
+    """(release, date) of a psw01.2.csv; STOP unless the file has exactly one Release_Date and one Date (a Friday)."""
+    rows = list(csv.DictReader(data.decode("utf-8-sig").splitlines()))
+    assert rows and list(rows[0]) == PSW2_COLS, f"psw01.2.csv header changed: {list(rows[0]) if rows else None}"
+    rel, dt = {r["Release_Date"] for r in rows}, {r["Date"] for r in rows}
+    assert len(rel) == 1 and len(dt) == 1, f"psw01.2.csv must have exactly one Release_Date and one Date, found {sorted(rel)} and {sorted(dt)}"
+    rel, dt = Dt.fromisoformat(rel.pop()), Dt.fromisoformat(dt.pop())
+    assert dt.weekday() == 4 and 0 < (rel - dt).days <= 10, f"psw01.2.csv: Date {dt} must be a Friday shortly before Release_Date {rel}"
+    return rel, dt
+
+def save_vintage(data):
+    """Save psw01.2.csv as wpsr2/psw01.2_<Release_Date>.csv. Never overwrite a saved vintage with different bytes."""
+    rel, dt = psw2_header(data)
+    path = os.path.join(WPSR2, f"psw01.2_{rel.isoformat()}.csv")
+    if os.path.exists(path):
+        if rd(path) != data:
+            raise SystemExit(f"STOP: EIA revised release {rel} (week ending {dt}): {os.path.relpath(path, ROOT)} is saved with sha256 {hashlib.sha256(rd(path)).hexdigest()} "
+                             f"but the fetch now has {hashlib.sha256(data).hexdigest()}. Nothing overwritten; a person decides.")
+        print(f"  vintage {os.path.relpath(path, ROOT)} already saved, identical ({len(data):,} bytes); not rewritten")
+        time.sleep(1.0); return
+    save(path, data, PSW2_URL)
+
 def pull():
     print("pulling (one request at a time, 1 s apart)")
     for sid, _, _ in WEEKLY:
         u = DNAV_W.format(sid); save(os.path.join(RAW, f"eia_{sid}w.xls"), get(u, magic=XLS), u)
-    save(os.path.join(RAW, "eia_wpsr_psw01.xls"), get(PSW01_URL, magic=XLS), PSW01_URL)
-    save(os.path.join(RAW, "eia_wpsr_table1.csv"), get(TABLE1_URL, magic=b'"STUB_1"'), TABLE1_URL)
+    save_vintage(get(PSW2_URL, magic=b"Release_Date,Date,"))
     for sid in ("RWTC", "RBRTE", "RCLC1"):
         u = DNAV_D.format(sid); save(os.path.join(RAW, f"eia_{sid}d.xls"), get(u, magic=XLS), u)
     save(os.path.join(RAW, "eia_STEO_m.xlsx"), get(STEO_URL, magic=ZIP), STEO_URL)
     save(os.path.join(RAW, "eia_futures_page.htm"), get(FUT_PAGE_URL), FUT_PAGE_URL)
     os.makedirs(RAW, exist_ok=True)
+    # the log is MERGED, not rewritten: the frozen legacy files (psw01.xls, table1.csv) and the earlier wpsr2 vintages are no longer fetched and keep their rows
+    old = []
+    if os.path.exists(LOG):
+        with open(LOG, newline="", encoding="utf-8") as f: old = [tuple(r) for r in list(csv.reader(f, delimiter="\t"))[1:]]
+    new = {r[0]: r for r in LOG_ROWS}
+    merged = [new.pop(r[0], r) for r in old] + list(new.values())
     with open(LOG, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(["path", "source_url", "pulled_at_utc", "sha256", "size_bytes"]); w.writerows(LOG_ROWS)
+        w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(["path", "source_url", "pulled_at_utc", "sha256", "size_bytes"]); w.writerows(merged)
     # local-only leg: World Bank Pink Sheet (Brent cross-check). A stop here ends this leg only.
     try:
         print("  World Bank commodity-markets page, then the monthly xlsx it links (local only)")
@@ -278,6 +333,8 @@ def pull():
 
 def rd(path):
     with open(path, "rb") as f: return f.read()
+
+PSW2_COLS = ["Release_Date", "Date", "Description", "Sourcekey", "Frequency", "Value", "Units", "Suppression_Flag"]
 
 def verify_raw():
     """Re-hash every raw file against pull_log.tsv (a mismatch means the saved snapshot was edited)."""
@@ -367,27 +424,47 @@ def parse_steo(path):
     t2 = tab("2tab", {"BREPUUS": "dollars per barrel", "WTIPUUS": "dollars per barrel"})
     return info, ym, hist, t3, t2
 
-def parse_table1(path):
-    """WPSR Table 1 as published: block 1 stocks (million barrels), block 2 the supply lines by number (kb/d)."""
-    txt = rd(path).decode("utf-8", "replace"); rows = list(csv.reader(txt.splitlines()))
-    def d(s):
-        m, dd, yy = [int(x) for x in s.split("/")]; return Dt(2000 + yy, m, dd)
-    h1 = rows[0]; assert h1[0] == "STUB_1"
-    dates1 = (d(h1[1]), d(h1[2]), d(h1[5]))
-    stocks = {}
-    for r in rows[1:]:
-        if r[0] == "STUB_1": break
-        stocks[r[0]] = tuple(float(r[i].replace(",", "")) for i in (1, 2, 5))
-    i2 = [i for i, r in enumerate(rows) if r[0] == "STUB_1" and i > 0][0]; h2 = rows[i2]
-    dates2 = (d(h2[2]), d(h2[3]), d(h2[5])); assert dates1 == dates2, (dates1, dates2)
-    lines = {}
-    for r in rows[i2 + 1:]:
-        if len(r) < 6: continue
-        m = re.match(r"\((\d+)\)", r[1].strip())
-        if m and r[0].strip() in ("Crude Oil Supply", "Products Supplied"):
-            try: lines[int(m.group(1))] = tuple(float(r[i].replace(",", "")) for i in (2, 3, 5))
-            except ValueError: pass
-    return dates1, stocks, lines
+def parse_psw2(path):
+    """One saved psw01.2.csv (long format). Returns release, date, {Sourcekey: Weekly value}, {Sourcekey: 4-Week value}, {Sourcekey: Units}."""
+    data = rd(path); rel, dt = psw2_header(data)
+    assert os.path.basename(path) == f"psw01.2_{rel.isoformat()}.csv", f"{path}: file name does not match its Release_Date {rel}"
+    wk, w4, units = {}, {}, {}
+    for r in csv.DictReader(data.decode("utf-8-sig").splitlines()):
+        tgt = {"Weekly": wk, "4-Week": w4}.get(r["Frequency"])
+        assert tgt is not None, f"{path}: unknown Frequency {r['Frequency']!r}"
+        k = r["Sourcekey"]; assert k not in tgt, f"{path}: duplicate {k} ({r['Frequency']})"
+        assert r["Suppression_Flag"] == "" and r["Value"] not in ("", "NA", "W"), f"{path}: {k} is suppressed or blank ({r['Value']!r}, flag {r['Suppression_Flag']!r})"
+        tgt[k] = float(r["Value"]); units.setdefault(k, r["Units"])
+    return rel, dt, wk, w4, units
+
+def load_vintages():
+    """Every saved psw01.2 vintage, oldest release first; each must be in pull_log.tsv with the same sha256 (verify_raw checks the bytes)."""
+    if not os.path.isdir(WPSR2): return []
+    logged = set()
+    with open(LOG, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"): logged.add(r["path"])
+    out = []
+    for fn in sorted(os.listdir(WPSR2)):
+        if not fn.endswith(".csv"): continue
+        pth = os.path.join(WPSR2, fn); assert os.path.relpath(pth, ROOT) in logged, f"{fn} is saved but not in pull_log.tsv"
+        v = parse_psw2(pth)
+        for k, unit in PSW_KEYS.items():
+            assert k in v[2], f"{fn}: no Weekly row for {k}"
+            assert v[4][k].strip().lower() == unit.lower(), f"{fn}: {k} unit {v[4][k]!r} != {unit!r}"
+        out.append(v)
+    out.sort(key=lambda v: v[0])
+    return out
+
+def merge_table1(PS_legacy, vintages):
+    """Table 1 series = frozen legacy history + the Weekly value of every saved vintage. Any week in two sources must be identical, else STOP (printed, not chosen)."""
+    PS = {k: dict(v) for k, v in PS_legacy.items()}
+    for rel, dt, wk, w4, units in vintages:
+        for k in PSW_KEYS:
+            if dt in PS[k]:
+                if PS[k][dt] != wk[k]:
+                    raise SystemExit(f"STOP: {k} for the week ending {dt} differs: already held {PS[k][dt]!r}, psw01.2 release {rel} says {wk[k]!r}. Not choosing; a person decides.")
+            else: PS[k][dt] = wk[k]
+    return PS
 
 def load_wb():
     """Local-only: {YYYYMM: (brent, wti)} from the World Bank Pink Sheet, or None if the file is absent."""
@@ -458,7 +535,7 @@ def vs_range(x, rng):
 
 
 # ------------------------------------------------------------------------------------------------ the weekly ledger
-def build_ledger(H, PS, WTI, BRENT):
+def build_ledger(H, PS, WTI, BRENT, gaps=frozenset()):
     weeks = [d for d in sorted(H["WCRSTUS1"]) if d >= LEDGER_START]
     assert weeks[0] == LEDGER_START and all((weeks[i] - weeks[i - 1]).days == 7 for i in range(1, len(weeks))), "ledger weeks are not consecutive"
     latest = {k: max(v) for k, v in H.items()}; assert len(set(latest.values())) == 1, f"series end on different weeks: {latest}"
@@ -476,34 +553,39 @@ def build_ledger(H, PS, WTI, BRENT):
         r["production_kbd"], r["imports_kbd"], r["exports_kbd"], r["net_imports_kbd"] = S("WCRFPUS2", w), S("WCRIMUS2", w), S("WCREXUS2", w), S("WCRNTUS2", w)
         r["refinery_input_kbd"], r["product_supplied_kbd"] = S("WCRRIUS2", w), S("WRPUPUS2", w)
         r["unaccounted_kbd"], r["transfers_kbd"], r["stock_change_published_kbd"] = S("WCRAUUS2", w), S("W_EPC0_TVP_NUS_MBBLD", w), S("W_EPC0_SCG_NUS_MBBLD", w)
-        for k in ("production_kbd", "net_imports_kbd", "refinery_input_kbd", "product_supplied_kbd", "stock_change_published_kbd"):
+        for k in ("production_kbd", "net_imports_kbd", "refinery_input_kbd", "product_supplied_kbd") + (() if w in gaps else ("stock_change_published_kbd",)):
             assert r[k] is not None, f"{k} missing in the week ending {w}"
-        both = r["imports_kbd"] is not None and r["exports_kbd"] is not None     # weekly imports / exports detail is missing before 2010-10 / 2007-06
-        if both: assert abs(r["net_imports_kbd"] - (r["imports_kbd"] - r["exports_kbd"])) <= 1.0, f"WCRNTUS2 != imports - exports (+-1 kb/d) in {w}"
-        netimp = r["imports_kbd"] - r["exports_kbd"] if both else r["net_imports_kbd"]
-        r["imports_basis"] = "imports_minus_exports" if both else "published_net_imports_wcrntus2"
-        r["transfers_in_identity"] = "published" if r["transfers_kbd"] is not None else "zero_line_did_not_exist"
-        tr = r["transfers_kbd"] if r["transfers_kbd"] is not None else 0.0
-        r["levels_vs_published_kb"] = r["d_crude_total_kb"] - 7.0 * r["stock_change_published_kbd"]
-        rev = abs(r["levels_vs_published_kb"]) > REV_FLAG
-        r["revision_week"] = 1 if rev else 0
-        if r["unaccounted_kbd"] is None:
-            r["bal_status"] = "unaccounted_for_not_published"       # nine weeks in 2005-2007 where EIA's file has no value for the balancing item
-        else:
-            r["bal_status"] = ("revision_week" if rev else "asserted") if w >= ASSERT_FROM else "before_2017_not_asserted"
-            rhs = 7.0 * (r["production_kbd"] + tr + netimp + r["unaccounted_kbd"] - r["refinery_input_kbd"])
-            r["bal_supply_minus_disposition_kb"] = rhs
-            r["bal_residual_published_kb"] = 7.0 * r["stock_change_published_kbd"] - rhs
-            r["bal_residual_kb"] = r["d_crude_total_kb"] - rhs
-            r["bal_without_transfers_residual_kb"] = r["d_crude_total_kb"] - 7.0 * (r["production_kbd"] + netimp + r["unaccounted_kbd"] - r["refinery_input_kbd"])
-            # total petroleum (transfers cancel between crude and products)
-            oth, adjo, pe = S("W_EPP1_YPT_NUS_MBBLD", w), S("W_EPP0_VUA_NUS_MBBLD", w), S("WPESCUS2", w)
-            r["other_production_kbd"], r["net_imports_all_kbd"], r["products_adjustment_kbd"] = oth, S("WTTNTUS2", w), adjo
-            if oth is not None and adjo is not None and pe is not None and r["net_imports_all_kbd"] is not None:
-                trhs = 7.0 * (r["production_kbd"] + oth + r["net_imports_all_kbd"] + r["unaccounted_kbd"] + adjo - r["product_supplied_kbd"])
-                r["tp_bal_residual_kb"] = r["d_petroleum_total_kb"] - trhs
-                r["tp_levels_vs_published_kb"] = r["d_petroleum_total_kb"] - 7.0 * (r["stock_change_published_kbd"] + pe)
-                r["tp_revision_week"] = 1 if abs(r["tp_levels_vs_published_kb"]) > REV_FLAG else 0
+        if w in gaps:   # GAP RULE: no psw01.2 vintage for this week: the Table-1-only terms stay empty, nothing is filled, the balance is not computable
+            assert all(r[k] is None for k in ("unaccounted_kbd", "transfers_kbd", "stock_change_published_kbd")), f"gap week {w} has Table 1 values"
+            r["imports_basis"] = "imports_minus_exports" if r["imports_kbd"] is not None and r["exports_kbd"] is not None else "published_net_imports_wcrntus2"
+            r["transfers_in_identity"] = "table1_gap"; r["bal_status"] = "table1_gap_not_computable"
+        if w not in gaps:
+            both = r["imports_kbd"] is not None and r["exports_kbd"] is not None     # weekly imports / exports detail is missing before 2010-10 / 2007-06
+            if both: assert abs(r["net_imports_kbd"] - (r["imports_kbd"] - r["exports_kbd"])) <= 1.0, f"WCRNTUS2 != imports - exports (+-1 kb/d) in {w}"
+            netimp = r["imports_kbd"] - r["exports_kbd"] if both else r["net_imports_kbd"]
+            r["imports_basis"] = "imports_minus_exports" if both else "published_net_imports_wcrntus2"
+            r["transfers_in_identity"] = "published" if r["transfers_kbd"] is not None else "zero_line_did_not_exist"
+            tr = r["transfers_kbd"] if r["transfers_kbd"] is not None else 0.0
+            r["levels_vs_published_kb"] = r["d_crude_total_kb"] - 7.0 * r["stock_change_published_kbd"]
+            rev = abs(r["levels_vs_published_kb"]) > REV_FLAG
+            r["revision_week"] = 1 if rev else 0
+            if r["unaccounted_kbd"] is None:
+                r["bal_status"] = "unaccounted_for_not_published"       # nine weeks in 2005-2007 where EIA's file has no value for the balancing item
+            else:
+                r["bal_status"] = ("revision_week" if rev else "asserted") if w >= ASSERT_FROM else "before_2017_not_asserted"
+                rhs = 7.0 * (r["production_kbd"] + tr + netimp + r["unaccounted_kbd"] - r["refinery_input_kbd"])
+                r["bal_supply_minus_disposition_kb"] = rhs
+                r["bal_residual_published_kb"] = 7.0 * r["stock_change_published_kbd"] - rhs
+                r["bal_residual_kb"] = r["d_crude_total_kb"] - rhs
+                r["bal_without_transfers_residual_kb"] = r["d_crude_total_kb"] - 7.0 * (r["production_kbd"] + netimp + r["unaccounted_kbd"] - r["refinery_input_kbd"])
+                # total petroleum (transfers cancel between crude and products)
+                oth, adjo, pe = S("W_EPP1_YPT_NUS_MBBLD", w), S("W_EPP0_VUA_NUS_MBBLD", w), S("WPESCUS2", w)
+                r["other_production_kbd"], r["net_imports_all_kbd"], r["products_adjustment_kbd"] = oth, S("WTTNTUS2", w), adjo
+                if oth is not None and adjo is not None and pe is not None and r["net_imports_all_kbd"] is not None:
+                    trhs = 7.0 * (r["production_kbd"] + oth + r["net_imports_all_kbd"] + r["unaccounted_kbd"] + adjo - r["product_supplied_kbd"])
+                    r["tp_bal_residual_kb"] = r["d_petroleum_total_kb"] - trhs
+                    r["tp_levels_vs_published_kb"] = r["d_petroleum_total_kb"] - 7.0 * (r["stock_change_published_kbd"] + pe)
+                    r["tp_revision_week"] = 1 if abs(r["tp_levels_vs_published_kb"]) > REV_FLAG else 0
         # five-year range, commercial stocks
         ly, lc = five_year(H["WCESTUS1"], comm_d, w), five_year(H["WCESTUS1"], comm_d, w, change=True)
         if ly:
@@ -538,7 +620,7 @@ def build_ledger(H, PS, WTI, BRENT):
         for a, b in (("comm", "d_comm_kb"), ("spr", "d_spr_kb"), ("cu", "comm_change_usd_mn"), ("su", "spr_change_usd_mn"),
                      ("cub", "comm_change_usd_mn_brent"), ("sub", "spr_change_usd_mn_brent")):
             cum[a] = None if cum[a] is None or r[b] is None else cum[a] + r[b]
-        cum["una"] += 7.0 * r["unaccounted_kbd"]
+        cum["una"] = None if cum["una"] is None or r["unaccounted_kbd"] is None else cum["una"] + 7.0 * r["unaccounted_kbd"]
         r["since_end2025_comm_change_kb"], r["since_end2025_spr_change_kb"] = cum["comm"], cum["spr"]
         r["since_end2025_comm_change_usd_mn"], r["since_end2025_spr_change_usd_mn"] = cum["cu"], cum["su"]
         r["since_end2025_comm_change_usd_mn_brent"], r["since_end2025_spr_change_usd_mn_brent"] = cum["cub"], cum["sub"]
@@ -572,15 +654,17 @@ def assert_identities(rows, H, PS):
     """Hard stops. Returns the statistics the report prints."""
     st = {}
     st["n_missing_ua"] = sum(1 for r in rows if r["bal_status"] == "unaccounted_for_not_published")
-    rows = [r for r in rows if r["bal_status"] != "unaccounted_for_not_published"]
+    rows = [r for r in rows if r["bal_status"] not in ("unaccounted_for_not_published", "table1_gap_not_computable")]
     # (0) two routes agree; stocks add up; line 18; transfers sign and parts
     mism = []
     for sid, _, _ in WEEKLY:
         if sid in PS:
             a, b = H[sid], PS[sid]; common = set(a) & set(b)
             bad = [d for d in common if a[d] != b[d]]
-            mism.append((sid, len(a), len(b), len(common), len(bad)))
-            assert not bad and len(a) == len(b) == len(common), f"{sid}: the dnav file and psw01.xls differ ({len(bad)} values, {len(a)} vs {len(b)} weeks)"
+            a_cov = {d for d in a if d <= max(b)}      # every week Table 1 covers must be in both; weeks only dnav has are the gap weeks (handled in build_ledger)
+            mism.append((sid, len(a_cov), len(b), len(common), len(bad)))
+            assert not bad and a_cov == set(b) & a_cov and len(a_cov) == len(b) == len(common), \
+                f"{sid}: the dnav file and Table 1 (legacy + psw01.2 vintages) differ ({len(bad)} values, {len(a_cov)} vs {len(b)} weeks, {len(common)} in common)"
     st["routes"] = mism
     ds = [d for d in PS["W_EPP1_YPT_NUS_MBBLD"] if all(d in PS[k] for k in ("W_EPL0_YPG_NUS_MBBLD", "W_EPOOXR_YPT_NUS_MBBLD", "WPGNPUS2"))]
     worst18 = max(abs(PS["W_EPP1_YPT_NUS_MBBLD"][d] - PS["W_EPL0_YPG_NUS_MBBLD"][d] - PS["W_EPOOXR_YPT_NUS_MBBLD"][d] - PS["WPGNPUS2"][d]) for d in ds)
@@ -763,18 +847,30 @@ def main():
     # ---- load everything from the saved raw files (the only path to the data, online or offline)
     H, HT = {}, {}
     for sid, unit, _ in WEEKLY: H[sid], HT[sid] = parse_hist(os.path.join(RAW, f"eia_{sid}w.xls"), sid, unit)
-    PS, PT, psw_release = parse_psw01(os.path.join(RAW, "eia_wpsr_psw01.xls"))
+    PS_LEG, PT, psw_release = parse_psw01(LEGACY_PSW)
     for k, unit in PSW_KEYS.items():
-        assert k in PS, f"psw01.xls has no {k}"; assert unit_of(PT[k]) == unit, f"{k}: header unit {unit_of(PT[k])!r} != {unit!r}"
+        assert k in PS_LEG, f"psw01.xls has no {k}"; assert unit_of(PT[k]) == unit, f"{k}: header unit {unit_of(PT[k])!r} != {unit!r}"
+    legacy_last = {max(PS_LEG[k]) for k in PSW_KEYS}
+    assert legacy_last == {LEGACY_LAST}, f"the frozen legacy psw01.xls must end on {LEGACY_LAST} in every series, found {sorted(legacy_last)}"
+    print(f"  legacy psw01.xls (frozen, not re-downloaded): last week {LEGACY_LAST} (release {psw_release})")
+    VINTS = load_vintages()
+    for rel, dt, wk, w4, units in VINTS:
+        print(f"  psw01.2 vintage: release {rel}, week ending {dt}: {len(wk)} Weekly and {len(w4)} 4-Week values")
+    PS = merge_table1(PS_LEG, VINTS)
+    vweeks = sorted({v[1] for v in VINTS})
     WTI, wti_t = parse_hist(os.path.join(RAW, "eia_RWTCd.xls"), "RWTC", "Dollars per Barrel")
     BRENT, br_t = parse_hist(os.path.join(RAW, "eia_RBRTEd.xls"), "RBRTE", "Dollars per Barrel")
     FUT1, fut_t = parse_hist(os.path.join(RAW, "eia_RCLC1d.xls"), "RCLC1", "Dollars per Barrel")
     steo = parse_steo(os.path.join(RAW, "eia_STEO_m.xlsx"))
-    t1_dates, t1_stocks, t1_lines = parse_table1(os.path.join(RAW, "eia_wpsr_table1.csv"))
     fut_html = rd(os.path.join(RAW, "eia_futures_page.htm")).decode("utf-8", "replace")
     fut_title = re.search(r"<title>(.*?)</title>", fut_html, re.S).group(1).strip()
 
-    rows, anchor = build_ledger(H, PS, WTI, BRENT)
+    dn_weeks = sorted(H["WCRSTUS1"])
+    gaps = frozenset(w for w in dn_weeks if w > LEGACY_LAST and w not in vweeks)
+    for w in sorted(gaps): print(f"GAP {w}: Table 1 lines missing (no psw01.2 vintage saved for that release)")
+    for w in vweeks:
+        if w > dn_weeks[-1]: print(f"  note: psw01.2 vintage week {w} is later than the last dnav week {dn_weeks[-1]}; not in the ledger until the dnav files have it")
+    rows, anchor = build_ledger(H, PS, WTI, BRENT, gaps)
     by = {Dt.fromisoformat(r["week_end"]): r for r in rows}; weeks = sorted(by)
     st = assert_identities(rows, H, PS)
     world, wchk = build_world(steo, BRENT, WTI)
@@ -815,7 +911,7 @@ def main():
     e23, e24, e25, j26 = (chk_week[k] for k in ("end-2023", "end-2024", "end-2025", "30 Jun 2026"))
     WINDOWS = [("2024", e23, e24), ("2025", e24, e25), ("2026 H1 (to 30 Jun)", e25, j26), ("2026 Q3 to date", j26, latest), ("2026 to date", e25, latest)]
     def wsum(k, a_, b_):
-        v = [by[w][k] for w in weeks if a_ < w <= b_]
+        v = [by[w].get(k) for w in weeks if a_ < w <= b_]
         return None if any(x is None for x in v) else sum(v)
     WIN = {}
     for lab, a_, b_ in WINDOWS:
@@ -855,25 +951,25 @@ def main():
     write_csv(os.path.join(OUT, "checkpoints.csv"), ["block", "label", "start", "end", "measure", "value", "unit", "note"], ck,
               nd=lambda c: 3)
 
-    # ---- spot check against the latest WPSR Table 1 (three weeks: latest, previous, a year earlier)
-    spot = []; spot_bad = 0
-    for idx, w in enumerate(t1_dates):
-        r = by.get(w)
-        for nm, lab, key in (("commercial crude stocks excl. SPR", "Commercial (Excluding SPR)", "comm_stocks_kb"), ("SPR crude stocks", "Strategic Petroleum Reserve (SPR)", "spr_kb"),
-                             ("crude incl. SPR", "Crude Oil", "crude_total_kb"), ("total motor gasoline", "Total Motor Gasoline", "gasoline_kb"),
-                             ("distillate fuel oil", "Distillate Fuel Oil", "distillate_kb"), ("total stocks incl. SPR", "Total Stocks (Including SPR)", "petroleum_total_kb")):
-            t1 = round(t1_stocks[lab][idx] * 1000.0); mine = r[key] if r else None
-            ok = mine is not None and abs(mine - t1) < 0.5; spot_bad += not ok; spot.append((w.isoformat(), nm, "kb", t1, mine, "match" if ok else "DIFFERENT"))
-        for nm, ln, key in (("field production", 1, "production_kbd"), ("transfers to crude supply", 4, "transfers_kbd"), ("imports", 8, "imports_kbd"), ("exports", 12, "exports_kbd"),
-                            ("unaccounted for (adjustment)", 16, "unaccounted_kbd"), ("refinery crude input", 17, "refinery_input_kbd"),
-                            ("stock change, published", 13, "stock_change_published_kbd"), ("product supplied, total", 30, "product_supplied_kbd")):
-            t1 = t1_lines[ln][idx]; mine = r[key] if r else None
-            ok = mine is not None and abs(mine - t1) < 0.5; spot_bad += not ok; spot.append((w.isoformat(), nm, "kb/d", t1, mine, "match" if ok else "DIFFERENT"))
+    # ---- spot check against the newest saved psw01.2 vintage's own Weekly rows (one week; Cushing is not in the file)
+    spot = []; spot_bad = 0; spot_none = 0; spot_week = None
+    if VINTS:
+        v_rel, spot_week, v_wk, _, _ = VINTS[-1]; r = by.get(spot_week)
+        for nm, key, col in (("commercial crude stocks excl. SPR", "WCESTUS1", "comm_stocks_kb"), ("SPR crude stocks", "WCSSTUS1", "spr_kb"),
+                             ("crude incl. SPR", "WCRSTUS1", "crude_total_kb"), ("total motor gasoline", "WGTSTUS1", "gasoline_kb"),
+                             ("distillate fuel oil", "WDISTUS1", "distillate_kb"), ("total stocks incl. SPR", "WTTSTUS1", "petroleum_total_kb"),
+                             ("field production", "WCRFPUS2", "production_kbd"), ("transfers to crude supply", "W_EPC0_TVP_NUS_MBBLD", "transfers_kbd"),
+                             ("imports", "WCRIMUS2", "imports_kbd"), ("exports", "WCREXUS2", "exports_kbd"),
+                             ("unaccounted for (adjustment)", "WCRAUUS2", "unaccounted_kbd"), ("refinery crude input", "WCRRIUS2", "refinery_input_kbd"),
+                             ("stock change, published", "W_EPC0_SCG_NUS_MBBLD", "stock_change_published_kbd"), ("product supplied, total", "WRPUPUS2", "product_supplied_kbd")):
+            t1 = v_wk[key]; mine = r[col] if r else None
+            ok = mine is not None and abs(mine - t1) < 0.5; spot_bad += (r is not None and not ok); spot_none += r is None
+            spot.append((spot_week.isoformat(), nm, "kb" if key.endswith(("US1",)) else "kb/d", t1, mine, "not compared (week not in dnav files)" if r is None else ("match" if ok else "DIFFERENT")))
 
     # ================================================================ the report
     R = []; P = R.append
     P("CRUDE OIL PHYSICAL LEDGER  (E-021 follow-up: where the barrels came from and went)")
-    P(f"Sources: EIA dnav weekly history files, WPSR Table 1 history (psw01.xls, release {psw_release}), EIA Short-Term Energy Outlook {info['release']} (modelling completed {info['completed']}),")
+    P(f"Sources: EIA dnav weekly history files, WPSR Table 1 (frozen legacy psw01.xls to {LEGACY_LAST}, release {psw_release}, plus {len(VINTS)} psw01.2 vintage(s): {', '.join(str(v[0]) for v in VINTS) or 'none'}), EIA Short-Term Energy Outlook {info['release']} (modelling completed {info['completed']}),")
     P(f"EIA daily spot WTI (to {max(WTI)}) and Brent (to {max(BRENT)}). Latest US week: ending {latest}. STEO last historical month: {mon(info['last_hist'])}.")
     P("Units: kb = thousand barrels; kb/d = thousand barrels per day; mb = million barrels (1 mb = 1,000 kb); mb/d = million barrels per day; $mn / $bn = US$ millions / billions.")
     P("A week is Saturday to Friday ending on the week_end date (7 days: a flow of F kb/d is 7 x F kb). Dollars = barrels x the week's mean EIA spot price (WTI unless stated).")
@@ -885,13 +981,17 @@ def main():
     P(f"    ({', '.join(f'{w_} {res:+.0f} kb' for w_, lv, res in st['rev'])}). The published Table 1 closes within {r1k['max']:.0f} kb in all {r1k['n']:,} weeks since {rows[0]['week_end']}.")
     P(f"  Latest week {latest}: commercial crude {lwk['comm_stocks_kb'] / 1000:,.1f} mb, SPR {lwk['spr_kb'] / 1000:,.1f} mb, Cushing {lwk['cushing_kb'] / 1000:,.1f} mb. Since the week ending {e25}: SPR {W26k['d_spr'] / 1000:+,.1f} mb")
     P(f"    ({W26k['usd_spr'] / 1000:+,.2f} $bn at weekly WTI), commercial {W26k['d_comm'] / 1000:+,.1f} mb ({W26k['usd_comm'] / 1000:+,.2f} $bn); WTI week mean ${by[e25]['wti_avg_usd_bbl']:.2f} -> ${lwk['wti_avg_usd_bbl']:.2f}.")
-    P(f"  Where 2026's barrels went (mb, {W26k['n']} weeks): refinery input {W26k['ref'] / 1000:,.0f} was supplied by production {W26k['prod'] / 1000:,.0f} + transfers {W26k['trans'] / 1000:,.0f} + net imports {nt26:,.0f}; the stock draw")
-    P(f"    {(W26k['d_comm'] + W26k['d_spr']) / 1000:+,.1f} = those supplies - refinery input + unaccounted-for ({W26k['unacc'] / 1000:+,.1f}); the plug is small beside the SPR draw.")
+    if W26k["trans"] is None or W26k["unacc"] is None:   # a GAP week is in the window: the Table-1-only terms are empty, so the sum is not computable
+        P(f"  Where 2026's barrels went: NOT COMPUTABLE for the window to {latest} ({', '.join(str(w) for w in sorted(gaps))} has no Table 1 lines: transfers and unaccounted-for are missing); the dnav-only terms are in checkpoints.csv.")
+    else:
+        P(f"  Where 2026's barrels went (mb, {W26k['n']} weeks): refinery input {W26k['ref'] / 1000:,.0f} was supplied by production {W26k['prod'] / 1000:,.0f} + transfers {W26k['trans'] / 1000:,.0f} + net imports {nt26:,.0f}; the stock draw")
+        P(f"    {(W26k['d_comm'] + W26k['d_spr']) / 1000:+,.1f} = those supplies - refinery input + unaccounted-for ({W26k['unacc'] / 1000:+,.1f}); the plug is small beside the SPR draw.")
     P(f"  World (STEO {info['release']}, last historical month {mon(info['last_hist'])}): implied net stock withdrawal {wm['wd_mb']:+,.0f} mb ({wm['wd_mbd']:+.2f} mb/d) over Mar-Sep 2026, {wy['wd_mb']:+,.0f} mb Jan-Sep; 2025 {WINW['2025']['wd_mb']:+,.0f} mb, 2024 {WINW['2024']['wd_mb']:+,.0f} mb;")
     P(f"    {wm['usd_bn']:+,.1f} $bn for Mar-Sep at monthly Brent. All 2026 months to September are flagged historical (EIA estimates); October-December are forecast.")
     P(f"  Brent {bc['spike_date']}: ${bc['prev']:.2f} -> ${bc['spike']:.2f}; it persists on the next {len(bc['after'])} prints (${', $'.join(f'{b:.2f}' for _, b, _, _ in bc['after'])}); spread rank {bc['rank_spread']} of {bc['n_spread']:,}. Reported, not corrected; unverified.")
     P(f"  Term structure: EIA's NYMEX series ends {max(FUT1)}; no other free key-free official curve found; leg stopped.")
-    P(f"  Spot check against EIA's current Table 1: {len(spot) - spot_bad} of {len(spot)} figures match exactly (3 weeks).")
+    P(f"  Spot check against the newest psw01.2 vintage ({spot_week}): {len(spot) - spot_bad - spot_none} of {len(spot) - spot_none} figures match exactly (1 week; {spot_none} not compared because the dnav files do not have the week yet)." if VINTS else "  Spot check: no psw01.2 vintage saved.")
+    for w in sorted(gaps): P(f"  GAP {w}: Table 1 lines missing (no psw01.2 vintage saved for that release); the balance for that week is not computable.")
     P("")
     P("1. THE WEEKLY BALANCE (US crude oil, commercial + SPR)")
     P("   change in stocks = 7 x ( production + TRANSFERS + imports - exports + unaccounted-for - refinery input ),  each term in kb/d, stocks in kb.")
@@ -953,12 +1053,13 @@ def main():
     P("")
     P("   Where the barrels came from and went (sum of 7 x weekly kb/d, mb; dollars at weekly WTI, $bn):")
     hdr = ["window", "production", "transfers", "imports", "exports", "refinery input", "unaccounted-for", "d stocks (comm+SPR)", "residual", "product supplied"]
-    rows_ = [(lab, n1(W["prod"] / 1000), n1(W["trans"] / 1000), n1(W["imp"] / 1000), n1(W["exp"] / 1000), n1(W["ref"] / 1000), sg1(W["unacc"] / 1000),
-              sg1((W["d_comm"] + W["d_spr"]) / 1000), sg1(W["resid"] / 1000), n1(W["ps"] / 1000)) for lab, W in WIN.items()]
+    K = lambda x: None if x is None else x / 1000      # None = a GAP week is in the window (Table-1-only term missing): prints n/a
+    rows_ = [(lab, n1(K(W["prod"])), n1(K(W["trans"])), n1(K(W["imp"])), n1(K(W["exp"])), n1(K(W["ref"])), sg1(K(W["unacc"])),
+              sg1((W["d_comm"] + W["d_spr"]) / 1000), sg1(K(W["resid"])), n1(K(W["ps"]))) for lab, W in WIN.items()]
     R += ["   " + x for x in table(hdr, rows_)]
     P("   (all in mb; 'residual' = change in stocks minus supply-minus-disposition, summed over the weeks; 'unaccounted-for' is EIA's plug and enters the identity; product supplied is")
     P("    total petroleum products, a different quantity from crude, shown for scale.)")
-    rows_ = [(lab, n1(W["usd_prod"] / 1000), n1(W["usd_imp"] / 1000), n1(W["usd_exp"] / 1000), n1(W["usd_ref"] / 1000), sg1(W["usd_unacc"] / 1000)) for lab, W in WIN.items()]
+    rows_ = [(lab, n1(K(W["usd_prod"])), n1(K(W["usd_imp"])), n1(K(W["usd_exp"])), n1(K(W["usd_ref"])), sg1(K(W["usd_unacc"]))) for lab, W in WIN.items()]
     R += ["   " + x for x in table(["window ($bn at WTI)", "production", "imports", "exports", "refinery input", "unaccounted-for"], rows_)]
     P("")
     P("4. COMMERCIAL STOCKS AGAINST THE SAME WEEK'S FIVE-YEAR RANGE (the five preceding calendar years; 2021-2025 for 2026; kb)")
@@ -1040,12 +1141,14 @@ def main():
     P("   No other free, key-free, official source of a WTI curve or of front- and second-month settlements was found in EIA's futures page, its STEO page or its 'What drives crude oil prices' page")
     P("   (the last two were opened and not saved; the last says updates to its figures were discontinued). That leg is stopped; no workaround was tried.")
     P("")
-    P("8. SPOT CHECK AGAINST EIA'S CURRENT WPSR TABLE 1 (https://ir.eia.gov/wpsr/table1.csv, saved raw; three columns: latest week, previous week, a year earlier)")
+    P("8. SPOT CHECK AGAINST THE NEWEST SAVED psw01.2 VINTAGE (https://ir.eia.gov/wpsr/psw01.2.csv, its own Weekly rows; ONE week. The old check used the 3-column table1.csv: this week, last week, a year earlier;")
+    P("   EIA no longer publishes that table under the old name. Transfers, unaccounted-for, line 13 come from this same file, so they test the build, not EIA; the others also test the dnav route. Cushing is not in the file.)")
     hdr = ["week ending", "line", "unit", "Table 1", "this ledger", "result"]
-    R += ["   " + x for x in table(hdr, [(w_, nm, u, n0(a_), n0(b_), res) for w_, nm, u, a_, b_, res in spot], left=(0, 1, 2, 5))]
-    P(f"   {len(spot) - spot_bad} of {len(spot)} comparisons match exactly (stocks converted from million barrels to kb); {spot_bad} differ.")
+    if spot: R += ["   " + x for x in table(hdr, [(w_, nm, u, n0(a_), n0(b_), res) for w_, nm, u, a_, b_, res in spot], left=(0, 1, 2, 5))]
+    else: P("   No psw01.2 vintage is saved, so there is nothing to compare.")
+    P(f"   {len(spot) - spot_bad - spot_none} of {len(spot) - spot_none} comparisons match exactly; {spot_bad} differ; {spot_none} not compared (week not in the dnav files yet).")
     P("")
-    P("9. TWO ROUTES, ONE ANSWER: every series available both as a dnav history file and in psw01.xls is identical date by date:")
+    P("9. TWO ROUTES, ONE ANSWER: every series available both as a dnav history file and in Table 1 (frozen psw01.xls + psw01.2 vintages) is identical date by date over every week Table 1 covers:")
     P("   " + ", ".join(f"{s} ({c} weeks)" for s, _, _, c, _ in st["routes"]) + ".")
     P(f"   Line 18 (other production) = NGPL + renewables/oxygenates + processing gain: max difference {st['line18'][1]:.0f} kb/d over {st['line18'][0]} weeks. Transfers = Alaskan NGL/condensate + natural gasoline/unfinished oils: max difference {st['transfers'][1]:.0f} kb/d over {st['transfers'][0]} weeks.")
     P("")
@@ -1054,7 +1157,7 @@ def main():
     for sid, unit, role in WEEKLY:
         ds_ = sorted(H[sid]); srows.append((sid, "dnav hist_xls", unit_of(HT[sid]), ds_[0], ds_[-1], len(ds_), role))
     for k in PSW_KEYS:
-        ds_ = sorted(PS[k]); srows.append((k, "psw01.xls (Table 1 history)", unit_of(PT[k]), ds_[0], ds_[-1], len(ds_), re.sub(r"\s+", " ", PT[k]).strip()))
+        ds_ = sorted(PS[k]); srows.append((k, "Table 1 (psw01.xls + psw01.2)", unit_of(PT[k]), ds_[0], ds_[-1], len(ds_), re.sub(r"\s+", " ", PT[k]).strip()))
     for sid, ser, t_ in (("RWTC", WTI, wti_t), ("RBRTE", BRENT, br_t), ("RCLC1", FUT1, fut_t)):
         ds_ = sorted(ser); srows.append((sid, "dnav hist_xls (daily)", unit_of(t_), ds_[0], ds_[-1], len(ds_), re.sub(r"\s+", " ", t_).strip()))
     R += ["   " + x for x in table(["series id", "file", "unit (header)", "first", "last", "obs", "description"], [(a_, b_, c_, str(d_), str(e_), f_, g_) for a_, b_, c_, d_, e_, f_, g_ in srows], left=(0, 1, 2, 3, 4, 6))]
