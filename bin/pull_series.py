@@ -72,16 +72,27 @@ def pull_fdic():
     pairs=[(f"{a[:4]}-{a[4:6]}-{a[6:]}",v) for a,v in pairs]; hist("uninsured_deposits_all_insts_bn",pairs); a,v=pairs[-1]
     return [(NOW,"uninsured_deposits_all_insts_bn",a,v,"$bn","FDIC BankFind API, DEPUNINS summed over all institutions","quarter-end; Schedule RC-O estimated uninsured")]
 SEC={"Microsoft":789019,"Alphabet":1652044,"Amazon":1018724,"Meta":1326801,"Oracle":1341439,"NVIDIA":1045810}
+SEC_CONCEPTS_DEFAULT=((("CashAndCashEquivalentsAtCarryingValue",),"cash_equivalents_bn"),(("MarketableSecuritiesCurrent",),"marketable_securities_current_bn"))
+# NVIDIA split its balance-sheet line from the FY2026 10-K (year to 25 Jan 2026): "Marketable debt securities" (DebtSecuritiesCurrent)
+# continues the old "Marketable securities" (MarketableSecuritiesCurrent, last 26 Oct 2025); "Marketable equity securities"
+# (EquitySecuritiesFvNi) is new and kept as its own series. Found 11 Dec 2026 when the old tag stopped at 2025-10-26.
+SEC_CONCEPTS={"NVIDIA":SEC_CONCEPTS_DEFAULT[:1]+((("MarketableSecuritiesCurrent","DebtSecuritiesCurrent"),"marketable_securities_current_bn"),
+                                                 (("EquitySecuritiesFvNi",),"marketable_equity_securities_current_bn"))}
 def pull_sec():
     out=[]
     for name,cik in SEC.items():
-        for c,lab in (("CashAndCashEquivalentsAtCarryingValue","cash_equivalents_bn"),("MarketableSecuritiesCurrent","marketable_securities_current_bn")):
-            try: j=json.loads(get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{c}.json"))
-            except Exception: continue
-            vals=[v for v in j["units"].get("USD",[]) if v.get("form") in("10-Q","10-K")]
-            if not vals: continue
-            l=max(vals,key=lambda v:v["end"]); out.append((NOW,f"{name.lower()}_{lab}",l["end"],round(l["val"]/1e9,1),"$bn",f"SEC XBRL companyfacts CIK{cik} {c}",l.get("form","")))
-            time.sleep(0.15)
+        for tags,lab in SEC_CONCEPTS.get(name,SEC_CONCEPTS_DEFAULT):
+            best=None
+            for c in tags:   # the newest period across the listed tags wins; the tag used is named in the source column
+                try: j=json.loads(get(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{c}.json"))
+                except Exception: continue
+                finally: time.sleep(0.15)
+                vals=[v for v in j["units"].get("USD",[]) if v.get("form") in("10-Q","10-K")]
+                if not vals: continue
+                l=max(vals,key=lambda v:v["end"])
+                if best is None or l["end"]>best[1]["end"]: best=(c,l)
+            if best is None: continue
+            c,l=best; out.append((NOW,f"{name.lower()}_{lab}",l["end"],round(l["val"]/1e9,1),"$bn",f"SEC XBRL companyfacts CIK{cik} {c}",l.get("form","")))
     return out
 # Moved to issuing sources 27 Sep 2026: RRPONTSYD -> nyfed_rrp; WSHOBL -> nyfed_soma; ABCOMP, FINCP, COMPOUT -> fed_cp;
 # LTDACBM027NBOG -> fed_h8. Same series keys, so the vintage rows in data/series.tsv stay continuous.
