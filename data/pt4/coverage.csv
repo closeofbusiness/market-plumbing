@@ -1,0 +1,14 @@
+# source: US Department of the Treasury, par real yield curve rates (home.treasury.gov), retrieved 2026-12-11; Fiscal Data, Monthly Treasury Statement tables 3 and 9 (api.fiscaldata.treasury.gov), retrieved 2026-12-11; US Census Bureau, Construction Spending C30, private, data center (www.census.gov/construction/c30), retrieved 2026-12-11; US Bureau of Economic Analysis, NIPA flat files NipaDataQ/SeriesRegister (apps.bea.gov), retrieved 2026-12-11
+# Coverage at build time. 'Latest common' rows use the definitions in the note column.
+series,first_period,last_period,note
+Y_daily_10y_real_yield,2015-01-02,2026-12-10,daily; 2986 days from 2015-01-01
+Y_monthly_average,2015-01,2026-12,last month 2026-12: 8 daily values (partial month)
+D_primary_deficit_monthly,2015-03,2026-11,accounting months; Fiscal Data MTS tables 3 and 9 hold nothing before this month (asked from 2013-01-01)
+D_trailing12,2016-02,2026-11,
+F_defence_trailing12,2016-02,2026-11,
+C_data_center_NSA_monthly,2014-01,2026-10,status of last month: p
+C_data_center_SAAR_monthly,2014-01,2026-10,
+E_ip_equipment_plus_software_quarterly,1959Q1,2026Q3,BEA NipaDataQ vintage 2026-12-11
+GDP_nominal_quarterly,1947Q1,2026Q3,
+ALL_monthly_Y_D_C_F_latest_common_month,,2026-10,"Y monthly average, D trailing-12, F trailing-12, C NSA all present"
+ALL_quarterly_Y_D_C_E_F_latest_common_quarter,,2026Q3,"Y quarter mean, D/F/C at the last month, E all present"

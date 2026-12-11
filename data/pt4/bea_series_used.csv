@@ -1,0 +1,12 @@
+# source: US Department of the Treasury, par real yield curve rates (home.treasury.gov), retrieved 2026-12-11; Fiscal Data, Monthly Treasury Statement tables 3 and 9 (api.fiscaldata.treasury.gov), retrieved 2026-12-11; US Census Bureau, Construction Spending C30, private, data center (www.census.gov/construction/c30), retrieved 2026-12-11; US Bureau of Economic Analysis, NIPA flat files NipaDataQ/SeriesRegister (apps.bea.gov), retrieved 2026-12-11
+# BEA series codes and Table:Line placement checked against SeriesRegister.txt at build time.
+series_code,role,table_line,register_label,register_metric,unit,first_quarter,last_quarter
+Y034RC,"Information processing equipment, current dollars",T50305:10,Information processing equipment,Current Dollars,"$ million, SAAR",1947Q1,2026Q3
+B985RC,"Software, current dollars",T50305:17,Software,Current Dollars,"$ million, SAAR",1959Q1,2026Q3
+Y034RX,"Information processing equipment, chained dollars",T50306:10,Information processing equipment,Chained Dollars,"chained $ million, SAAR",2007Q1,2026Q3
+B985RX,"Software, chained dollars",T50306:17,Software,Chained Dollars,"chained $ million, SAAR",2007Q1,2026Q3
+A191RC,"Gross domestic product, current dollars",T10105:1,Gross domestic product,Current Dollars,"$ million, SAAR",1947Q1,2026Q3
+Y033RC,"Nonresidential equipment (memo), current dollars",T50305:9,Equipment,Current Dollars,"$ million, SAAR",1947Q1,2026Q3
+A824RC,National defense consumption expenditures and gross investment (memo),T31105:1,National defense,Current Dollars,"$ million, SAAR",1947Q1,2026Q3
+A679RC,"Information processing equipment and software, as published (cross-check)",T50305:31,Private fixed investment in information processing equipment and software,Current Dollars,"$ million, SAAR",1947Q1,2026Q3
+A679RC_check,max abs (published A679RC minus (Y034RC + B985RC)) over all quarters,,,,$ million: 1.000,,

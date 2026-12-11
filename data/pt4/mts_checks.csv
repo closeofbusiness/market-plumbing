@@ -1,0 +1,20 @@
+# source: US Department of the Treasury, par real yield curve rates (home.treasury.gov), retrieved 2026-12-11; Fiscal Data, Monthly Treasury Statement tables 3 and 9 (api.fiscaldata.treasury.gov), retrieved 2026-12-11; US Census Bureau, Construction Spending C30, private, data center (www.census.gov/construction/c30), retrieved 2026-12-11; US Bureau of Economic Analysis, NIPA flat files NipaDataQ/SeriesRegister (apps.bea.gov), retrieved 2026-12-11
+# Accounting-month mapping and internal consistency checks on the Fiscal Data MTS rows (fetched from 2013-01-01).
+check,count_or_value,out_of,note
+T3 surplus/deficit: rows,141,,
+T3 surplus/deficit: record_date month differs from accounting month,0,141,
+T3 surplus/deficit: record_date is not a month end,0,141,
+T3 surplus/deficit: record_fiscal_year inconsistent with accounting month,0,141,
+T3 surplus/deficit: FYTD(m)-FYTD(m-1) differs from current-month by more than $1m (diagnostic; later statements revise earlier months),33,140,max abs difference $5000000000.00
+T9 net interest: rows,141,,
+T9 net interest: record_date month differs from accounting month,0,141,
+T9 net interest: record_date is not a month end,0,141,
+T9 net interest: record_fiscal_year inconsistent with accounting month,0,141,
+T9 net interest: FYTD(m)-FYTD(m-1) differs from current-month by more than $1m (diagnostic; later statements revise earlier months),2,140,max abs difference $301716083.40
+T9 national defense: rows,141,,
+T9 national defense: record_date month differs from accounting month,0,141,
+T9 national defense: record_date is not a month end,0,141,
+T9 national defense: record_fiscal_year inconsistent with accounting month,0,141,
+T9 national defense: FYTD(m)-FYTD(m-1) differs from current-month by more than $1m (diagnostic; later statements revise earlier months),14,140,max abs difference $15893875187.24
+"T3 identity: |total receipts - total outlays - (surplus/deficit)|, max over months",0.00,141,dollars
+D trailing-12 base (12 months earlier) not positive,0,141,yoy uses |base|

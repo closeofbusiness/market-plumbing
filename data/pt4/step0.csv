@@ -1,0 +1,10 @@
+# source: US Department of the Treasury, par real yield curve rates (home.treasury.gov), retrieved 2026-12-11; Fiscal Data, Monthly Treasury Statement tables 3 and 9 (api.fiscaldata.treasury.gov), retrieved 2026-12-11; US Census Bureau, Construction Spending C30, private, data center (www.census.gov/construction/c30), retrieved 2026-12-11; US Bureau of Economic Analysis, NIPA flat files NipaDataQ/SeriesRegister (apps.bea.gov), retrieved 2026-12-11
+# Step 0: 10-year real yield, 2015-01-01 to 2019-12-31 only. Monthly average = mean of the month's daily values; H_m is the highest monthly average in the window.
+item,value,date_or_month,note
+daily_min_10y_real_yield_pct,-0.09,2019-08-29,n=1250 daily values 2015-01-01..2019-12-31
+daily_max_10y_real_yield_pct,1.17,2018-11-08,n=1250 daily values 2015-01-01..2019-12-31
+daily_day_count,1250,2015-01-01..2019-12-31,days with a published 10 YR value; blank/N/A cells skipped: 0 (all years)
+H_m_highest_monthly_average_pct,1.1130,2018-11,mean of that month's daily values (20 days); months Jan 2015..Dec 2019 (n=60 months)
+files_used,5,ry_2015_2026-12-11.csv;ry_2016_2026-12-11.csv;ry_2017_2026-12-11.csv;ry_2018_2026-12-11.csv;ry_2019_2026-12-11.csv,"Treasury per-year CSV, daily_treasury_real_yield_curve, column '10 YR'"
+crosscheck_archive_2003_2023_mismatching_days_2015_2019,0,,"par-real-yield-curve-rates-2003-2023.csv (ry_archive_2003_2023_2026-12-11.csv) against the per-year files, same window; union of dates n=1250"
+earlier_audit_expected,min -0.09 (2019-08-29); max 1.17 (2018-11-08); n 1250,,"match: min True, max True, n True"
