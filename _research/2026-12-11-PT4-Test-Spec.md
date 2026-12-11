@@ -90,3 +90,36 @@ UNDETERMINED (fewer than 6 applicable months).
   definitions and the "rising" rule only, and the supervisor applies Parts 1-3.
 - An outside attack on this specification (one Grok parcel) runs before the build. It carries the blind rule: it may criticise
   the specification but must not fetch or compute Y, D, C, E or F after 2019.
+
+---
+
+## Version 2 (11 December 2026, after the outside attack; still blind)
+
+An outside reviewer attacked version 1 ([the return](2026-12-11-PT4-Spec-Grok-Attack.md), nine objections). The supervisor
+re-read the data definitions it relied on and makes the rulings below. Version 1 above is kept unchanged as the record. **Where
+the two versions differ, version 2 governs.** No post-2019 value of any of the five series had been computed when this was
+written. Six objections are accepted in full, three in part. Each partial ruling is stated as such.
+
+| # | Objection | Ruling |
+|---|---|---|
+| 1 | The AI proxies are wrong. C30 excludes "racks or servers in data centers" and files computer centres under office; total equipment includes trucks and industrial machinery | **Accepted.** AI capital is two series: (C) Census C30 private data-centre construction and (E) BEA Table 5.3.5 information-processing equipment plus software. Total nonresidential equipment becomes a memo. If C and E disagree in a period (one rising, one not), the period is **PROXIES DISAGREE**. It is not counted as R-false, and in the forward window it is not applicable |
+| 2 | NIPA defence is a production measure (pay, depreciation), not the fiscal flow | **Accepted.** F is the trailing 12-month sum of Monthly Treasury Statement outlays for the national defence function (budget, cash). NIPA 3.11.5 becomes a memo |
+| 3 | The deficit includes interest, which moves with the yield; `record_date` is the publication date; nominal totals usually rise | **Accepted in part.** D is the trailing 12-month **primary** deficit (unified deficit minus net interest outlays), dated by accounting month, never by `record_date`. The verdict keeps a nominal D, because the thesis says "deficits are rising", not "deficits as a share of GDP". D as a share of trailing four-quarter nominal GDP (NIPA 1.1.5) is reported beside every flag as a sensitivity. The supervisor overrules the reviewer on making the GDP ratio the verdict series |
+| 4 | Nominal changes reward price rises | **Accepted in part.** Flags stay nominal (the thesis is about financing flows), but every rising flag is labelled **RISING IN DOLLARS ONLY** when the real series falls (chained dollars for E; for C, the published construction price-deflated series if one exists, otherwise not labelled). The label is reported and does not change R. The supervisor overrules the reviewer on using real series for the verdict |
+| 5 | "Rising" is fragile: strict inequality, revisions, quarters copied onto months, lags before 2015 | **Accepted.** Rising means at least **1 percent** above the same period a year earlier; between -1 and +1 percent is **FLAT**, which is not rising. C compares the not-seasonally-adjusted sum of the latest three months with the same three months a year earlier. E is used as quarters, never copied onto months, in Part 2. Data before January 2015 may be used for lags |
+| 6 | H is a daily maximum compared with monthly averages; 2015-2019 months cannot be above it; Treasury changed method in December 2021 | **Accepted.** H_m is the highest monthly average of the official 10-year par real yield, January 2015 to December 2019, from the rates Treasury still marks official (the pre-December 2021 method, not restated). The daily maximum (audit: 1.17) becomes a memo. 2015-2019 is used only to set H_m and is excluded from Part 2. If H_m cannot be rebuilt, stop and amend before any verdict |
+| 7 | Overlapping months are not independent; the threshold order is ambiguous | **Accepted in part.** Part 2 uses non-overlapping **quarters**, 2020Q1 to the quarter before the forward window. Y for a quarter is the mean of its three monthly averages. D, C and F are taken at the quarter's last month. The verdict uses the pooled table, with this precedence: (a) TOO FEW if either row has fewer than 8 quarters; (b) **CO-OCCURS** if at least 80% of R-true quarters and at most 20% of R-false quarters have Y above H_m; (c) **ASSOCIATION NOT SPECIFIC** if both row rates lie on the same side of 50%; (d) MIXED otherwise. Sub-tables 2020Q1-2021Q4 and 2022Q1 onward are reported but not scored. The supervisor overrules the reviewer on requiring both sub-tables to qualify, because the first has only 8 quarters by construction |
+| 8 | The forward rule is too fragile (one month) and scores before the data exist | **Accepted in part.** A forward month is **scorable** on the first business day when four things exist: that month's par real yields, that month's MTS, that month's C30 print, and the BEA advance estimate for the quarter containing it. That day's files are archived, and later revisions do not change the score. No earlier period is substituted. Applicable means every flag is rising and the proxies agree. **FALSIFIED:** at least **two** applicable months with Y at or below H_m. **CONSISTENT:** at least 6 applicable months and none at or below H_m. Otherwise **UNDETERMINED** at the end of the window. The supervisor sets two months, not the reviewer's three: the thesis says "stay above", and two failures while every driver rises is enough to reject that |
+| 9 | The labels will be read as causal | **Accepted.** Labels are as in rulings 7 and 8. Every verdict sentence carries this text: "Co-occurrence only: this count does not estimate the effect of spending on the real yield. The primary deficit excludes interest; the policy rate, inflation expectations, term premium and foreign demand are not held fixed." These thresholds are frozen; a later change is a new dated specification and does not apply to the forward window |
+
+**Disclosure carried forward.** Before writing either version, the supervisor had seen one recent daily real yield (2.95 on
+3 Dec 2026), the 2015-2019 daily range and single recent levels of the drivers. Version 1 picked H with that in view. The
+reviewer's change to a monthly-average H_m was not chosen by the supervisor.
+
+**The load-bearing assumption**, as the reviewer named it and as amended here: that the real yield above its 2015-2019 monthly
+peak, in a period when the primary deficit, data-centre construction, information-processing investment and defence outlays
+each rise by at least 1 percent a year, is what PT4 means. If the principal means something else by "AI capital spending" or
+"deficits", the series change before the build, not after.
+
+**Build order.** Step 0 (H_m) and the five series are built and checked first, by an agent that is not shown Parts 1-3 or the
+thresholds. The supervisor then applies Parts 1-3 as amended.

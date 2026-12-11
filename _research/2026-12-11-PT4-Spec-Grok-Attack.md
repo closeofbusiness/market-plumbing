@@ -1,0 +1,87 @@
+# Grok attack on the PT4 test specification, version 1 (11 December 2026)
+
+Model: grok-4.7 at extra-high effort, Grok Build CLI behind the read-and-web fence. Wall 716 s, reported cost $1.85. No blocked or
+unexpected tools; stage unchanged. Blind rule in the parcel: no post-2019 values of any of the five series. The fence log shows 4
+page fetches; 11 cited URLs were not in that log. The supervisor re-read the load-bearing definitions at source before adopting
+anything: the Census C30 definitions (exclusion of "racks or servers in data centers"; "computer centers" under office "General"),
+Treasury's yield-curve method sheet (pre-December 2021 rates "remain official"), the Fiscal Data MTS dictionary (`record_date`
+"The date that data was published") and the Census release schedule (November data 4 Jan 2027, December data 1 Feb). The
+supervisor's rulings are in version 2 of [the specification](2026-12-11-PT4-Test-Spec.md). The return is kept verbatim below.
+
+---
+
+I'll review the specification on design only, starting with `spec.md` and then checking the official data definitions it relies on.The spec is loaded. Next I’ll check official definitions for the yield curve, the deficit, Census construction, and the two BEA lines, without pulling any post-2019 values.The series names do not line up cleanly with the official tables. I’ll pull the methodology pages next and skip any release that prints post-2019 values.The specification measures the wrong objects, scores a threshold on the same months that define it, and can be falsified by one stale, autocorrelated month. Fix the rules below before any post-2019 series is computed.
+
+1. **ISSUE.** Private data-center construction and total nonresidential equipment do not measure "AI capital spending."
+
+**WHY IT MATTERS.** Census counts the building shell and excludes the servers and racks that are the AI capital, while classifying "computer centers" under office "General" rather than "Data center." BEA puts software and R&D in intellectual property products, and the equipment total also contains industrial machinery and trucks. Requiring both proxies to rise turns a disagreement between them into "not rising," so a shift from buildings toward hardware makes the thesis unscorable. **UNCERTAIN:** the first month Census published the data-center column. Settle it from the private historical file, using only months through December 2019.
+
+**FIX.** "AI capital is the sum of (i) Census C30 private data-center construction and (ii) BEA NIPA Table 5.3.5 information-processing equipment plus Table 5.3.5 software, the software line nested under nonresidential intellectual property products. Total nonresidential equipment (the 'Equipment' line nested under 'Nonresidential,' not the residential equipment line) is a memo and cannot enter a verdict. If (i) and (ii) have year-on-year changes of opposite sign, the month is AI-UNRESOLVED: it is not R-false, and it is not a forward applicable month."
+
+**SOURCE.** https://www.census.gov/construction/c30/definitions.html — "racks or servers in data centers" are excluded from construction; "Data center: Includes buildings that contain the hardware needed for storing, processing, and transmitting digital information"; "General: Includes administration buildings, computer centers, office buildings, and professional buildings." https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-06.pdf — "5.3.5 Private Fixed Investment by Type"; software is in "intellectual property products"; Table 6.B lists "Industrial equipment" and "Transportation equipment," including "Trucks, buses, and truck trailers."
+
+2. **ISSUE.** Table 3.11.5's national-defense total is a GDP production measure, including payroll and depreciation, whereas the thesis is about defense spending as a fiscal flow.
+
+**WHY IT MATTERS.** Consumption of fixed capital is a non-cash charge the budget does not contain, and NIPA timing is accrual while the Monthly Treasury Statement is modified cash. Compensation and depreciation rise smoothly in nominal dollars, so this flag stays "rising" through almost any budget path and rarely binds the conjunction.
+
+**FIX.** "F is the trailing 12-month sum of Monthly Treasury Statement national-defense function outlays (budget concept, cash, the national defense function only). NIPA Table 3.11.5 line 1 is a memo and cannot enter a verdict."
+
+**SOURCE.** https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-09.pdf — "the NIPA estimates include consumption of fixed capital, but the budget does not"; output is "the sum of employee compensation, of consumption of fixed capital (CFC), and of intermediate goods and services purchased"; "Timing adjustments account for certain transactions that are recorded on a cash basis in the budget but are recorded on an accrual basis in the NIPAs." https://www.bea.gov/help/faq/552 — "Total expenditures exclude consumption of fixed capital (CFC), which is a noncash charge." https://fiscal.treasury.gov/accounting/monthly-treasury-statement/ — the MTS "conforms to the Budget of the U.S. Government" and reports the surplus or deficit on "a modified cash basis."
+
+3. **ISSUE.** The deficit series is an unspecified field on a fiscal-year statement whose unified total includes interest, and "rising" is a larger nominal dollar total than a year ago.
+
+**WHY IT MATTERS.** Fiscal Data's `record_date` is the publication date, and `classification_id` changes every release, so a join on either field mis-times the month. The published statement uses both a deficit-positive and a surplus-positive presentation; the year-to-date column resets in October. Interest outlays sit inside outlays, so a high real yield can make the deficit "rise." A nominal total that merely keeps up with the economy is "rising" in most years, so the flag does not measure tighter fiscal pressure.
+
+**FIX.** "The monthly unified deficit is current-month outlays minus current-month receipts, in millions, for the accounting month named in the data dictionary, never `record_date` and never the fiscal year-to-date. Pin `classification_desc` for that total on the fetch date. The primary deficit equals that amount minus the net-interest outlay line; if that line's description is ambiguous, stop and amend this specification. D is the trailing 12-month primary deficit divided by the trailing four-quarter sum of nominal GDP (NIPA Table 1.1.5). D is rising only if that ratio exceeds its value twelve months earlier by at least 0.25 percentage point of GDP."
+
+**SOURCE.** https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government — "`record_date` … The date that data was published"; "`classification_id` … This ID changes each time the MTS is published"; "A deficit occurs when the value of outlays exceeds the value of receipts. All values are reported in millions of U.S. dollars."
+
+4. **ISSUE.** Nominal year-on-year changes decide the verdict for construction, equipment, and defense, while the chained-dollar series are computed and then ignored.
+
+**WHY IT MATTERS.** The funding-flow rationale applies to the Treasury deficit. Private construction and equipment are not Treasury issuance. A price increase alone makes them "rising," and BEA's real estimates are produced by deflating those current-dollar series, so the nominal and real signs can differ. The ignored real column will be quoted as if it supported the verdict.
+
+**FIX.** "For C, for information-processing equipment plus software, and for defense gross investment if a NIPA memo is shown, the verdict flag uses the chained-dollar series (Census real series only if a published deflator is applied and documented; otherwise the not-seasonally-adjusted nominal 3-month sum versus the same three months a year earlier, with the price interpretation stated). A nominal increase with a real decrease is RISING IN DOLLARS ONLY and is not rising in R."
+
+**SOURCE.** https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-06.pdf — "5.3.6 Real Private Fixed Investment by Type, Chained Dollars"; quantity estimates are "prepared by deflating" the current-dollar estimates.
+
+5. **ISSUE.** "Rising" means strictly above the year-ago level, with a 3-month average on an already seasonal series and with each quarterly value copied onto three months.
+
+**WHY IT MATTERS.** A series that has already turned down stays "rising" until it falls through its year-ago level, so one shock is counted for about twelve overlapping months. A one-dollar revision flips a strict inequality; Census revises the previous two months every release and revises 88 months of seasonal factors with the May release, and BEA advance estimates are later reopened for at least five years. Copying one quarter onto three months lets four quarterly prints satisfy a 12-month minimum. The specification never says whether lags before January 2015 may be used; without them, D cannot be flagged until 24 months of deficits exist.
+
+**FIX.** "Lags may use vintages from before January 2015. 'Rising' means the transformed level is at least 1 percent above the same period a year earlier; a change from −1 percent to +1 percent is FLAT and is not rising. For C, compare the not-seasonally-adjusted sum of the latest three months with those same three months a year earlier. E and F are quarterly: the quarter is the observation, and it is not copied onto months inside the Part 2 counts. The year-on-year percent change is printed beside the flag and is an input to the flag, not a comment."
+
+**SOURCE.** https://www.census.gov/construction/c30/about_the_survey.html — "two months of data are revised along with the release of each month's preliminary estimates"; "seasonally adjusted annual rates for the previous 88 months are also revised." https://www.bea.gov/sites/default/files/2026-10/relia.pdf — advance estimates "are released near the end of the first month following the end of the quarter"; "Annual updates generally cover at least the 5 most recent calendar years."
+
+6. **ISSUE.** H is the maximum daily print from January 2015 through December 2019, and the history window starts in January 2015, so every month in the threshold sample is incapable of being "above the range."
+
+**WHY IT MATTERS.** A monthly average of values that are all at or below the sample maximum cannot exceed that maximum. Those months, sixty of them if the window is scored from the start, all fall in the "Y not above H" column and decide the 2×2. The daily maximum is also one day's print, and it is the wrong object for a test that uses monthly averages. Treasury replaced the quasi-cubic hermite spline with the monotone convex method on 6 December 2021 and left the earlier official rates in place, so H and the forward prints are different estimators spliced together.
+
+**FIX.** "H_m is the maximum, over January 2015–December 2019, of the unweighted mean of the official 10-year par real yield on business days in that month, using the rates Treasury still marks as official for dates before the 6 December 2021 method change. Do not restate those days with a later method. The daily maximum is a memo. Months from January 2015 through December 2019 are used only to set H_m and are excluded from Part 2. If the rebuilt H_m differs from the audited figure, stop and append a dated amendment before any verdict."
+
+**SOURCE.** design, plus https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics — par real yields are "indicative quotations obtained by the Federal Reserve Bank of New York at approximately 3:30 PM"; "Treasury began publishing this series on January 2, 2004." https://home.treasury.gov/policy-issues/financing-the-government/yield-curve-methodology-change-information-sheet — rates from the hermite-spline method "prior to implementation of the MC method in early December 2021 — remain official"; a series that crosses that date "will consist of rates produced by both methods."
+
+7. **ISSUE.** The 80 percent / 20 percent / 50 percent / 12-month rules treat overlapping months as independent trials and can call a large gap "does not discriminate."
+
+**WHY IT MATTERS.** Adjacent months share eleven-twelfths of the trailing deficit and two-thirds of the 3-month construction window, and the real yield is itself serially correlated, so "12 months" can be one episode. Under the written order, 90 percent versus 60 percent is DOES NOT DISCRIMINATE because both exceed 50 percent, while 51 percent versus 49 percent is MIXED. Pooling the threshold sample, where Y cannot clear H, pulls both rates down and can manufacture "both below 50 percent." The rule list does not say what wins when a row has fewer than 12 months and the 50 percent rule also matches.
+
+**FIX.** "Part 2 uses non-overlapping quarters from January 2020 through the quarter before the forward window. Y is above H_m if the quarter's mean of monthly averages exceeds H_m. Report two separate tables: 2020Q1–2021Q4, and 2022Q1 through the last pre-forward quarter. Precedence: if either row in a table has fewer than 8 quarters, that table is TOO FEW. Else DISCRIMINATES only if both tables have at least 80 percent of R-true quarters above H_m and at most 20 percent of R-false quarters above H_m. Else if, in either table, the two row rates lie on the same side of 50 percent, DOES NOT DISCRIMINATE. Else MIXED. Publish the four cell counts. Do not describe the result as an effect."
+
+**SOURCE.** design.
+
+8. **ISSUE.** The forward rule falsifies on one month, confirms on any six applicable months out of thirteen, and scores "as known on the 20th," which is before the data exist.
+
+**WHY IT MATTERS.** December 2026 through December 2027 is thirteen months. One applicable month at or below H_m falsifies; six non-consecutive applicable months with none below confirm "stay above." A month with any flag flat or down is NOT APPLICABLE, so a yield dip in that month does not count. On 20 January 2027 the December construction release is 1 February 2027 and the Q4 advance GDP release is 28 January 2027. The same gap repeats: advance GDP is 29 April, 29 July, and 28 October 2027, each after the 20th, and Census is two months behind the reference month. "Latest released" would pair this month's yield with last month's construction and the previous quarter's equipment and defense. Carrying forward a stale "rising" flag can manufacture a falsification; carrying forward a stale failure can shield one.
+
+**FIX.** "A forward month is SCORABLE on the first business day when that month's par real yield, that month's MTS, and that month's Census data-center print exist and the BEA advance estimate for the quarter containing the month has been released. Archive that day's files. Later revisions do not change the score. Never substitute a previous period. UNSCORED months are not applicable and are not failures. A scorably applicable month has every verdict flag rising under rules 1–5. FALSIFIED means at least three applicable months have a monthly average of Y at or below H_m. CONSISTENT means at least six applicable months and zero applicable months at or below H_m. Otherwise, at the end of the window, UNDETERMINED. One month is not enough."
+
+**SOURCE.** https://www.census.gov/construction/c30/release.html — November construction is released "January 4, 2027" and December construction "February 1." https://www.census.gov/construction/c30/about_the_survey.html — releases come "2 months after the reference month." https://www.bea.gov/news/schedule/next-year — "January 28 8:30 AM … GDP (Advance Estimate), 4th Quarter and Year 2026"; the 2027 Q1, Q2, and Q3 advance estimates are dated 29 April, 29 July, and 28 October.
+
+9. **ISSUE.** The verdict names CONSISTENT, DISCRIMINATES, and FALSIFIES will be read as evidence that the spending caused the real yield.
+
+**WHY IT MATTERS.** The preamble correctly says the test is co-occurrence and names the policy rate, inflation expectations, term premium, and foreign demand. Those words do not bind the published verdict, and the deficit flag contains interest, which moves with the yield. A single post-2019 yield regime lined up with nominal series that usually rise will fill the 2×2. The supervisor has also already seen the 2015–2019 range, one December 2026 daily print, and recent driver levels, so the threshold and the one-month rule were chosen with that information in hand.
+
+**FIX.** "Every verdict sentence is exactly: 'Co-occurrence only: this count does not estimate the effect of spending on the real yield. The primary deficit excludes interest; the policy rate, inflation expectations, term premium, and foreign demand are not held fixed.' Use the labels CO-OCCURS, ASSOCIATION NOT SPECIFIC, PROXIES DISAGREE, TOO FEW, and FORWARD UNDETERMINED. Thresholds in this file are frozen; a later change is a new dated specification and cannot be applied to the forward window."
+
+**SOURCE.** design. The interest channel also rests on the deficit definition in item 3.
+
+The single load-bearing assumption is that a monthly average real yield above the 2015–2019 daily maximum, in a month when the nominal unified deficit, data-center shells, all nonresidential equipment, and NIPA defense consumption are each strictly above their year-ago levels, is the thesis that real yields stay high while fiscal pressure, AI capital spending, and defense spending are rising.
