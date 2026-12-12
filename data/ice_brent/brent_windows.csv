@@ -1,12 +1,12 @@
-# source: ICE Futures Europe, Commitments of Traders historical files (ice.com/publicdocs/futures), derived statistics only; non-commercial research (THE_ASK.md E-025); ICE files retrieved 2026-10-15 to 2026-12-06; EIA Europe Brent spot price (eia.gov, US government, public domain) retrieved 2026-12-06
+# source: ICE Futures Europe, Commitments of Traders historical files (ice.com/publicdocs/futures), derived statistics only; non-commercial research (THE_ASK.md E-025); ICE files retrieved 2026-10-15 to 2026-12-12; EIA Europe Brent spot price (eia.gov, US government, public domain) retrieved 2026-12-12
 contract,report_type,window,weeks,from_date,to_date,mm_net_from,mm_net_to,mm_net_chg,mm_net_chg_bbl,mm_net_pct_oi_from,mm_net_pct_oi_to
-brent,fo,4 weeks,4,2026-11-03,2026-12-01,171603,159543,-12060,-12060000,7.1,7.0
-brent,fo,12 weeks,12,2026-09-08,2026-12-01,259481,159543,-99938,-99938000,9.7,7.0
-brent,fo,52 weeks,52,2025-12-02,2026-12-01,146447,159543,13096,13096000,5.0,7.0
-brent,fo,since end-2023,153,2023-12-26,2026-12-01,199688,159543,-40145,-40145000,9.4,7.0
-brent,fo,since end-2025 (new),48,2025-12-30,2026-12-01,126906,159543,32637,32637000,4.0,7.0
-brent,combined,4 weeks,4,2026-11-03,2026-12-01,181970,175264,-6706,-6706000,5.6,6.0
-brent,combined,12 weeks,12,2026-09-08,2026-12-01,265753,175264,-90489,-90489000,7.6,6.0
-brent,combined,52 weeks,52,2025-12-02,2026-12-01,140126,175264,35138,35138000,3.9,6.0
-brent,combined,since end-2023,153,2023-12-26,2026-12-01,199375,175264,-24111,-24111000,7.6,6.0
-brent,combined,since end-2025 (new),48,2025-12-30,2026-12-01,126184,175264,49080,49080000,3.3,6.0
+brent,fo,4 weeks,4,2026-11-10,2026-12-08,131231,128393,-2838,-2838000,5.6,5.5
+brent,fo,12 weeks,12,2026-09-15,2026-12-08,275879,128393,-147486,-147486000,10.1,5.5
+brent,fo,52 weeks,52,2025-12-09,2026-12-08,113859,128393,14534,14534000,3.8,5.5
+brent,fo,since end-2023,154,2023-12-26,2026-12-08,199688,128393,-71295,-71295000,9.4,5.5
+brent,fo,since end-2025 (new),49,2025-12-30,2026-12-08,126906,128393,1487,1487000,4.0,5.5
+brent,combined,4 weeks,4,2026-11-10,2026-12-08,133860,140012,6152,6152000,4.1,4.7
+brent,combined,12 weeks,12,2026-09-15,2026-12-08,282657,140012,-142645,-142645000,7.5,4.7
+brent,combined,52 weeks,52,2025-12-09,2026-12-08,107816,140012,32196,32196000,2.9,4.7
+brent,combined,since end-2023,154,2023-12-26,2026-12-08,199375,140012,-59363,-59363000,7.6,4.7
+brent,combined,since end-2025 (new),49,2025-12-30,2026-12-08,126184,140012,13828,13828000,3.3,4.7

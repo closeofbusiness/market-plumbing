@@ -1,11 +1,11 @@
-validated: 3 contracts x 883 weekly reports (2010-01-05 to 2026-12-01) x 2 report types = 5,298 rows; one report in every ISO week, none missing; contract sizes match the data's contract_units on every row
+validated: 3 contracts x 884 weekly reports (2010-01-05 to 2026-12-08) x 2 report types = 5,304 rows; one report in every ISO week, none missing; contract sizes match the data's contract_units on every row
 IDENTITY asserted on every row (CFTC: aggregate long open interest = aggregate short open interest; spreading counted on both sides; non-reportables = open interest minus reportable):
    sum(pm,sw,mm,ot long + spreading) = total reportable long; same short;  reportable + non-reportable = open interest on each side;  =>  sum over 5 classes of (long - short) = 0
-   futures only: held EXACTLY on all 2,649 rows (maximum absolute difference anywhere = 0 contracts)
-   futures+options combined: held within rounding on all 2,649 rows; maxima in contracts: classes vs reportable total long/short 2/3, reportable + non-reportable vs OI 1/1, sum of all classes vs OI 3/3, sum of the five nets 3 (allowed 4 per side, 8 for the net sum)
+   futures only: held EXACTLY on all 2,652 rows (maximum absolute difference anywhere = 0 contracts)
+   futures+options combined: held within rounding on all 2,652 rows; maxima in contracts: classes vs reportable total long/short 2/3, reportable + non-reportable vs OI 1/1, sum of all classes vs OI 3/3, sum of the five nets 3 (allowed 4 per side, 8 for the net sum)
 
 PRICES, one per report date (carried back to the last earlier quote only where the source has none; lag stops the script above 5 days):
-   wti    EIA Cushing WTI spot, $/bbl; 14 of 883 weeks carried back (max 4 day(s)); range 8.91 to 123.64
+   wti    EIA Cushing WTI spot, $/bbl; 14 of 884 weeks carried back (max 4 day(s)); range 8.91 to 123.64
           carried back on report dates: 2011-04-12, 2011-04-19, 2011-05-24, 2011-06-07, 2011-06-14, 2011-07-05, 2011-07-12, 2013-05-07, 2013-12-10, 2014-10-14, 2015-01-27, 2017-07-03, 2018-12-24, 2018-12-31
    gold and copper: no price or dollar figure in the public outputs (LICENSING in the script's docstring). They are in data/vintages/cot_prices/derived/ (local, gitignored), with the full report, when the sponsor files are present.
    split identity (volume + price + cross = total change) held every week; largest residual over all weeks and both report types (WTI) = $0.000004
@@ -17,14 +17,14 @@ end-2023    2023-12-26    152,801    46,347   106,454        331.1      21.7%   
 end-2024    2024-12-31    182,128    15,959   166,169        516.8      36.2%      39.7%      3.5%   458,584     1,426.4
 end-2025    2025-12-30    148,642    22,602   126,040        392.0      26.2%      30.9%      4.7%   481,866     1,498.8
 2026-06-30  2026-06-30    134,577    14,486   120,091        373.5      32.5%      36.4%      3.9%   369,541     1,149.4
-latest      2026-12-01    120,824    28,530    92,294        287.1      26.4%      34.5%      8.2%   349,733     1,087.8
+latest      2026-12-08    124,338    25,487    98,851        307.5      28.0%      35.3%      7.2%   352,525     1,096.5
   changes in managed-money net (contracts and physical units) and its share of open interest at each end
           window       from  MM net chg       chg t  MM net/OI at from  MM net/OI at to
                               contracts         (t)          (% of OI)        (% of OI)
-         4 weeks 2026-11-03     -11,320       -35.2              26.0%            26.4%
-        12 weeks 2026-09-08     -42,678      -132.7              32.8%            26.4%
-        52 weeks 2025-12-02     -28,030       -87.2              28.8%            26.4%
-  since end-2023 2023-12-26     -14,160       -44.0              21.7%            26.4%
+         4 weeks 2026-11-10     -13,490       -42.0              27.8%            28.0%
+        12 weeks 2026-09-15     -34,265      -106.6              32.5%            28.0%
+        52 weeks 2025-12-09     -24,697       -76.8              28.6%            28.0%
+  since end-2023 2023-12-26      -7,603       -23.6              21.7%            28.0%
 
 === COMEX GOLD (088691), FUTURES+OPTIONS COMBINED: managed money, net = long - short, spreading excluded
 checkpoint  report date   MM long  MM short    MM net     MM net t  MM net/OI MM long/OI MM sht/OI        OI        OI t
@@ -33,14 +33,14 @@ end-2023    2023-12-26    178,676    43,169   135,507        421.5      19.8%   
 end-2024    2024-12-31    195,936    13,552   182,384        567.3      27.7%      29.8%      2.1%   658,591     2,048.4
 end-2025    2025-12-30    148,128    21,255   126,873        394.6      17.1%      19.9%      2.9%   743,107     2,311.3
 2026-06-30  2026-06-30    133,471    16,654   116,817        363.3      23.4%      26.7%      3.3%   500,141     1,555.6
-latest      2026-12-01    121,284    28,722    92,562        287.9      18.1%      23.7%      5.6%   511,186     1,590.0
+latest      2026-12-08    126,159    24,188   101,971        317.2      19.4%      24.1%      4.6%   524,503     1,631.4
   changes in managed-money net (contracts and physical units) and its share of open interest at each end
           window       from  MM net chg       chg t  MM net/OI at from  MM net/OI at to
                               contracts         (t)          (% of OI)        (% of OI)
-         4 weeks 2026-11-03     -11,735       -36.5              19.4%            18.1%
-        12 weeks 2026-09-08     -46,986      -146.1              23.9%            18.1%
-        52 weeks 2025-12-02     -27,246       -84.7              18.0%            18.1%
-  since end-2023 2023-12-26     -42,945      -133.6              19.8%            18.1%
+         4 weeks 2026-11-10     -12,435       -38.7              20.9%            19.4%
+        12 weeks 2026-09-15     -35,089      -109.1              23.7%            19.4%
+        52 weeks 2025-12-09     -22,666       -70.5              18.2%            19.4%
+  since end-2023 2023-12-26     -33,536      -104.3              19.8%            19.4%
 
 === NYMEX WTI (067651), FUTURES ONLY: managed money, net = long - short, spreading excluded; price = EIA Cushing WTI spot, $/bbl
 checkpoint  report date      price   MM long  MM short    MM net  MM net Mbbl  MM net $bn  MM net/OI MM long/OI MM sht/OI        OI     OI Mbbl   OI $bn
@@ -49,13 +49,13 @@ end-2023    2023-12-26       75.84   204,638    97,235   107,403        107.4   
 end-2024    2024-12-31       72.44   255,707    52,659   203,048        203.0       14.71      10.8%      13.7%      2.8% 1,872,970     1,873.0    135.7
 end-2025    2025-12-30       57.79   146,234   130,491    15,743         15.7        0.91       0.8%       7.7%      6.9% 1,898,257     1,898.3    109.7
 2026-06-30  2026-06-30       70.56   203,601   122,319    81,282         81.3        5.74       4.2%      10.6%      6.4% 1,914,443     1,914.4    135.1
-latest      2026-12-01       86.72   143,915   131,953    11,962         12.0        1.04       0.7%       7.8%      7.1% 1,850,112     1,850.1    160.4
+latest      2026-12-08       84.21   140,388   146,308    -5,920         -5.9       -0.50      -0.3%       7.5%      7.9% 1,859,819     1,859.8    156.6
   changes in managed-money net, chained weekly volume/price split (endpoint-only split in brackets); $bn at each week's price
           window       from  MM net chg    chg Mbbl price chg  total $bn  volume $bn  price $bn  cross $bn   [endpoint vol / price / cross $bn]
-         4 weeks 2026-11-03      -9,766        -9.8    -13.0%      -1.13       -0.84      -0.28      -0.01   [-0.97 / -0.28 / +0.13]
-        12 weeks 2026-09-08     -99,769       -99.8     -8.0%      -9.49       -9.66      +0.18      -0.02   [-9.40 / -0.84 / +0.75]
-        52 weeks 2025-12-02     +46,730       +46.7    +47.5%      +3.08       +0.75      +2.25      +0.08   [+2.75 / -0.97 / +1.30]
-  since end-2023 2023-12-26     -95,441       -95.4    +14.3%      -7.11      -11.68      -0.90      +5.47   [-7.24 / +1.17 / -1.04]
+         4 weeks 2026-11-10     -31,634       -31.6     -6.0%      -2.80       -2.78      -0.09      +0.07   [-2.83 / -0.14 / +0.17]
+        12 weeks 2026-09-15    -112,199      -112.2    -21.3%     -11.87      -10.70      -1.28      +0.10   [-12.01 / -2.42 / +2.56]
+        52 weeks 2025-12-09     -12,798       -12.8    +44.2%      -0.90       -3.25      +2.21      +0.15   [-0.75 / +0.18 / -0.33]
+  since end-2023 2023-12-26    -113,323      -113.3    +11.0%      -8.64      -13.23      -0.93      +5.52   [-8.59 / +0.90 / -0.95]
 
 === NYMEX WTI (067651), FUTURES+OPTIONS COMBINED: managed money, net = long - short, spreading excluded; price = EIA Cushing WTI spot, $/bbl
 checkpoint  report date      price   MM long  MM short    MM net  MM net Mbbl  MM net $bn  MM net/OI MM long/OI MM sht/OI        OI     OI Mbbl   OI $bn
@@ -64,13 +64,13 @@ end-2023    2023-12-26       75.84   213,450    88,251   125,199        125.2   
 end-2024    2024-12-31       72.44   247,113    47,972   199,141        199.1       14.43       8.8%      11.0%      2.1% 2,250,148     2,250.1    163.0
 end-2025    2025-12-30       57.79   149,020   129,309    19,711         19.7        1.14       0.9%       6.5%      5.6% 2,295,914     2,295.9    132.7
 2026-06-30  2026-06-30       70.56   199,357   105,644    93,713         93.7        6.61       3.6%       7.8%      4.1% 2,568,532     2,568.5    181.2
-latest      2026-12-01       86.72   146,977    86,177    60,800         60.8        5.27       2.6%       6.3%      3.7% 2,334,920     2,334.9    202.5
+latest      2026-12-08       84.21   146,451   102,034    44,417         44.4        3.74       1.9%       6.2%      4.3% 2,352,514     2,352.5    198.1
   changes in managed-money net, chained weekly volume/price split (endpoint-only split in brackets); $bn at each week's price
           window       from  MM net chg    chg Mbbl price chg  total $bn  volume $bn  price $bn  cross $bn   [endpoint vol / price / cross $bn]
-         4 weeks 2026-11-03     -24,503       -24.5    -13.0%      -3.23       -2.37      -1.05      +0.19   [-2.44 / -1.10 / +0.32]
-        12 weeks 2026-09-08     -78,539       -78.5     -8.0%      -7.85       -7.63      -0.38      +0.15   [-7.40 / -1.04 / +0.59]
-        52 weeks 2025-12-02     +90,225       +90.2    +47.5%      +7.00       +2.99      +2.76      +1.26   [+5.31 / -0.82 / +2.52]
-  since end-2023 2023-12-26     -64,399       -64.4    +14.3%      -4.22      -10.19      -0.12      +6.09   [-4.88 / +1.36 / -0.70]
+         4 weeks 2026-11-10     -26,167       -26.2     -6.0%      -2.59       -2.32      -0.34      +0.08   [-2.35 / -0.38 / +0.14]
+        12 weeks 2026-09-15     -92,351       -92.4    -21.3%     -10.90       -8.81      -2.31      +0.22   [-9.88 / -3.12 / +2.11]
+        52 weeks 2025-12-09     +33,672       +33.7    +44.2%      +3.11       -0.79      +2.59      +1.31   [+1.97 / +0.28 / +0.87]
+  since end-2023 2023-12-26     -80,782       -80.8    +11.0%      -5.75      -11.61      -0.28      +6.13   [-6.13 / +1.05 / -0.68]
 
 === COMEX COPPER (085692), FUTURES ONLY: managed money, net = long - short, spreading excluded
 checkpoint  report date   MM long  MM short    MM net    MM net kt  MM net/OI MM long/OI MM sht/OI        OI       OI kt
@@ -79,14 +79,14 @@ end-2023    2023-12-26     59,378    45,180    14,198        161.0       7.5%   
 end-2024    2024-12-31     65,055    69,374    -4,319        -49.0      -2.0%      29.6%     31.6%   219,739     2,491.8
 end-2025    2025-12-30     78,320     7,301    71,019        805.3      27.3%      30.1%      2.8%   260,139     2,949.9
 2026-06-30  2026-06-30     75,881    16,178    59,703        677.0      23.5%      29.8%      6.4%   254,335     2,884.1
-latest      2026-12-01     43,281    24,940    18,341        208.0       6.4%      15.1%      8.7%   287,487     3,260.0
+latest      2026-12-08     45,895    22,469    23,426        265.6       8.1%      15.9%      7.8%   288,583     3,272.5
   changes in managed-money net (contracts and physical units) and its share of open interest at each end
           window       from  MM net chg      chg kt  MM net/OI at from  MM net/OI at to
                               contracts        (kt)          (% of OI)        (% of OI)
-         4 weeks 2026-11-03     -16,549      -187.7              10.6%             6.4%
-        12 weeks 2026-09-08     -63,813      -723.6              27.6%             6.4%
-        52 weeks 2025-12-02     -45,118      -511.6              26.1%             6.4%
-  since end-2023 2023-12-26      +4,143       +47.0               7.5%             6.4%
+         4 weeks 2026-11-10     -11,638      -132.0              11.2%             8.1%
+        12 weeks 2026-09-15     -41,680      -472.6              22.5%             8.1%
+        52 weeks 2025-12-09     -47,058      -533.6              28.1%             8.1%
+  since end-2023 2023-12-26      +9,228      +104.6               7.5%             8.1%
 
 === COMEX COPPER (085692), FUTURES+OPTIONS COMBINED: managed money, net = long - short, spreading excluded
 checkpoint  report date   MM long  MM short    MM net    MM net kt  MM net/OI MM long/OI MM sht/OI        OI       OI kt
@@ -95,16 +95,16 @@ end-2023    2023-12-26     60,083    45,127    14,956        169.6       7.3%   
 end-2024    2024-12-31     64,576    69,214    -4,638        -52.6      -1.9%      26.0%     27.9%   247,950     2,811.7
 end-2025    2025-12-30     77,657     7,224    70,433        798.7      24.3%      26.8%      2.5%   289,657     3,284.7
 2026-06-30  2026-06-30     77,327    15,960    61,367        695.9      22.1%      27.8%      5.8%   277,806     3,150.3
-latest      2026-12-01     43,649    25,434    18,215        206.6       5.9%      14.2%      8.3%   308,034     3,493.0
+latest      2026-12-08     46,789    22,828    23,961        271.7       7.7%      15.1%      7.4%   309,439     3,509.0
   changes in managed-money net (contracts and physical units) and its share of open interest at each end
           window       from  MM net chg      chg kt  MM net/OI at from  MM net/OI at to
                               contracts        (kt)          (% of OI)        (% of OI)
-         4 weeks 2026-11-03     -16,229      -184.0              10.0%             5.9%
-        12 weeks 2026-09-08     -63,802      -723.5              26.3%             5.9%
-        52 weeks 2025-12-02     -45,989      -521.5              24.2%             5.9%
-  since end-2023 2023-12-26      +3,259       +37.0               7.3%             5.9%
+         4 weeks 2026-11-10     -10,541      -119.5              10.3%             7.7%
+        12 weeks 2026-09-15     -41,580      -471.5              21.6%             7.7%
+        52 weeks 2025-12-09     -47,122      -534.4              25.7%             7.7%
+  since end-2023 2023-12-26      +9,005      +102.1               7.3%             7.7%
 
-LEAD-LAG, weekly change in managed-money net CONTRACTS vs price change (%), report dates from 2024-01-01 (first 2024-01-02, last 2026-12-01); 'same' = the change in the same week, 'next' = the following week, 'prev' = the preceding week (extra); r = correlation coefficient (unitless); band = +/-1.96/sqrt(n); WTI only here, gold and copper are local (LICENSING)
+LEAD-LAG, weekly change in managed-money net CONTRACTS vs price change (%), report dates from 2024-01-01 (first 2024-01-02, last 2026-12-08); 'same' = the change in the same week, 'next' = the following week, 'prev' = the preceding week (extra); r = correlation coefficient (unitless); band = +/-1.96/sqrt(n); WTI only here, gold and copper are local (LICENSING)
   contract report    n same Pearson same Spearman same abs $ same n next Pearson next Spearman next abs $ next Pearson prev Spearman prev   band (n=same/next)
-  wti      fo           153       +0.364        +0.458     +0.306    152       -0.072        -0.092     -0.070       -0.027        +0.004     0.158/0.159    
-  wti      combined     153       +0.406        +0.520     +0.356    152       +0.000        -0.024     -0.001       -0.010        +0.039     0.158/0.159    
+  wti      fo           154       +0.366        +0.461     +0.308    153       -0.072        -0.093     -0.070       -0.031        -0.003     0.158/0.158    
+  wti      combined     154       +0.407        +0.522     +0.358    153       +0.000        -0.026     -0.002       -0.014        +0.033     0.158/0.158    

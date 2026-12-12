@@ -1,4 +1,4 @@
-# source: ICE Futures Europe, Commitments of Traders historical files (ice.com/publicdocs/futures), derived statistics only; non-commercial research (THE_ASK.md E-025); ICE files retrieved 2026-10-15 to 2026-12-06; EIA Europe Brent spot price (eia.gov, US government, public domain) retrieved 2026-12-06
+# source: ICE Futures Europe, Commitments of Traders historical files (ice.com/publicdocs/futures), derived statistics only; non-commercial research (THE_ASK.md E-025); ICE files retrieved 2026-10-15 to 2026-12-12; EIA Europe Brent spot price (eia.gov, US government, public domain) retrieved 2026-12-12
 contract,report_type,first_week,last_week,n_same,pearson_same_pct,spearman_same_pct,pearson_same_abs,band95_same,n_next,pearson_next_pct,spearman_next_pct,pearson_next_abs,band95_next,n_prev,pearson_prev_pct,spearman_prev_pct,pearson_prev_abs,band95_prev
-brent,fo,2024-01-02,2026-12-01,153,0.583,0.669,0.523,0.158,152,0.004,-0.020,0.023,0.159,153,0.091,0.130,0.082,0.158
-brent,combined,2024-01-02,2026-12-01,153,0.662,0.710,0.596,0.158,152,0.028,-0.028,0.043,0.159,153,0.048,0.081,0.038,0.158
+brent,fo,2024-01-02,2026-12-08,154,0.579,0.659,0.519,0.158,153,0.008,-0.012,0.027,0.158,154,0.086,0.121,0.076,0.158
+brent,combined,2024-01-02,2026-12-08,154,0.658,0.700,0.592,0.158,153,0.031,-0.020,0.046,0.158,154,0.042,0.071,0.032,0.158
