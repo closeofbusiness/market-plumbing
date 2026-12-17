@@ -30,6 +30,19 @@ principal and append a new entry.
 
 ---
 
+## E-035 · 17 December 2026 — NVIDIA's control finding goes on the page
+
+Asked whether the page should mention NVIDIA's late 10-Q and its material weaknesses in internal control, he replied:
+
+> *"Yes, on control findings"*
+
+**Reading notes.** The page (§04 leases item and the third-quarter filings item) now states that NVIDIA filed late after an
+independent board investigation, reports material weaknesses in internal control over financial reporting, withdrew its earlier
+control conclusions, and says earlier statements were not misstated. The same edit replaced the stale "waits for NVIDIA and
+Oracle" text with the six-filer lease result.
+
+---
+
 ## E-034 · 17 December 2026 — NVIDIA's equity line counts in the D2 cash pool
 
 Asked whether the D2 six-firm cash figure should count NVIDIA's new "Marketable equity securities" line ($628.4bn without it,
