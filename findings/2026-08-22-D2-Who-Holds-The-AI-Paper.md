@@ -35,6 +35,7 @@ $38bn Oracle/Vantage loan package — deposit creation at origination — agains
 AI-company-issued debt. **And the issuers are themselves the cash pools**: the six largest AI
 capex firms held ~**$630bn** of cash and short-term investments at mid-2026, up ~$240bn in two
 years — Pozsar's category-2 institutional cash pools, on the other leg of the nexus.
+*Update 17 Dec 2026:* on filings to 30 Sep-30 Nov 2026 the six firms hold ~**$673bn** ($672.6bn), counting NVIDIA's new marketable equity line ($44.2bn) beside its marketable debt securities ($24.4bn), as the principal decided (THE_ASK.md E-034). Microsoft's and Oracle's marketable securities have no series key and are carried from August (55.9 and 0.6); _research/2026-12-11-D1-D2-D3-Series-Refresh.md section 3.6.
 
 ## 2. Layer 1 — the money-like leg, measured
 

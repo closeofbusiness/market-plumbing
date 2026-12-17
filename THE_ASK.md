@@ -30,6 +30,19 @@ principal and append a new entry.
 
 ---
 
+## E-034 · 17 December 2026 — NVIDIA's equity line counts in the D2 cash pool
+
+Asked whether the D2 six-firm cash figure should count NVIDIA's new "Marketable equity securities" line ($628.4bn without it,
+$672.6bn with it), he replied:
+
+> *"Nvidia, we use the larger number"*
+
+**Reading notes.** D2's six-firm cash and short-term investments uses $672.6bn: NVIDIA's marketable debt and marketable equity
+securities both count. A dated update beside D2's sentence records it. Mixed dates (30 Sep to 30 Nov 2026), and Microsoft's and
+Oracle's marketable securities are carried from August.
+
+---
+
 ## E-033 · 17 December 2026 — PT4 signed off as a claim; his note on inflation
 
 After the PT4 score was reported (_research/2026-12-11-PT4-Score.md), he replied:
