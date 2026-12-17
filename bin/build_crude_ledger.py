@@ -428,14 +428,18 @@ def parse_psw2(path):
     """One saved psw01.2.csv (long format). Returns release, date, {Sourcekey: Weekly value}, {Sourcekey: 4-Week value}, {Sourcekey: Units}."""
     data = rd(path); rel, dt = psw2_header(data)
     assert os.path.basename(path) == f"psw01.2_{rel.isoformat()}.csv", f"{path}: file name does not match its Release_Date {rel}"
-    wk, w4, units = {}, {}, {}
+    wk, w4, units, chg = {}, {}, {}, {}
     for r in csv.DictReader(data.decode("utf-8-sig").splitlines()):
-        tgt = {"Weekly": wk, "4-Week": w4}.get(r["Frequency"])
+        # 'Change from Prior Week' rows first appeared in the release of 16 Dec 2026; they are kept apart and checked in merge_table1.
+        tgt = {"Weekly": wk, "4-Week": w4, "Change from Prior Week": chg}.get(r["Frequency"])
         assert tgt is not None, f"{path}: unknown Frequency {r['Frequency']!r}"
         k = r["Sourcekey"]; assert k not in tgt, f"{path}: duplicate {k} ({r['Frequency']})"
         assert r["Suppression_Flag"] == "" and r["Value"] not in ("", "NA", "W"), f"{path}: {k} is suppressed or blank ({r['Value']!r}, flag {r['Suppression_Flag']!r})"
         tgt[k] = float(r["Value"]); units.setdefault(k, r["Units"])
+    PSW2_CHANGES[rel] = chg
     return rel, dt, wk, w4, units
+
+PSW2_CHANGES = {}   # release date -> {Sourcekey: EIA's published change from the prior week}
 
 def load_vintages():
     """Every saved psw01.2 vintage, oldest release first; each must be in pull_log.tsv with the same sha256 (verify_raw checks the bytes)."""
@@ -464,6 +468,14 @@ def merge_table1(PS_legacy, vintages):
                 if PS[k][dt] != wk[k]:
                     raise SystemExit(f"STOP: {k} for the week ending {dt} differs: already held {PS[k][dt]!r}, psw01.2 release {rel} says {wk[k]!r}. Not choosing; a person decides.")
             else: PS[k][dt] = wk[k]
+    # EIA's own week-on-week change must match ours wherever the prior week is held. Tolerance 1 unit: EIA differences unrounded
+    # figures (16 Dec 2026: stock change -716 published against -863 - -146 = -717 from the rounded values).
+    for rel, dt, wk, w4, units in vintages:
+        for k, c in PSW2_CHANGES.get(rel, {}).items():
+            if k not in PSW_KEYS: continue
+            prev = dt - datetime.timedelta(days=7)
+            if prev in PS[k] and abs(wk[k] - PS[k][prev] - c) > 1.0:
+                raise SystemExit(f"STOP: {k} week ending {dt}: EIA's change from prior week {c!r} != {wk[k]!r} - {PS[k][prev]!r}. Not choosing; a person decides.")
     return PS
 
 def load_wb():

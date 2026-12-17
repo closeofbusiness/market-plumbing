@@ -71,24 +71,24 @@ flow_4wk_avg,30 Jun 2026,2026-05-30,2026-06-26,imports,5467.8,kb/d,mean of the f
 flow_4wk_avg,30 Jun 2026,2026-05-30,2026-06-26,exports,4461.0,kb/d,mean of the four weekly values ending at week_end
 flow_4wk_avg,30 Jun 2026,2026-05-30,2026-06-26,refinery_input,17115.2,kb/d,mean of the four weekly values ending at week_end
 flow_4wk_avg,30 Jun 2026,2026-05-30,2026-06-26,product_supplied,20638.5,kb/d,mean of the four weekly values ending at week_end
-level,latest week,,2026-12-04,commercial_crude_stocks,424555,kb,
-level,latest week,,2026-12-04,spr_crude_stocks,267072,kb,
-level,latest week,,2026-12-04,cushing_crude_stocks,24491,kb,
-level,latest week,,2026-12-04,gasoline_stocks,223235,kb,
-level,latest week,,2026-12-04,distillate_stocks,112703,kb,
-level,latest week,,2026-12-04,crude_total_incl_spr,691627,kb,
-level,latest week,,2026-12-04,wti_week_avg,85.35,$/bbl,
-level,latest week,,2026-12-04,brent_week_avg,99.13,$/bbl,
-level,latest week,,2026-12-04,commercial_stocks_value_at_wti,36.235,$bn,
-level,latest week,,2026-12-04,spr_value_at_wti,22.794,$bn,
-level,latest week,,2026-12-04,commercial_stocks_5y_min,413898,kb,
-level,latest week,,2026-12-04,commercial_stocks_5y_max,445031,kb,
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,production,14100.0,kb/d,mean of the four weekly values ending at week_end
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,net_imports,2239.2,kb/d,mean of the four weekly values ending at week_end
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,imports,5993.5,kb/d,mean of the four weekly values ending at week_end
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,exports,3754.2,kb/d,mean of the four weekly values ending at week_end
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,refinery_input,17277.8,kb/d,mean of the four weekly values ending at week_end
-flow_4wk_avg,latest week,2026-11-07,2026-12-04,product_supplied,20710.0,kb/d,mean of the four weekly values ending at week_end
+level,latest week,,2026-12-11,commercial_crude_stocks,422481,kb,
+level,latest week,,2026-12-11,spr_crude_stocks,263108,kb,
+level,latest week,,2026-12-11,cushing_crude_stocks,24234,kb,
+level,latest week,,2026-12-11,gasoline_stocks,226344,kb,
+level,latest week,,2026-12-11,distillate_stocks,113340,kb,
+level,latest week,,2026-12-11,crude_total_incl_spr,685589,kb,
+level,latest week,,2026-12-11,wti_week_avg,82.89,$/bbl,
+level,latest week,,2026-12-11,brent_week_avg,93.49,$/bbl,
+level,latest week,,2026-12-11,commercial_stocks_value_at_wti,35.021,$bn,
+level,latest week,,2026-12-11,spr_value_at_wti,21.810,$bn,
+level,latest week,,2026-12-11,commercial_stocks_5y_min,421016,kb,
+level,latest week,,2026-12-11,commercial_stocks_5y_max,440773,kb,
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,production,14142.5,kb/d,mean of the four weekly values ending at week_end
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,net_imports,2271.2,kb/d,mean of the four weekly values ending at week_end
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,imports,5974.5,kb/d,mean of the four weekly values ending at week_end
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,exports,3703.2,kb/d,mean of the four weekly values ending at week_end
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,refinery_input,17340.8,kb/d,mean of the four weekly values ending at week_end
+flow_4wk_avg,latest week,2026-11-14,2026-12-11,product_supplied,20593.5,kb/d,mean of the four weekly values ending at week_end
 window_change,2024,2023-12-29,2024-12-27,d_commercial_stocks,-15464,kb,
 window_change,2024,2023-12-29,2024-12-27,d_spr,39182,kb,
 window_change,2024,2023-12-29,2024-12-27,d_cushing,-12139,kb,
@@ -155,50 +155,50 @@ window_change,2026 H1 (to 30 Jun),2025-12-26,2026-06-26,production_at_wti,207996
 window_change,2026 H1 (to 30 Jun),2025-12-26,2026-06-26,imports_at_wti,92174.5,$mn,
 window_change,2026 H1 (to 30 Jun),2025-12-26,2026-06-26,exports_at_wti,69652.0,$mn,
 window_change,2026 H1 (to 30 Jun),2025-12-26,2026-06-26,refinery_input_at_wti,249854.7,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,d_commercial_stocks,16196,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,d_spr,-58583,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,d_cushing,4825,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,d_gasoline,9269,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,d_distillate,4104,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,production,2237053,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,transfers_to_crude_supply,84294,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,imports,1003723,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,exports,614348,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,refinery_input,2746107,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,unaccounted_for,-7014,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,product_supplied_total_petroleum,3324363,kb,sum of 7 x weekly kb/d
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,balance_residual_sum,12,kb,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,commercial_change_at_wti,1081.8,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,spr_change_at_wti,-4911.6,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,commercial_change_at_brent,945.6,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,spr_change_at_brent,-5302.7,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,unaccounted_for_at_wti,-794.8,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,production_at_wti,201277.4,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,imports_at_wti,90445.6,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,exports_at_wti,55613.3,$mn,
-window_change,2026 Q3 to date,2026-06-26,2026-12-04,refinery_input_at_wti,246785.2,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,d_commercial_stocks,1667,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,d_spr,-146147,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,d_cushing,2379,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,d_gasoline,-11099,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,d_distillate,-10976,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,production,4727072,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,transfers_to_crude_supply,188335,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,imports,2115911,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,exports,1435595,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,refinery_input,5735639,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,unaccounted_for,-4564,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,product_supplied_total_petroleum,7077511,kb,sum of 7 x weekly kb/d
-window_change,2026 to date,2025-12-26,2026-12-04,balance_residual_sum,0,kb,
-window_change,2026 to date,2025-12-26,2026-12-04,commercial_change_at_wti,-828.4,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,spr_change_at_wti,-13409.9,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,commercial_change_at_brent,-786.5,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,spr_change_at_brent,-14356.9,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,unaccounted_for_at_wti,-361.4,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,production_at_wti,409273.9,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,imports_at_wti,182620.1,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,exports_at_wti,125265.2,$mn,
-window_change,2026 to date,2025-12-26,2026-12-04,refinery_input_at_wti,496639.9,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,d_commercial_stocks,14122,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,d_spr,-62547,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,d_cushing,4568,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,d_gasoline,12378,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,d_distillate,4741,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,production,2336467,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,transfers_to_crude_supply,89390,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,imports,1042223,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,exports,644336,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,refinery_input,2866297,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,unaccounted_for,-5880,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,product_supplied_total_petroleum,3463733,kb,sum of 7 x weekly kb/d
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,balance_residual_sum,8,kb,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,commercial_change_at_wti,909.9,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,spr_change_at_wti,-5240.1,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,commercial_change_at_brent,751.7,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,spr_change_at_brent,-5673.3,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,unaccounted_for_at_wti,-700.8,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,production_at_wti,209518.3,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,imports_at_wti,93637.1,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,exports_at_wti,58099.1,$mn,
+window_change,2026 Q3 to date,2026-06-26,2026-12-11,refinery_input_at_wti,256748.2,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,d_commercial_stocks,-407,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,d_spr,-150111,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,d_cushing,2122,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,d_gasoline,-7990,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,d_distillate,-10339,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,production,4826486,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,transfers_to_crude_supply,193431,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,imports,2154411,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,exports,1465583,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,refinery_input,5855829,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,unaccounted_for,-3430,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,product_supplied_total_petroleum,7216881,kb,sum of 7 x weekly kb/d
+window_change,2026 to date,2025-12-26,2026-12-11,balance_residual_sum,-4,kb,
+window_change,2026 to date,2025-12-26,2026-12-11,commercial_change_at_wti,-1000.3,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,spr_change_at_wti,-13738.5,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,commercial_change_at_brent,-980.4,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,spr_change_at_brent,-14727.5,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,unaccounted_for_at_wti,-267.4,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,production_at_wti,417514.7,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,imports_at_wti,185811.5,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,exports_at_wti,127751.1,$mn,
+window_change,2026 to date,2025-12-26,2026-12-11,refinery_input_at_wti,506603.0,$mn,
 world_window,2024,2024-01-01,2024-12-01,implied_net_withdrawal,260.7,mb,
 world_window,2024,2024-01-01,2024-12-01,implied_net_withdrawal_rate,0.712,mb/d,
 world_window,2024,2024-01-01,2024-12-01,implied_net_withdrawal_at_brent,20.376,$bn,
@@ -249,7 +249,7 @@ world_window,2026 full year (Oct-Dec forecast),2026-01-01,2026-12-01,oecd_commer
 world_window,2026 full year (Oct-Dec forecast),2026-01-01,2026-12-01,oecd_commercial_stocks_end,2794.6,mb,
 world_window,2026 full year (Oct-Dec forecast),2026-01-01,2026-12-01,months_historical,11,months,
 world_window,2026 full year (Oct-Dec forecast),2026-01-01,2026-12-01,months_forecast,1,months,
-identity,R1_published_balance,,,n,1300,weeks,"|residual|, kb (n in weeks)"
+identity,R1_published_balance,,,n,1301,weeks,"|residual|, kb (n in weeks)"
 identity,R1_published_balance,,,mean_signed,0.0,kb,"signed mean, kb"
 identity,R1_published_balance,,,max,14,kb,"|residual|, kb (n in weeks)"
 identity,R1_published_balance,,,p50,0,kb,"|residual|, kb (n in weeks)"
@@ -259,7 +259,7 @@ identity,R1_published_balance,,,p99,7,kb,"|residual|, kb (n in weeks)"
 identity,R1_published_balance,,,le7,0.999,share of weeks,"|residual|, kb (n in weeks)"
 identity,R1_published_balance,,,le14,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,R1_published_balance,,,le21,1.000,share of weeks,"|residual|, kb (n in weeks)"
-identity,R2_levels_identity_asserted,,,n,517,weeks,"|residual|, kb (n in weeks)"
+identity,R2_levels_identity_asserted,,,n,518,weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_asserted,,,mean_signed,0.0,kb,"signed mean, kb"
 identity,R2_levels_identity_asserted,,,max,11,kb,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_asserted,,,p50,2,kb,"|residual|, kb (n in weeks)"
@@ -269,7 +269,7 @@ identity,R2_levels_identity_asserted,,,p99,9,kb,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_asserted,,,le7,0.948,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_asserted,,,le14,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_asserted,,,le21,1.000,share of weeks,"|residual|, kb (n in weeks)"
-identity,R2_levels_identity_incl_revision_weeks,,,n,518,weeks,"|residual|, kb (n in weeks)"
+identity,R2_levels_identity_incl_revision_weeks,,,n,519,weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_incl_revision_weeks,,,mean_signed,-0.4,kb,"signed mean, kb"
 identity,R2_levels_identity_incl_revision_weeks,,,max,196,kb,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_incl_revision_weeks,,,p50,2,kb,"|residual|, kb (n in weeks)"
@@ -279,24 +279,24 @@ identity,R2_levels_identity_incl_revision_weeks,,,p99,9,kb,"|residual|, kb (n in
 identity,R2_levels_identity_incl_revision_weeks,,,le7,0.946,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_incl_revision_weeks,,,le14,0.998,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_levels_identity_incl_revision_weeks,,,le21,0.998,share of weeks,"|residual|, kb (n in weeks)"
-identity,R2_since_2023_11_10,,,n,160,weeks,"|residual|, kb (n in weeks)"
+identity,R2_since_2023_11_10,,,n,161,weeks,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,mean_signed,-0.2,kb,"signed mean, kb"
 identity,R2_since_2023_11_10,,,max,11,kb,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,p50,3,kb,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,p90,8,kb,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,p95,8,kb,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,p99,9,kb,"|residual|, kb (n in weeks)"
-identity,R2_since_2023_11_10,,,le7,0.887,share of weeks,"|residual|, kb (n in weeks)"
+identity,R2_since_2023_11_10,,,le7,0.888,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,le14,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_since_2023_11_10,,,le21,1.000,share of weeks,"|residual|, kb (n in weeks)"
-identity,R2_2026,,,n,49,weeks,"|residual|, kb (n in weeks)"
-identity,R2_2026,,,mean_signed,0.0,kb,"signed mean, kb"
+identity,R2_2026,,,n,50,weeks,"|residual|, kb (n in weeks)"
+identity,R2_2026,,,mean_signed,-0.1,kb,"signed mean, kb"
 identity,R2_2026,,,max,9,kb,"|residual|, kb (n in weeks)"
 identity,R2_2026,,,p50,3,kb,"|residual|, kb (n in weeks)"
-identity,R2_2026,,,p90,8,kb,"|residual|, kb (n in weeks)"
+identity,R2_2026,,,p90,7,kb,"|residual|, kb (n in weeks)"
 identity,R2_2026,,,p95,8,kb,"|residual|, kb (n in weeks)"
 identity,R2_2026,,,p99,9,kb,"|residual|, kb (n in weeks)"
-identity,R2_2026,,,le7,0.898,share of weeks,"|residual|, kb (n in weeks)"
+identity,R2_2026,,,le7,0.900,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_2026,,,le14,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_2026,,,le21,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_before_2017_not_asserted,,,n,782,weeks,"|residual|, kb (n in weeks)"
@@ -309,13 +309,13 @@ identity,R2_before_2017_not_asserted,,,p99,1002,kb,"|residual|, kb (n in weeks)"
 identity,R2_before_2017_not_asserted,,,le7,0.785,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_before_2017_not_asserted,,,le14,0.789,share of weeks,"|residual|, kb (n in weeks)"
 identity,R2_before_2017_not_asserted,,,le21,0.795,share of weeks,"|residual|, kb (n in weeks)"
-identity,total_petroleum_identity,,,n,517,weeks,"|residual|, kb (n in weeks)"
+identity,total_petroleum_identity,,,n,518,weeks,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,mean_signed,-0.3,kb,"signed mean, kb"
 identity,total_petroleum_identity,,,max,14,kb,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,p50,3,kb,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,p90,7,kb,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,p95,8,kb,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,p99,11,kb,"|residual|, kb (n in weeks)"
-identity,total_petroleum_identity,,,le7,0.928,share of weeks,"|residual|, kb (n in weeks)"
+identity,total_petroleum_identity,,,le7,0.929,share of weeks,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,le14,1.000,share of weeks,"|residual|, kb (n in weeks)"
 identity,total_petroleum_identity,,,le21,1.000,share of weeks,"|residual|, kb (n in weeks)"
