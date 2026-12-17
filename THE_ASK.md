@@ -30,6 +30,22 @@ principal and append a new entry.
 
 ---
 
+## E-033 · 17 December 2026 — PT4 signed off as a claim; his note on inflation
+
+After the PT4 score was reported (_research/2026-12-11-PT4-Score.md), he replied:
+
+> *"Ok PT4 signed off as claim, the yields rose in the last 6 years also because of raising inflation"*
+
+**Reading notes.** "Signed off as claim" is read as: the PT4 result is accepted as scored (Part 1 consistent now, Part 2
+association not specific, Part 3 forward test running on frozen rules). It changes no rule and no threshold. His second clause
+is an explanation he offers, recorded as his view. The supervisor's reply the same day, for the record: PT4 is about the
+real (inflation-protected) yield, which already nets out expected inflation. On Treasury's own curves, from August 2020 to
+November 2026 the nominal 10-year rose 4.32 points, the real 10-year 3.78 and the 10-year breakeven (nominal minus real) 0.54.
+So inflation expectations explain about an eighth of the nominal rise directly; inflation's larger role runs through the
+policy rate (the Fed's hikes from 2022), which lifts real yields. Not a test; a decomposition of two published series.
+
+---
+
 ## E-032 · 6 December 2026 — the E-031 inflation wording confirmed; pension funds and banks' insurance arms added
 
 The supervisor asked two questions left open by E-031: is the inflation wording right as written, and should "insurers" also
