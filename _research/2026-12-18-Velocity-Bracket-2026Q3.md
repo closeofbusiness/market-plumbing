@@ -84,3 +84,8 @@ All within rounding of the documented values (A to 0.01, B to 0.012).
 
 - Raw API responses: `data/vintages/ofr_hf/ofr_hf_<MNEMONIC>_2026-12-18.json` (seven files, full history).
 - ISLA page as read: `data/vintages/isla/isla_market_data_page_read_2026-12-18.html`.
+
+
+## Outside check (18 Dec)
+
+Muse Spark 1.3 (orchestrator_muse, 108 s, 8 fetches, fence clean) re-read all 21 OFR inputs from the API (all match), recomputed every reading (no difference above 0.005) and found none of five method objections survived (series choice, double counting, carried inputs, dates, scope of the $13trn). It found Singh's Risk.net piece of 12 Jan 2026; the supervisor re-fetched it and read both quoted lines there: the "$13 trillion market" and velocity "near 2.0 for the past decade". Not checked by Muse: the 11 Sep vintage reproduction and the N3/J4 line references (outside its staged file).
