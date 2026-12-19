@@ -7,6 +7,7 @@ measures who holds the two sides, not who paid whom. Needs xlrd (EIA .xls) and o
 
   python3 bin/pull_cftc_cot.py             # pull from the CFTC and the price sources, write every output, print the report
   python3 bin/pull_cftc_cot.py --offline   # rebuild every output from the saved raw files (no network); byte-identical
+  python3 bin/pull_cftc_cot.py --selftest  # the date-rule guard cases (no network, no files)
 Read LICENSING below before committing anything this script writes.
 
 SOURCE. CFTC Public Reporting Environment, Socrata API (https://publicreporting.cftc.gov/resource/<id>.json), no key:
@@ -51,9 +52,22 @@ all long open interest is equal to the aggregate of all short open interest." Wi
   * One-sided only: a class being net long says nothing about who funded it. Zero-sum means the counterparties net out inside the
     market; the dollars that moved were margin and variation margin, which this report does not show.
 
-DATES. Week = the dataset's report date: a Tuesday in 867 of 875 weeks since 2010; eight report dates are the MONDAY instead (2012-12-24,
-2012-12-31, 2017-07-03, 2018-12-24, 2018-12-31, 2020-12-21, 2023-07-03, 2025-11-10). Kept as the CFTC dates them. The script checks there
-is exactly one report in every ISO week, none missing and none doubled, and that the three contracts share the same dates.
+DATES. Until Tuesday 8 Dec 2026, week = the dataset's report date: a Tuesday in 867 of 875 weeks since 2010; eight report dates are the MONDAY
+instead (2012-12-24, 2012-12-31, 2017-07-03, 2018-12-24, 2018-12-31, 2020-12-21, 2023-07-03, 2025-11-10). Kept as the CFTC dates them. Before
+CUTOVER the script checks there is exactly one report in every ISO week, none missing and none doubled (rule unchanged), and that the three
+contracts share the same dates.
+  SEMIWEEKLY SCHEDULE (CFTC press release 9336-26, 14 Dec 2026, https://www.cftc.gov/PressRoom/PressReleases/9336-26): from 16 Dec 2026 the CFTC
+  publishes all COT reports twice a week ("data from Monday will publish Wednesday, and data from Wednesday will publish Friday"). The first
+  new report is as of Monday 14 Dec 2026, the next as of Wednesday 16 Dec; there is no Tuesday 15 Dec report. The raw files keep every row.
+  From CUTOVER = 2026-12-14 the validator requires every date to be a Monday or a Wednesday, at most one of each per ISO week, and no ISO
+  week missing from CUTOVER's week (the week after Tuesday 8 Dec) to the latest date; anything else raises. The WEEKLY SERIES every output and
+  statistic uses stays one observation per ISO week: the existing date before CUTOVER, the WEDNESDAY as-of report from CUTOVER (a week with only
+  a Monday report uses it and prints a WARNING). Monday as-of reports from CUTOVER are written, positions only, to
+  data/cftc_cot/monday_asof_reports.csv and enter no statistic. Prices follow the as-of date used (Wednesday after CUTOVER), by the same
+  carry-back rule as below. The week-to-week change 8 Dec to 16 Dec spans 8 days, not 7.
+  Weeks are grouped by ISO week computed from report_date only, never by the CFTC's yyyy_report_week_ww label (it calls 14 Dec "Report Week 50",
+  the same as 8 Dec). The CFTC's change_in_* fields are not read: after CUTOVER they are moves since the previous semiweekly report, not weekly moves;
+  every change here is computed from levels on the weekly series.
 
 PHYSICAL UNITS (constants below). Gold: 1 troy ounce = 31.1034768 g exactly, so 1 contract = 100 oz = 3.11034768 kg. Copper: 1 pound =
 0.45359237 kg exactly, so 1 contract = 25,000 lb = 11.33980925 metric tonnes. WTI: 1 contract = 1,000 barrels (no tonnes: density varies).
@@ -71,7 +85,7 @@ LICENSING (supervisor decision, 12 Oct 2026). The repository is public and the p
   (4) The public outputs are a function of the CFTC and EIA raw files alone, so they are byte-identical whether or not the sponsor files
       are present. Every run ends by checking that no public file carries a gold or copper price or dollar column and stops if one does.
 
-DOLLARS. Exposure at a report date = net contracts x units per contract x that week's price. Price per week, on the report date (Tuesday),
+DOLLARS. Exposure at a report date = net contracts x units per contract x that week's price. Price per week, on the report date (Tuesday; from CUTOVER the Wednesday as-of date, release 9336-26),
 carried back to the last earlier day only where the source has no quote that day (the lag in days is a ledger column; the script stops
 if it exceeds 5 days). Gold and copper dollars exist only in the local derived/ files (see LICENSING); WTI dollars are public:
   gold    GLD "Total Net Asset Value in the Trust" / "Total Ounces of Gold in the Trust", $ per troy ounce, from the SPDR Gold Shares
@@ -94,7 +108,7 @@ if it exceeds 5 days). Gold and copper dollars exist only in the local derived/ 
   check   Each daily series is averaged by month and compared with the World Bank Commodity Price Data ("Pink Sheet"), monthly xlsx,
           which the script finds from https://www.worldbank.org/en/research/commodity-markets: gold (LBMA PM), copper (LME cash), WTI.
           Asserted: mean absolute difference <= 1%, maximum <= 5%; the actual figures are printed in the full report and written to derived/price_crosscheck.csv (local).
-  TIMING. COT positions are as of Tuesday's close of business. None of the three price sources is stamped at that moment: the GLD NAV column
+  TIMING. COT positions are as of Tuesday's close of business (from CUTOVER 2026-12-14: Wednesday's, in the weekly series; see DATES). None of the three price sources is stamped at that moment: the GLD NAV column
   is headed 10:30am New York (so about the London PM fix), the LME cash price is a London official price, and the EIA file states no time. The
   offsets are hours, not days, but they put part of Tuesday's move in the "next week" return and so slightly blur the same-week / next-week test.
 
@@ -125,6 +139,7 @@ PUBLIC (a function of the CFTC and EIA raw files alone):
                                            52 weeks and since end-2023; contracts, physical units and share of open interest, all contracts
   data/cftc_cot/wti_usd_checkpoints.csv, wti_usd_windows.csv   WTI price, dollars and the chained and endpoint volume/price/cross split
   data/cftc_cot/leadlag.csv (WTI only), report.txt (gold and copper dollar figures stripped; without the mode line)
+  data/cftc_cot/monday_asof_reports.csv                   Monday as-of reports from 2026-12-14, outside the weekly series (positions only)
   data/cftc_cot/raw/*.csv, eia_RWTCd.xls, MANIFEST.tsv    the exact CFTC rows and EIA file pulled (public domain; --offline rebuilds from them)
 LOCAL ONLY, gitignored, written when the sponsor files are present (data/vintages/cot_prices/):
   *.xlsx, westmetall_*.html                                the third-party price files (inputs)
@@ -328,8 +343,45 @@ def toint(r, c):
     return int(v)
 
 
+CUTOVER = "2026-12-14"      # CFTC release 9336-26 (14 Dec 2026): from 16 Dec COT reports publish twice a week; first semiweekly as-of date is Monday 14 Dec
+
+
+def split_report_dates(ds, label=""):
+    """Check one contract's report dates (sorted ISO strings) and split them. Fails closed (AssertionError).
+    Before CUTOVER: Tuesday or Monday, exactly one per ISO week, no week missing (the original rule, unchanged).
+    From CUTOVER: Monday or Wednesday only, at most one of each per ISO week, no ISO week missing from CUTOVER's week to the latest date,
+    and the first week must be CUTOVER's own, directly after the last pre-CUTOVER week.
+    Returns (weekly, monday_extra, monday_fallback): weekly = the one-per-ISO-week analytic dates (the existing date before CUTOVER; the Wednesday
+    as-of report from CUTOVER); monday_extra = every Monday as-of report from CUTOVER on (kept apart, outside the weekly series);
+    monday_fallback = post-CUTOVER weeks that have only a Monday report, which then stands in for the week (marked by the caller)."""
+    D = datetime.date.fromisoformat; mon = lambda x: D(x) - datetime.timedelta(days=D(x).weekday())
+    pre = [x for x in ds if x < CUTOVER]; post = [x for x in ds if x >= CUTOVER]
+    assert all(D(x).weekday() in (0, 1) for x in pre), f"{label}: a report date before {CUTOVER} is neither a Tuesday nor a Monday"
+    gaps = [(a, b) for a, b in zip(pre, pre[1:]) if (mon(b) - mon(a)).days != 7]            # one report per ISO week, none missing
+    assert not gaps, f"{label}: gaps or doubled weeks in the weekly series: {gaps[:5]}"
+    assert all(D(x).weekday() in (0, 2) for x in post), f"{label}: a report date from {CUTOVER} is neither a Monday nor a Wednesday"
+    weeks = {}
+    for x in post: weeks.setdefault(mon(x), []).append(x)
+    for m, xs in weeks.items():
+        assert len({D(x).weekday() for x in xs}) == len(xs), f"{label}: more than one Monday or Wednesday report in the week of {m}: {xs}"
+    if post:
+        ms = sorted(weeks); c0 = mon(CUTOVER)
+        assert ms[0] == c0, f"{label}: first semiweekly week is {ms[0]}, expected the week of {c0}"
+        assert all((b - a).days == 7 for a, b in zip(ms, ms[1:])), f"{label}: a week is missing from the semiweekly series: {ms}"
+        if pre: assert (c0 - mon(pre[-1])).days == 7, f"{label}: gap between the last pre-{CUTOVER} report {pre[-1]} and the week of {c0}"
+    weekly, extra, fallback = list(pre), [], []
+    for m in sorted(weeks):
+        xs = weeks[m]; w = [x for x in xs if D(x).weekday() == 2]; mo = [x for x in xs if D(x).weekday() == 0]
+        extra += mo
+        if w: weekly.append(w[0])
+        else: weekly.append(mo[0]); fallback.append(mo[0])
+    return weekly, extra, fallback
+
+
 def validate(raw):
-    """Hard checks on the pulled rows; raises on any failure. Returns (by[kind][slug][date] -> row with ints, stats)."""
+    """Hard checks on the pulled rows; raises on any failure. Returns (by[kind][slug][date] -> row with ints, stats, mon_rows, fallback). by holds
+    the weekly series only (one per ISO week; from CUTOVER the Wednesday report); mon_rows = same shape for Monday as-of reports from CUTOVER;
+    fallback = post-CUTOVER weeks with only a Monday report (used in by, flagged). Identities are checked on every row."""
     code2slug = {c["code"]: c["slug"] for c in CONTRACTS}
     by = {k: {s: {} for s in SLUGS} for k in KINDS}
     stat = {k: dict(rows=0, max_long=0, max_short=0, max_net=0, max_tot_long=0, max_tot_short=0, max_nr_long=0, max_nr_short=0) for k in KINDS}
@@ -347,11 +399,7 @@ def validate(raw):
         for s, d in by[kind].items():
             ds = sorted(d); cfg = CBY[s]
             assert ds and ds[0] >= START, (kind, s, ds[:1])
-            wd = {x: datetime.date.fromisoformat(x).weekday() for x in ds}
-            assert all(v in (0, 1) for v in wd.values()), f"{kind} {s}: a report date is neither a Tuesday nor a Monday"
-            mon = lambda x: datetime.date.fromisoformat(x) - datetime.timedelta(days=wd[x])
-            gaps = [(a, b) for a, b in zip(ds, ds[1:]) if (mon(b) - mon(a)).days != 7]
-            assert not gaps, f"{kind} {s}: gaps or doubled weeks in the weekly series: {gaps[:5]}"
+            split_report_dates(ds, f"{kind} {s}")                                                  # raises on any date-rule violation
             tol_side, tol_net = tol[kind]
             for x in ds:
                 r = d[x]
@@ -379,7 +427,10 @@ def validate(raw):
         assert len({frozenset(by[kind][s]) for s in SLUGS}) == 1, f"{kind}: the three contracts do not share the same report dates"
     assert set(by["fo"]["gold"]) == set(by["combined"]["gold"]), "futures-only and combined do not share the same report dates"
     for k in ("fo",): assert all(stat[k][m] == 0 for m in stat[k] if m.startswith("max_")), "futures-only identities must be exact"
-    return by, stat
+    weekly, extra, fallback = split_report_dates(sorted(by["fo"]["gold"]), "gold")
+    mon_rows = {k: {s: {x: by[k][s][x] for x in extra} for s in SLUGS} for k in KINDS}                     # Monday as-of reports from CUTOVER: kept apart
+    by = {k: {s: {x: by[k][s][x] for x in weekly} for s in SLUGS} for k in KINDS}                          # the weekly series: one observation per ISO week
+    return by, stat, mon_rows, fallback
 
 
 def load_gld():
@@ -541,6 +592,20 @@ def window(rows, i0, i1, U):
 
 
 # ---------------------------------------------------------------- outputs
+def write_monday(mon_rows, dates):
+    """Monday as-of reports from CUTOVER on, kept OUT of the weekly series and every statistic. Positions only (no prices, so nothing licensed)."""
+    rows = []
+    for kind in KINDS:
+        for c in CONTRACTS:
+            for x, r in sorted(mon_rows[kind][c["slug"]].items()):
+                rows.append({"report_date": x, "weekly_series_date": min(d for d in dates if d >= x), "kind": kind, "contract": c["slug"],
+                             "mm_long": r["mm_long"], "mm_short": r["mm_short"], "mm_net": r["mm_long"] - r["mm_short"], "open_interest": r["oi"]})
+    os.makedirs(OUT, exist_ok=True)
+    with open(os.path.join(OUT, "monday_asof_reports.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=["report_date", "weekly_series_date", "kind", "contract", "mm_long", "mm_short", "mm_net", "open_interest"])
+        w.writeheader(); w.writerows(rows)
+
+
 def hist(name, pairs, nd=None, base=HIST):
     os.makedirs(base, exist_ok=True)
     with open(os.path.join(base, f"cftc_cot_{name}.csv"), "w", encoding="utf-8", newline="") as fh:
@@ -866,10 +931,44 @@ def check_public():
     return len(files)
 
 
+def selftest():
+    """Guard cases for the date rule (no network, no files). Run: python3 bin/<this script> --selftest"""
+    D = datetime.date; tue = [(D(2026, 10, 6) + datetime.timedelta(days=7 * i)).isoformat() for i in range(10)]      # Tue 6 Oct .. Tue 8 Dec
+    assert tue[-1] == "2026-12-08"
+    real = tue + ["2026-12-14", "2026-12-16"]                                                                         # the real transition
+    def fails(ds, why):
+        try: split_report_dates(ds, "t")
+        except AssertionError as e: print(f"  ok  {why}: raised: {e}"); return
+        raise SystemExit(f"SELFTEST FAILED: {why} did not raise")
+    w, ex, fb = split_report_dates(real, "t")
+    assert w == tue + ["2026-12-16"] and ex == ["2026-12-14"] and fb == [], (w, ex, fb)
+    print("  ok  (a) real semiweekly dates pass; the week of 14 Dec uses 2026-12-16, Monday 2026-12-14 is kept apart")
+    w, ex, fb = split_report_dates(tue + ["2026-12-14"], "t"); assert w[-1] == "2026-12-14" and fb == ["2026-12-14"]
+    print("  ok  (a2) a Monday-only latest week passes and is returned as a fallback week")
+    w, ex, fb = split_report_dates(real + ["2026-12-21", "2026-12-23"], "t"); assert w[-2:] == ["2026-12-16", "2026-12-23"] and ex == ["2026-12-14", "2026-12-21"]
+    print("  ok  (a3) a second semiweekly week passes")
+    fails(real + ["2026-12-16"], "(b) a second Wednesday report in one post-cutover week")
+    fails(real + ["2026-12-14"], "(b2) a second Monday report in one post-cutover week")
+    fails(tue + ["2026-12-14", "2026-12-15"], "(c) a post-cutover Tuesday (15 Dec)")
+    fails(tue + ["2026-12-14", "2026-12-18"], "(c2) a post-cutover Friday (18 Dec)")
+    fails(real + ["2026-12-28"], "(d) a post-cutover week missing (week of 21 Dec)")
+    fails(tue + ["2026-12-21", "2026-12-23"], "(d2) the week of 14 Dec missing entirely")
+    fails(tue[:-1] + ["2026-12-14", "2026-12-16"], "(d3) the transition week of 7 Dec missing")
+    fails(tue[:3] + tue[4:], "(e1) a pre-cutover week missing")
+    fails(tue + ["2026-12-09"], "(e2) a pre-cutover-style Wednesday... 9 Dec is before cutover")
+    fails(tue[:5] + ["2026-11-09"] + tue[5:], "(e3) a pre-cutover doubled week (Tuesday and Monday in one ISO week)")
+    fails(tue[:5] + ["2026-11-06"] + tue[5:], "(e4) a pre-cutover Friday")
+    w, _, _ = split_report_dates(tue[:3] + ["2026-10-26"] + tue[4:], "t"); assert len(w) == 10 and not any(x >= CUTOVER for x in w)
+    print("  ok  (e5) a pre-cutover Monday holiday-week report still passes")
+    print("selftest passed")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--offline", action="store_true", help="rebuild from the saved raw files; no network")
+    ap.add_argument("--selftest", action="store_true", help="run the date-rule guard cases (no network, no files) and exit")
     a = ap.parse_args()
+    if a.selftest: return selftest()
     head = "CFTC Disaggregated COT ledger: COMEX gold, NYMEX WTI, COMEX copper" + (" (offline, from the saved snapshot)" if a.offline else "")
     print(head)
     if not a.offline:
@@ -877,7 +976,9 @@ def main():
     nfiles, missing, listed = verify_manifest()
     print(f"raw snapshot: {nfiles} files match the sha256 in {os.path.relpath(MANIFEST, ROOT)}" + (f"; {len(missing)} third-party files absent" if missing else ""))
     avail = availability(missing, listed)
-    by, stat = validate(load_raw())
+    by, stat, mon_rows, fallback = validate(load_raw())
+    write_monday(mon_rows, sorted(by['fo']['gold']))
+    for x in fallback: print(f"WARNING: week of {x} has only a Monday report; it stands in for that week in the weekly series (as-of Monday, not Wednesday).")
     series, aux = load_prices(avail)
     dates = sorted(by["fo"]["gold"])
     px = {s: attach_prices(dates, series[s], s) for s in series}
