@@ -1,0 +1,20 @@
+market,row,2023,2024,2025,2026Q1,2026Q2,2026Q3
+Treasury,Money market funds,1205.5,725.4,523.0,-91.4,-145.2,202.8
+Treasury,Households + nonprofits,782.1,17.2,246.2,-6.4,200.3,23.4
+Treasury,Rest of world,728.2,630.2,545.0,133.0,21.4,180.5
+Treasury,Federal Reserve,-740.9,-515.3,-82.8,156.2,97.8,67.6
+Treasury,Banks (private depository),-100.1,197.4,202.7,95.4,-4.1,69.9
+Treasury,Mutual funds + ETFs + closed-end,117.4,208.0,256.7,134.7,76.4,80.8
+Treasury,Insurers + pensions (incl. S&L retirement),174.0,208.9,104.3,76.5,1.0,59.7
+Treasury,Broker-dealers,108.0,130.2,71.2,81.1,-51.3,-32.9
+Treasury,"State & local govts, GSEs, corporates, other",110.7,306.2,61.0,-10.1,38.7,82.2
+Treasury,"Net issuance (Federal government liability, = all-sector absorption)",2381.6,1912.9,1930.2,571.9,236.7,739.4
+Treasury,"All-sector check (holder side, Treasury securities asset)",2381.6,1912.9,1930.2,571.9,236.7,739.4
+Treasury,[diagnostic] sum of 9 buyer rows,2384.9,1908.2,1927.3,569.0,235.0,734.0
+Equity,All sectors (total net issuance),30.8,907.2,1172.5,448.1,577.9,296.7
+Equity,"Nonfinancial corporate business (issuer, net buybacks)",-605.1,-397.8,-347.0,54.5,60.8,-137.0
+Equity,Households and nonprofit organizations (holder),436.6,1335.4,953.3,522.1,178.9,77.4
+Equity,Exchange-traded funds (holder),400.2,840.4,957.5,268.9,391.2,311.4
+Equity,Rest of the world (holder),50.1,178.7,645.4,-23.3,406.8,193.8
+Equity,Mutual funds (holder),-319.3,-514.6,-1073.8,-247.6,-222.9,-255.7
+Equity,"Hedge funds, domestic (holder)",-81.9,-1.3,-15.1,-31.6,-11.0,-40.5

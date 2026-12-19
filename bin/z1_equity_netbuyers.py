@@ -9,6 +9,9 @@ each quarter, and who sold.
 USAGE
     python3 z1_equity_netbuyers.py current        # use the release currently
                                                     # posted at /releases/z1/current/
+    python3 z1_equity_netbuyers.py --release 2026Q3 --zip PATH/z1_csv_files.zip --outdir DIR
+                                                   # offline: local zip, no HTTP, writes
+                                                   # netbuyers_{quarterly,periods}_<release>.csv
     python3 z1_equity_netbuyers.py 20260911        # pin to a specific dated
                                                     # release folder (vintage)
 
@@ -188,7 +191,7 @@ def fetch_and_save(url, dest: Path, timeout=60):
     status, data = throttled_get(url, timeout=timeout)
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(data)
-    print(f"  fetched {url} -> {dest.relative_to(SCRIPT_DIR)} "
+    print(f"  fetched {url} -> {dest} "
           f"(HTTP {status}, {len(data):,} bytes)")
     return data
 
@@ -370,11 +373,57 @@ def r3(x):
     return None if x is None else round(x, 3)
 
 
-def main(arg):
-    release_info = resolve_release(arg)
-    flow_new, flow_old, stock_new, stock_old = resolve_table_codes(
-        release_info["base_url"]
-    )
+def resolve_table_codes_from_zip(zip_path):
+    """Offline variant of resolve_table_codes: the zip's own data dictionaries carry the table
+    label ("F51.1.t Corporate equities") in column 4, so the table is still found by TITLE."""
+    flow_new = stock_new = None
+    with zipfile.ZipFile(zip_path) as zf:
+        for name in sorted(zf.namelist()):
+            if not name.startswith("data_dictionary/F51_"):
+                continue
+            first = zf.read(name).decode("utf-8", errors="replace").splitlines()[0].split("\t")
+            if len(first) >= 4 and first[3].strip().lower().endswith("corporate equities"):
+                code = first[3].split()[0]
+                if name.endswith(("_t.txt", "_t_tu.txt")) and code.endswith(".t"):
+                    flow_new = code
+                elif name.endswith("_s.txt") and code.endswith(".s"):
+                    stock_new = code
+    if not flow_new or not stock_new:
+        raise SystemExit("Could not find the 'Corporate equities' tables in the zip's data dictionaries")
+    print(f"  flow table : new={flow_new}  level table: new={stock_new} (from the zip's data dictionaries)")
+    return flow_new, "n/a", stock_new, "n/a"
+
+
+def extract_from_local_zip(zip_path, wanted_filebases):
+    print(f"Step 3: extracting from local zip {zip_path} (no HTTP requests) ...")
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    DICT_DIR.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(zip_path) as zf:
+        names = set(zf.namelist())
+        for fb in wanted_filebases:
+            csv_member = f"csv/{fb}.csv"
+            dict_member = f"data_dictionary/{fb}.txt"
+            if csv_member not in names:
+                raise SystemExit(f"Expected member {csv_member!r} not found in {zip_path} -- stopping rather than guessing.")
+            (RAW_DIR / f"{fb}.csv").write_bytes(zf.read(csv_member))
+            if dict_member in names:
+                (DICT_DIR / f"{fb}.txt").write_bytes(zf.read(dict_member))
+
+
+def main(arg, zip_path=None, release=None, outdir=None):
+    global RAW_DIR, DICT_DIR
+    if zip_path:
+        import tempfile
+        RAW_DIR = Path(tempfile.mkdtemp(prefix="z1_equity_"))
+        DICT_DIR = RAW_DIR / "data_dictionary"
+        release_info = {"base_url": None, "release_date": None, "vintage": release, "folder_date": None}
+        print(f"Offline mode: zip={zip_path} release={release}; extracting to {RAW_DIR}")
+        flow_new, flow_old, stock_new, stock_old = resolve_table_codes_from_zip(zip_path)
+    else:
+        release_info = resolve_release(arg)
+        flow_new, flow_old, stock_new, stock_old = resolve_table_codes(
+            release_info["base_url"]
+        )
     if flow_old.upper() not in ("F.224",) or stock_old.upper() not in ("L.224",):
         print(f"  NOTE: old-style codes resolved to {flow_old}/{stock_old} "
               f"(this script does not assume F.224/L.224 either -- it always "
@@ -386,7 +435,10 @@ def main(arg):
 
     reval_filebases = sorted({v["filebase"] for v in REVAL_SOURCES.values()})
     wanted = [flow_fb, flow_tu_fb, stock_fb] + reval_filebases
-    download_and_extract_zip(release_info["base_url"], wanted)
+    if zip_path:
+        extract_from_local_zip(zip_path, wanted)
+    else:
+        download_and_extract_zip(release_info["base_url"], wanted)
 
     print("Step 4: parsing data dictionaries and classifying lines ...")
     flow_dict_rows = parse_data_dictionary(DICT_DIR / f"{flow_tu_fb}.txt")
@@ -565,7 +617,10 @@ def main(arg):
 
     # ---- Write netbuyers_quarterly.csv ------------------------------------
     print("Step 8: writing netbuyers_quarterly.csv ...")
-    out_q = SCRIPT_DIR / "netbuyers_quarterly.csv"
+    out_dir = Path(outdir) if outdir else SCRIPT_DIR
+    out_dir.mkdir(parents=True, exist_ok=True)
+    sfx = f"_{release}" if release else ""
+    out_q = out_dir / f"netbuyers_quarterly{sfx}.csv"
     with out_q.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["quarter", "sector", "role", "flow_bn", "level_bn",
@@ -573,11 +628,11 @@ def main(arg):
         for date, sid, role, sector, flow_bn, level_bn, reval_bn in records:
             w.writerow([date, sector, role, r3(flow_bn), r3(level_bn),
                         r3(reval_bn), sid])
-    print(f"  wrote {out_q.relative_to(SCRIPT_DIR)} ({len(records)} rows)")
+    print(f"  wrote {out_q} ({len(records)} rows)")
 
     # ---- Period aggregation and netbuyers_periods.csv ---------------------
     print("Step 9: period aggregation ...")
-    out_p = SCRIPT_DIR / "netbuyers_periods.csv"
+    out_p = out_dir / f"netbuyers_periods{sfx}.csv"
     period_rows = []
     for label, p_start, p_end_nominal in PERIODS:
         p_end = p_end_nominal if p_end_nominal is not None else last_date
@@ -659,7 +714,7 @@ def main(arg):
                     "delta_level_bn", "sum_reval_bn", "rank_buyer",
                     "net_seller"])
         w.writerows(period_rows)
-    print(f"  wrote {out_p.relative_to(SCRIPT_DIR)} ({len(period_rows)} rows)")
+    print(f"  wrote {out_p} ({len(period_rows)} rows)")
 
     # ---- Period summary printed for the record ----------------------------
     print("Step 10: period summary (top 5 net buyers, all net sellers, "
@@ -719,5 +774,14 @@ def main(arg):
 
 
 if __name__ == "__main__":
-    release_arg = sys.argv[1] if len(sys.argv) > 1 else "current"
-    main(release_arg)
+    import argparse
+    ap = argparse.ArgumentParser(description="Equity net-buyer table from Z.1 (see module docstring).")
+    ap.add_argument("release_arg", nargs="?", default="current",
+                    help="'current' or YYYYMMDD (online mode; writes bin/netbuyers_*.csv as before)")
+    ap.add_argument("--release", help="e.g. 2026Q3: offline mode, names outputs netbuyers_*_<release>.csv")
+    ap.add_argument("--zip", help="local Z.1 bulk zip: offline mode, no HTTP requests (needs --release)")
+    ap.add_argument("--outdir", help="output directory (default: bin/)")
+    a = ap.parse_args()
+    if a.zip and not a.release:
+        ap.error("--zip needs --release")
+    main(a.release_arg, zip_path=a.zip, release=a.release, outdir=a.outdir)
