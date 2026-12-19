@@ -8,9 +8,9 @@ It records balances at Wednesday closes only; it does not show why they changed,
 
 ## The sign, and the trap
 
-Positive means the US offices owe their related foreign offices, net. Negative means they are owed, net. **The line for domestically chartered banks is negative (-483.5 $bn on 2026-10-07, vintage 2026-12-11) and is not the foreign banks' line.** Read the `FRI` rows for the foreign banks. The foreign-related line was itself negative on 755 weeks of its history from 1973-01-03, the last on 2011-06-15, so the sign alone does not tell a reader which group a number belongs to. The groups are told apart by the series group code (which the script asserts on every series) and by domestic line 40 being larger than foreign-related line 40 on every week; the accounting identity below holds for both groups and does not tell them apart.
+Positive means the US offices owe their related foreign offices, net. Negative means they are owed, net. **The line for domestically chartered banks is negative (-483.4 $bn on 2026-10-07, vintage 2026-12-18) and is not the foreign banks' line.** Read the `FRI` rows for the foreign banks. The foreign-related line was itself negative on 755 weeks of its history from 1973-01-03, the last on 2011-06-15, so the sign alone does not tell a reader which group a number belongs to. The groups are told apart by the series group code (which the script asserts on every series) and by domestic line 40 being larger than foreign-related line 40 on every week; the accounting identity below holds for both groups and does not tell them apart.
 
-The Board's footnote 24 says: "Excludes the due-from position with related foreign offices which is included in line 38." The line is the balance-sheet residual of the liabilities side: line 38 = line 40 (total liabilities) - (line 34 deposits + line 37 borrowings + line 39 other liabilities). Worked example, foreign-related institutions, NSA, 2026-10-07 (vintage 2026-12-11, usd_mn): 3,641,629 - (1,611,429 + 981,815 + 211,884) = 836,501. Domestically chartered banks on the same date: 19,890,200 - (18,123,534 + 1,371,836 + 878,360) = -483,530.
+The Board's footnote 24 says: "Excludes the due-from position with related foreign offices which is included in line 38." The line is the balance-sheet residual of the liabilities side: line 38 = line 40 (total liabilities) - (line 34 deposits + line 37 borrowings + line 39 other liabilities). Worked example, foreign-related institutions, NSA, 2026-10-07 (vintage 2026-12-18, usd_mn): 3,635,261 - (1,598,114 + 980,547 + 208,383) = 848,217. Domestically chartered banks on the same date: 19,904,282 - (18,135,129 + 1,368,616 + 883,966) = -483,429.
 
 ## What the line contains
 
@@ -22,7 +22,7 @@ The paths are split at every published break: 6 April 2022 (allowances moved int
 
 ## Endpoints of the multi-year changes
 
-Multi-year changes run between named ordinary Wednesdays: the Wednesday between the 8th and the 14th of February or August, each at least 39 days from any quarter-end day. The endpoints are 2024-02-14, 2025-02-12, 2026-02-11, 2026-08-12. The reason: the weeks around quarter-ends swing, so an endpoint on such a week would put a quarter-end move into a multi-year change. `Lo`, the latest Wednesday at least 7 days from every quarter-end day and not a break week, is 2026-12-02; it is printed in `summary.csv` and never used as an endpoint.
+Multi-year changes run between named ordinary Wednesdays: the Wednesday between the 8th and the 14th of February or August, each at least 39 days from any quarter-end day. The endpoints are 2024-02-14, 2025-02-12, 2026-02-11, 2026-08-12. The reason: the weeks around quarter-ends swing, so an endpoint on such a week would put a quarter-end move into a multi-year change. `Lo`, the latest Wednesday at least 7 days from every quarter-end day and not a break week, is 2026-12-09; it is printed in `summary.csv` and never used as an endpoint.
 
 ## Quarter-ends
 
@@ -33,8 +33,8 @@ Only quarter-end days that are themselves Wednesdays count as observations; sinc
 | 2020Q3 | 2020-09-30 | 178,366.0 | 3,149.0 | -13,628.0 | -182,639.0 | -9,995.0 | 4,981.0 |
 | 2021Q1 | 2021-03-31 | 145,720.0 | 33,566.0 | -20,422.0 | -328,851.0 | -66,516.0 | 34,170.0 |
 | 2021Q2 | 2021-06-30 | 162,131.0 | -31,818.0 | 16,178.0 | -301,253.0 | -60,621.0 | -23,707.0 |
-| 2025Q4 | 2025-12-31 | 869,545.0 | 24,169.0 | -36,596.0 | -387,307.0 | 20,389.0 | -40,117.0 |
-| 2026Q3 | 2026-09-30 | 855,664.0 | -22,242.0 | -19,163.0 | -502,581.0 | 25,081.0 | 19,051.0 |
+| 2025Q4 | 2025-12-31 | 869,457.0 | 23,608.0 | -36,551.0 | -387,307.0 | 20,389.0 | -40,117.0 |
+| 2026Q3 | 2026-09-30 | 867,531.0 | -21,453.0 | -19,314.0 | -502,477.0 | 25,109.0 | 19,048.0 |
 
 Wednesday levels cannot show a position that is not held at a Wednesday close. When the quarter-end day falls before the Wednesday (a negative offset in `quarter_ends.csv`), the day sits in the change that ends one week after that Wednesday, so the table below gives both changes and marks which one contains the quarter-end day. Two quarters, 2019Q3 and 2022Q1, have a change that ends on a break week.
 
@@ -63,43 +63,43 @@ The other frozen-set quarters (2019Q1 to 2026Q3), usd_mn: the change that contai
 | 2024Q2 | 2024-06-30 | 2024-07-03 | 3 | 11,180.0 | 20,879.0 | no | -20,382.0 | 3,023.0 | no |
 | 2024Q3 | 2024-09-30 | 2024-10-02 | 2 | -15,395.0 | -9,566.0 | no | -36,341.0 | 22,966.0 | no |
 | 2024Q4 | 2024-12-31 | 2025-01-01 | 1 | 23,827.0 | 85,274.0 | no | -1,464.0 | -42,023.0 | no |
-| 2025Q1 | 2025-03-31 | 2025-04-02 | 2 | -61,797.0 | 61,436.0 | no | 28,314.0 | 71.0 | no |
-| 2025Q2 | 2025-06-30 | 2025-07-02 | 2 | -121,760.0 | 75,975.0 | no | -3,365.0 | -12,685.0 | no |
-| 2025Q3 | 2025-09-30 | 2025-10-01 | 1 | -43,294.0 | 14,602.0 | no | 537.0 | 35,672.0 | no |
-| 2026Q1 | 2026-03-31 | 2026-04-01 | 1 | -27,820.0 | 40,540.0 | no | -8,069.0 | 4,772.0 | no |
-| 2026Q2 | 2026-06-30 | 2026-07-01 | 1 | 892.0 | 10,076.0 | no | -13,878.0 | 38,100.0 | no |
+| 2025Q1 | 2025-03-31 | 2025-04-02 | 2 | -61,797.0 | 61,437.0 | no | 28,314.0 | 71.0 | no |
+| 2025Q2 | 2025-06-30 | 2025-07-02 | 2 | -121,223.0 | 75,992.0 | no | -3,365.0 | -12,685.0 | no |
+| 2025Q3 | 2025-09-30 | 2025-10-01 | 1 | -43,192.0 | 14,600.0 | no | 537.0 | 35,672.0 | no |
+| 2026Q1 | 2026-03-31 | 2026-04-01 | 1 | -27,894.0 | 40,641.0 | no | -8,078.0 | 4,772.0 | no |
+| 2026Q2 | 2026-06-30 | 2026-07-01 | 1 | 977.0 | 10,955.0 | no | -13,877.0 | 38,107.0 | no |
 
 A blank cell is a change that ends on a break week: it spans the break (2 October 2019 for 2019Q3, 6 April 2022 for 2022Q1), so no change is shown; the `break` column says yes for that quarter.
 
 ## Latest levels
 
-Latest week 2026-12-02, vintage 2026-12-11 (usd_mn; the share is line 38 as a percentage of the same group's line 40, total liabilities, on the same Wednesday).
+Latest week 2026-12-09, vintage 2026-12-18 (usd_mn; the share is line 38 as a percentage of the same group's line 40, total liabilities, on the same Wednesday).
 
 | group | line 38 | line 40 | share of line 40 (%) |
 |---|---:|---:|---:|
-| FRI | 851,695.0 | 3,592,999.0 | 23.70 |
-| DOM | -445,123.0 | 20,259,111.0 | -2.20 |
-| ALL | 406,572.0 | 23,852,110.0 | 1.70 |
+| FRI | 890,016.0 | 3,691,199.0 | 24.11 |
+| DOM | -431,594.0 | 20,302,775.0 | -2.13 |
+| ALL | 458,422.0 | 23,993,974.0 | 1.91 |
 
 Changes between the named Wednesdays (usd_mn; the share is the change as a percentage of the group's line 40 on the starting Wednesday):
 
 | group | window | start | end | change | share of start line 40 (%) | minimum to maximum inside the window |
 |---|---|---:|---:|---:|---:|---|
 | FRI | 2024-02-14 to 2025-02-12 | 704,646.0 | 849,074.0 | 144,428.0 | 4.43 | 597,393.0 (2024-05-01) to 870,138.0 (2025-02-05) |
-| FRI | 2025-02-12 to 2026-02-11 | 849,074.0 | 809,580.0 | -39,494.0 | -1.20 | 736,353.0 (2025-10-29) to 1,007,566.0 (2025-07-23) |
-| FRI | 2026-02-11 to 2026-08-12 | 809,580.0 | 798,034.0 | -11,546.0 | -0.34 | 798,034.0 (2026-08-12) to 924,371.0 (2026-04-08) |
+| FRI | 2025-02-12 to 2026-02-11 | 849,074.0 | 809,730.0 | -39,344.0 | -1.19 | 736,824.0 (2025-10-29) to 1,008,125.0 (2025-07-23) |
+| FRI | 2026-02-11 to 2026-08-12 | 809,730.0 | 804,361.0 | -5,369.0 | -0.16 | 804,361.0 (2026-08-12) to 924,822.0 (2026-04-08) |
 | DOM | 2024-02-14 to 2025-02-12 | -360,685.0 | -400,102.0 | -39,417.0 | -0.22 | -445,311.0 (2024-10-02) to -341,174.0 (2024-12-25) |
 | DOM | 2025-02-12 to 2026-02-11 | -400,102.0 | -417,299.0 | -17,197.0 | -0.10 | -442,060.0 (2025-03-26) to -331,894.0 (2025-11-19) |
-| DOM | 2026-02-11 to 2026-08-12 | -417,299.0 | -466,103.0 | -48,804.0 | -0.26 | -507,294.0 (2026-07-01) to -386,424.0 (2026-02-18) |
-| ALL | 2024-02-14 to 2025-02-12 | 343,961.0 | 448,972.0 | 105,011.0 | 0.50 | 198,414.0 (2024-05-01) to 468,465.0 (2025-02-05) |
-| ALL | 2025-02-12 to 2026-02-11 | 448,972.0 | 392,281.0 | -56,691.0 | -0.27 | 371,890.0 (2025-10-01) to 626,138.0 (2025-07-23) |
-| ALL | 2026-02-11 to 2026-08-12 | 392,281.0 | 331,931.0 | -60,350.0 | -0.27 | 318,985.0 (2026-07-01) to 472,820.0 (2026-04-29) |
+| DOM | 2026-02-11 to 2026-08-12 | -417,299.0 | -466,064.0 | -48,765.0 | -0.26 | -507,294.0 (2026-07-01) to -386,424.0 (2026-02-18) |
+| ALL | 2024-02-14 to 2025-02-12 | 343,961.0 | 448,972.0 | 105,011.0 | 0.50 | 198,415.0 (2024-05-01) to 468,465.0 (2025-02-05) |
+| ALL | 2025-02-12 to 2026-02-11 | 448,972.0 | 392,431.0 | -56,541.0 | -0.26 | 372,404.0 (2025-10-01) to 626,697.0 (2025-07-23) |
+| ALL | 2026-02-11 to 2026-08-12 | 392,431.0 | 338,297.0 | -54,134.0 | -0.24 | 320,600.0 (2026-07-01) to 474,062.0 (2026-07-22) |
 
 ## Seasonal adjustment, revisions and vintages
 
-Every table here uses the not seasonally adjusted weekly level (NSA), because seasonal adjustment would remove part of any pattern around quarter-ends, and because the Board's About page says the seasonally adjusted foreign-related data are "derived as residuals" from other groups. The seasonally adjusted foreign-related line (889,576.9 usd_mn on 2026-12-02, against 851,695.0 NSA) is in `weekly.csv` as context so that a reader can match Table 10 of the release; no figure in `summary.csv` or `quarter_ends.csv` is taken from it.
+Every table here uses the not seasonally adjusted weekly level (NSA), because seasonal adjustment would remove part of any pattern around quarter-ends, and because the Board's About page says the seasonally adjusted foreign-related data are "derived as residuals" from other groups. The seasonally adjusted foreign-related line (899,026.7 usd_mn on 2026-12-09, against 890,016.0 NSA) is in `weekly.csv` as context so that a reader can match Table 10 of the release; no figure in `summary.csv` or `quarter_ends.csv` is taken from it.
 
-The weekly figures use weights carried forward from the latest Call Reports. When new Call Report data arrive the weights are updated, which the Fed calls benchmarking, and the change is interpolated over the previous quarter; seasonal factors are updated once a year and affect only the seasonally adjusted series. For example, a project note records $834.4 bn for the week of 5 Aug 2026 from the 14 Aug 2026 release (taken from that note, not re-read at the source); vintage 2026-10-16 has 839,732 usd_mn, and vintage 2026-12-11 has 839,736. Each fetch saves the 20-series subset of its vintage in a git-ignored cache, and `revisions.csv` is regenerated on every build from all adjacent pairs of cached subsets (vintages so far: 2026-10-16, 2026-10-23, 2026-10-30, 2026-11-06, 2026-11-13, 2026-11-20, 2026-11-27, 2026-12-04, 2026-12-11; `vintages.csv` lists them with the zip hash). The release XML file is the primary source. If it cannot be fetched, the build can run from the Board's Data Download Program (DDP) packages instead, the route is then `ddp_fallback`, and the vintage is keyed by the fetch date.
+The weekly figures use weights carried forward from the latest Call Reports. When new Call Report data arrive the weights are updated, which the Fed calls benchmarking, and the change is interpolated over the previous quarter; seasonal factors are updated once a year and affect only the seasonally adjusted series. For example, a project note records $834.4 bn for the week of 5 Aug 2026 from the 14 Aug 2026 release (taken from that note, not re-read at the source); vintage 2026-10-16 has 839,732 usd_mn, and vintage 2026-12-18 has 845,219. Each fetch saves the 20-series subset of its vintage in a git-ignored cache, and `revisions.csv` is regenerated on every build from all adjacent pairs of cached subsets (vintages so far: 2026-10-16, 2026-10-23, 2026-10-30, 2026-11-06, 2026-11-13, 2026-11-20, 2026-11-27, 2026-12-04, 2026-12-11, 2026-12-18; `vintages.csv` lists them with the zip hash). The release XML file is the primary source. If it cannot be fetched, the build can run from the Board's Data Download Program (DDP) packages instead, the route is then `ddp_fallback`, and the vintage is keyed by the fetch date.
 
 ## Column dictionary
 
@@ -116,4 +116,4 @@ The weekly figures use weights carried forward from the latest Call Reports. Whe
 
 ## Provenance
 
-Source: Board of Governors of the Federal Reserve System, "Assets and Liabilities of Commercial Banks in the United States - H.8" (https://www.federalreserve.gov/releases/h8/), release of 2026-12-11 (vintage 2026-12-11). The Board's website policy says: "Unless otherwise indicated, information on Board's website is in the public domain and may be copied and distributed without permission. Please cite to the Board as the source of the information." The Board has announced that its Data Download Program is being retired, with the "Build Your Package" feature to be removed in the week of 9 November 2026; the XML files on the release pages remain. Method, sources and the choices made in building this folder are in [SOURCES.md](SOURCES.md).
+Source: Board of Governors of the Federal Reserve System, "Assets and Liabilities of Commercial Banks in the United States - H.8" (https://www.federalreserve.gov/releases/h8/), release of 2026-12-18 (vintage 2026-12-18). The Board's website policy says: "Unless otherwise indicated, information on Board's website is in the public domain and may be copied and distributed without permission. Please cite to the Board as the source of the information." The Board has announced that its Data Download Program is being retired, with the "Build Your Package" feature to be removed in the week of 9 November 2026; the XML files on the release pages remain. Method, sources and the choices made in building this folder are in [SOURCES.md](SOURCES.md).

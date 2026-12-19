@@ -1,4 +1,4 @@
-# source: Board of Governors of the Federal Reserve System, H.8 release of 2026-12-11 (vintage 2026-12-11, route xml), retrieved 2026-12-12; derived by bin/h8_foreign_offices.py build; public domain, cite to the Board
+# source: Board of Governors of the Federal Reserve System, H.8 release of 2026-12-18 (vintage 2026-12-18, route xml), retrieved 2026-12-19; derived by bin/h8_foreign_offices.py build; public domain, cite to the Board
 question,window,group,statistic,value,unit,blind
 Q1,2019-01-02..2019-09-25,FRI,first_level,241674.0,usd_mn,no
 Q1,2019-01-02..2019-09-25,FRI,last_level,150607.0,usd_mn,no
@@ -20,42 +20,42 @@ Q1,2019-10-02..2022-03-30,FRI,level_on_2021-02-10,112904.0,usd_mn,no
 Q1,2019-10-02..2022-03-30,FRI,pct_of_total_liabilities_on_2021-02-10,4.75,pct,no
 Q1,2019-10-02..2022-03-30,FRI,level_on_2022-02-09,345774.0,usd_mn,no
 Q1,2019-10-02..2022-03-30,FRI,pct_of_total_liabilities_on_2022-02-09,12.40,pct,no
-Q1,2022-04-06..2026-12-02,FRI,first_level,449670.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,last_level,851695.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,min_level,367163.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,min_week,2022-04-20,date,no
-Q1,2022-04-06..2026-12-02,FRI,max_level,1007566.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,max_week,2025-07-23,date,no
-Q1,2022-04-06..2026-12-02,FRI,level_on_2023-02-08,770327.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,pct_of_total_liabilities_on_2023-02-08,24.11,pct,no
-Q1,2022-04-06..2026-12-02,FRI,level_on_2024-02-14,704646.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,pct_of_total_liabilities_on_2024-02-14,21.59,pct,no
-Q1,2022-04-06..2026-12-02,FRI,level_on_2025-02-12,849074.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,pct_of_total_liabilities_on_2025-02-12,25.71,pct,no
-Q1,2022-04-06..2026-12-02,FRI,level_on_2026-02-11,809580.0,usd_mn,no
-Q1,2022-04-06..2026-12-02,FRI,pct_of_total_liabilities_on_2026-02-11,24.05,pct,no
-Q1,2019-01-02..2026-12-02,DOM,first_level,-154927.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,last_level,-445123.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,min_level,-534728.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,min_week,2026-09-16,date,no
-Q1,2019-01-02..2026-12-02,DOM,max_level,-106939.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,max_week,2020-05-27,date,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2019-02-13,-154248.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2019-02-13,-1.20,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2020-02-12,-265394.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2020-02-12,-1.96,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2021-02-10,-229311.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2021-02-10,-1.42,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2022-02-09,-299234.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2022-02-09,-1.70,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2023-02-08,-332350.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2023-02-08,-1.89,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2024-02-14,-360685.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2024-02-14,-2.02,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2025-02-12,-400102.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2025-02-12,-2.21,pct,no
-Q1,2019-01-02..2026-12-02,DOM,level_on_2026-02-11,-417299.0,usd_mn,no
-Q1,2019-01-02..2026-12-02,DOM,pct_of_total_liabilities_on_2026-02-11,-2.20,pct,no
+Q1,2022-04-06..2026-12-09,FRI,first_level,449670.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,last_level,890016.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,min_level,367163.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,min_week,2022-04-20,date,no
+Q1,2022-04-06..2026-12-09,FRI,max_level,1008125.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,max_week,2025-07-23,date,no
+Q1,2022-04-06..2026-12-09,FRI,level_on_2023-02-08,770327.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,pct_of_total_liabilities_on_2023-02-08,24.11,pct,no
+Q1,2022-04-06..2026-12-09,FRI,level_on_2024-02-14,704646.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,pct_of_total_liabilities_on_2024-02-14,21.59,pct,no
+Q1,2022-04-06..2026-12-09,FRI,level_on_2025-02-12,849074.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,pct_of_total_liabilities_on_2025-02-12,25.71,pct,no
+Q1,2022-04-06..2026-12-09,FRI,level_on_2026-02-11,809730.0,usd_mn,no
+Q1,2022-04-06..2026-12-09,FRI,pct_of_total_liabilities_on_2026-02-11,24.05,pct,no
+Q1,2019-01-02..2026-12-09,DOM,first_level,-154927.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,last_level,-431594.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,min_level,-534658.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,min_week,2026-09-16,date,no
+Q1,2019-01-02..2026-12-09,DOM,max_level,-106939.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,max_week,2020-05-27,date,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2019-02-13,-154248.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2019-02-13,-1.20,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2020-02-12,-265394.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2020-02-12,-1.96,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2021-02-10,-229311.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2021-02-10,-1.42,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2022-02-09,-299234.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2022-02-09,-1.70,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2023-02-08,-332350.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2023-02-08,-1.89,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2024-02-14,-360685.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2024-02-14,-2.02,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2025-02-12,-400102.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2025-02-12,-2.21,pct,no
+Q1,2019-01-02..2026-12-09,DOM,level_on_2026-02-11,-417299.0,usd_mn,no
+Q1,2019-01-02..2026-12-09,DOM,pct_of_total_liabilities_on_2026-02-11,-2.20,pct,no
 Q2,2024-02-14..2025-02-12,FRI,level_start,704646.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,FRI,level_end,849074.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,FRI,change,144428.0,usd_mn,no
@@ -65,20 +65,20 @@ Q2,2024-02-14..2025-02-12,FRI,min_week,2024-05-01,date,no
 Q2,2024-02-14..2025-02-12,FRI,max_level,870138.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,FRI,max_week,2025-02-05,date,no
 Q2,2025-02-12..2026-02-11,FRI,level_start,849074.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,FRI,level_end,809580.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,FRI,change,-39494.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,FRI,change_pct_of_start_total_liabilities,-1.20,pct,no
-Q2,2025-02-12..2026-02-11,FRI,min_level,736353.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,FRI,level_end,809730.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,FRI,change,-39344.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,FRI,change_pct_of_start_total_liabilities,-1.19,pct,no
+Q2,2025-02-12..2026-02-11,FRI,min_level,736824.0,usd_mn,no
 Q2,2025-02-12..2026-02-11,FRI,min_week,2025-10-29,date,no
-Q2,2025-02-12..2026-02-11,FRI,max_level,1007566.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,FRI,max_level,1008125.0,usd_mn,no
 Q2,2025-02-12..2026-02-11,FRI,max_week,2025-07-23,date,no
-Q2,2026-02-11..2026-08-12,FRI,level_start,809580.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,FRI,level_end,798034.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,FRI,change,-11546.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,FRI,change_pct_of_start_total_liabilities,-0.34,pct,no
-Q2,2026-02-11..2026-08-12,FRI,min_level,798034.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,FRI,level_start,809730.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,FRI,level_end,804361.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,FRI,change,-5369.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,FRI,change_pct_of_start_total_liabilities,-0.16,pct,no
+Q2,2026-02-11..2026-08-12,FRI,min_level,804361.0,usd_mn,no
 Q2,2026-02-11..2026-08-12,FRI,min_week,2026-08-12,date,no
-Q2,2026-02-11..2026-08-12,FRI,max_level,924371.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,FRI,max_level,924822.0,usd_mn,no
 Q2,2026-02-11..2026-08-12,FRI,max_week,2026-04-08,date,no
 Q2,2024-02-14..2025-02-12,DOM,level_start,-360685.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,DOM,level_end,-400102.0,usd_mn,no
@@ -97,8 +97,8 @@ Q2,2025-02-12..2026-02-11,DOM,min_week,2025-03-26,date,no
 Q2,2025-02-12..2026-02-11,DOM,max_level,-331894.0,usd_mn,no
 Q2,2025-02-12..2026-02-11,DOM,max_week,2025-11-19,date,no
 Q2,2026-02-11..2026-08-12,DOM,level_start,-417299.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,DOM,level_end,-466103.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,DOM,change,-48804.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,DOM,level_end,-466064.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,DOM,change,-48765.0,usd_mn,no
 Q2,2026-02-11..2026-08-12,DOM,change_pct_of_start_total_liabilities,-0.26,pct,no
 Q2,2026-02-11..2026-08-12,DOM,min_level,-507294.0,usd_mn,no
 Q2,2026-02-11..2026-08-12,DOM,min_week,2026-07-01,date,no
@@ -108,32 +108,32 @@ Q2,2024-02-14..2025-02-12,ALL,level_start,343961.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,ALL,level_end,448972.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,ALL,change,105011.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,ALL,change_pct_of_start_total_liabilities,0.50,pct,no
-Q2,2024-02-14..2025-02-12,ALL,min_level,198414.0,usd_mn,no
+Q2,2024-02-14..2025-02-12,ALL,min_level,198415.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,ALL,min_week,2024-05-01,date,no
 Q2,2024-02-14..2025-02-12,ALL,max_level,468465.0,usd_mn,no
 Q2,2024-02-14..2025-02-12,ALL,max_week,2025-02-05,date,no
 Q2,2025-02-12..2026-02-11,ALL,level_start,448972.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,ALL,level_end,392281.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,ALL,change,-56691.0,usd_mn,no
-Q2,2025-02-12..2026-02-11,ALL,change_pct_of_start_total_liabilities,-0.27,pct,no
-Q2,2025-02-12..2026-02-11,ALL,min_level,371890.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,ALL,level_end,392431.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,ALL,change,-56541.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,ALL,change_pct_of_start_total_liabilities,-0.26,pct,no
+Q2,2025-02-12..2026-02-11,ALL,min_level,372404.0,usd_mn,no
 Q2,2025-02-12..2026-02-11,ALL,min_week,2025-10-01,date,no
-Q2,2025-02-12..2026-02-11,ALL,max_level,626138.0,usd_mn,no
+Q2,2025-02-12..2026-02-11,ALL,max_level,626697.0,usd_mn,no
 Q2,2025-02-12..2026-02-11,ALL,max_week,2025-07-23,date,no
-Q2,2026-02-11..2026-08-12,ALL,level_start,392281.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,ALL,level_end,331931.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,ALL,change,-60350.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,ALL,change_pct_of_start_total_liabilities,-0.27,pct,no
-Q2,2026-02-11..2026-08-12,ALL,min_level,318985.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,level_start,392431.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,level_end,338297.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,change,-54134.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,change_pct_of_start_total_liabilities,-0.24,pct,no
+Q2,2026-02-11..2026-08-12,ALL,min_level,320600.0,usd_mn,no
 Q2,2026-02-11..2026-08-12,ALL,min_week,2026-07-01,date,no
-Q2,2026-02-11..2026-08-12,ALL,max_level,472820.0,usd_mn,no
-Q2,2026-02-11..2026-08-12,ALL,max_week,2026-04-29,date,no
-Q2,Lo,FRI,lo_week,2026-12-02,date,no
-Q2,Lo,FRI,level_on_lo,851695.0,usd_mn,no
-Q2,Lo,DOM,lo_week,2026-12-02,date,no
-Q2,Lo,DOM,level_on_lo,-445123.0,usd_mn,no
-Q2,Lo,ALL,lo_week,2026-12-02,date,no
-Q2,Lo,ALL,level_on_lo,406572.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,max_level,474062.0,usd_mn,no
+Q2,2026-02-11..2026-08-12,ALL,max_week,2026-07-22,date,no
+Q2,Lo,FRI,lo_week,2026-12-09,date,no
+Q2,Lo,FRI,level_on_lo,890016.0,usd_mn,no
+Q2,Lo,DOM,lo_week,2026-12-09,date,no
+Q2,Lo,DOM,level_on_lo,-431594.0,usd_mn,no
+Q2,Lo,ALL,lo_week,2026-12-09,date,no
+Q2,Lo,ALL,level_on_lo,458422.0,usd_mn,no
 Q3,2020Q3 (2020-09-30),FRI,level_qe_wed,178366.0,usd_mn,yes
 Q3,2020Q3 (2020-09-30),FRI,delta_qe_wed,3149.0,usd_mn,yes
 Q3,2020Q3 (2020-09-30),FRI,delta_next,-13628.0,usd_mn,yes
@@ -152,26 +152,26 @@ Q3,2021Q2 (2021-06-30),FRI,delta_next,16178.0,usd_mn,yes
 Q3,2021Q2 (2021-06-30),DOM,level_qe_wed,-301253.0,usd_mn,yes
 Q3,2021Q2 (2021-06-30),DOM,delta_qe_wed,-60621.0,usd_mn,yes
 Q3,2021Q2 (2021-06-30),DOM,delta_next,-23707.0,usd_mn,yes
-Q3,2025Q4 (2025-12-31),FRI,level_qe_wed,869545.0,usd_mn,yes
-Q3,2025Q4 (2025-12-31),FRI,delta_qe_wed,24169.0,usd_mn,yes
-Q3,2025Q4 (2025-12-31),FRI,delta_next,-36596.0,usd_mn,yes
+Q3,2025Q4 (2025-12-31),FRI,level_qe_wed,869457.0,usd_mn,yes
+Q3,2025Q4 (2025-12-31),FRI,delta_qe_wed,23608.0,usd_mn,yes
+Q3,2025Q4 (2025-12-31),FRI,delta_next,-36551.0,usd_mn,yes
 Q3,2025Q4 (2025-12-31),DOM,level_qe_wed,-387307.0,usd_mn,yes
 Q3,2025Q4 (2025-12-31),DOM,delta_qe_wed,20389.0,usd_mn,yes
 Q3,2025Q4 (2025-12-31),DOM,delta_next,-40117.0,usd_mn,yes
-Q3,2026Q3 (2026-09-30),FRI,level_qe_wed,855664.0,usd_mn,no
-Q3,2026Q3 (2026-09-30),FRI,delta_qe_wed,-22242.0,usd_mn,no
-Q3,2026Q3 (2026-09-30),FRI,delta_next,-19163.0,usd_mn,no
-Q3,2026Q3 (2026-09-30),DOM,level_qe_wed,-502581.0,usd_mn,no
-Q3,2026Q3 (2026-09-30),DOM,delta_qe_wed,25081.0,usd_mn,no
-Q3,2026Q3 (2026-09-30),DOM,delta_next,19051.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),FRI,level_qe_wed,867531.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),FRI,delta_qe_wed,-21453.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),FRI,delta_next,-19314.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),DOM,level_qe_wed,-502477.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),DOM,delta_qe_wed,25109.0,usd_mn,no
+Q3,2026Q3 (2026-09-30),DOM,delta_next,19048.0,usd_mn,no
 Q4,2024-02-14..2025-02-12,FRI,change,144428.0,usd_mn,no
 Q4,2024-02-14..2025-02-12,DOM,change,-39417.0,usd_mn,no
 Q4,2024-02-14..2025-02-12,ALL,identity_gap_all_minus_dom_minus_fri_change,0.0,usd_mn,no
-Q4,2025-02-12..2026-02-11,FRI,change,-39494.0,usd_mn,no
+Q4,2025-02-12..2026-02-11,FRI,change,-39344.0,usd_mn,no
 Q4,2025-02-12..2026-02-11,DOM,change,-17197.0,usd_mn,no
 Q4,2025-02-12..2026-02-11,ALL,identity_gap_all_minus_dom_minus_fri_change,0.0,usd_mn,no
-Q4,2026-02-11..2026-08-12,FRI,change,-11546.0,usd_mn,no
-Q4,2026-02-11..2026-08-12,DOM,change,-48804.0,usd_mn,no
+Q4,2026-02-11..2026-08-12,FRI,change,-5369.0,usd_mn,no
+Q4,2026-02-11..2026-08-12,DOM,change,-48765.0,usd_mn,no
 Q4,2026-02-11..2026-08-12,ALL,identity_gap_all_minus_dom_minus_fri_change,0.0,usd_mn,no
 Q6,2026-10-16..2026-10-23,FRI,cells_changed,0,count,no
 Q6,2026-10-16..2026-10-23,FRI,old_week_revised,no,yes_no,no
@@ -261,3 +261,15 @@ Q6,2026-12-04..2026-12-11,ALL,cells_changed,2,count,no
 Q6,2026-12-04..2026-12-11,ALL,largest_abs_change,21.0,usd_mn,no
 Q6,2026-12-04..2026-12-11,ALL,largest_abs_change_week,2026-11-25,date,no
 Q6,2026-12-04..2026-12-11,ALL,old_week_revised,no,yes_no,no
+Q6,2026-12-11..2026-12-18,FRI,cells_changed,87,count,no
+Q6,2026-12-11..2026-12-18,FRI,largest_abs_change,12451.0,usd_mn,no
+Q6,2026-12-11..2026-12-18,FRI,largest_abs_change_week,2026-11-25,date,no
+Q6,2026-12-11..2026-12-18,FRI,old_week_revised,yes,yes_no,no
+Q6,2026-12-11..2026-12-18,DOM,cells_changed,30,count,no
+Q6,2026-12-11..2026-12-18,DOM,largest_abs_change,117.0,usd_mn,no
+Q6,2026-12-11..2026-12-18,DOM,largest_abs_change_week,2026-12-02,date,no
+Q6,2026-12-11..2026-12-18,DOM,old_week_revised,yes,yes_no,no
+Q6,2026-12-11..2026-12-18,ALL,cells_changed,89,count,no
+Q6,2026-12-11..2026-12-18,ALL,largest_abs_change,12565.0,usd_mn,no
+Q6,2026-12-11..2026-12-18,ALL,largest_abs_change_week,2026-11-25,date,no
+Q6,2026-12-11..2026-12-18,ALL,old_week_revised,yes,yes_no,no
