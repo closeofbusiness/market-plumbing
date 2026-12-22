@@ -991,6 +991,31 @@ principal asked whether the answer note was still up to date; superseded the sam
 
 ---
 
+## C-161 · "The nine buyer rows close within $5bn in every period" (N2c, US Treasury buyers by sector)
+
+**Mine, 12 Sep and 19 Dec. Found 22 Dec by an internal review (a Sonnet agent on the Z.1 release of 10 Dec); re-derived by the supervisor.**
+
+- **What was wrong.** The table had no row for nonfinancial noncorporate business (FU113061003), and the gap was reported as a closing residual. The gap equals that series in every column: −3.32, 4.75, 2.99, 2.86, 1.74 and 5.48 ($bn; 2023, 2024, 2025, then 2026 Q1 to Q3). The 2026 Q3 value is also above $5bn.
+- **Correct position.** With the tenth row the table closes to zero. The nine published rows do not change.
+- **Still standing at:** the dated notes of 12 Sep and 18 Dec and `bin/build_closure.py`, until the rebuilt table lands.
+
+## C-160 · "On the same five firms ours is $1,077.9bn; not in conflict (date and scope)" (Moody's $662bn)
+
+**Mine, 18 Dec. Found 22 Dec by an internal review (a Sonnet agent); the end-2025 sum is the supervisor's.**
+
+- **What was wrong.** The five-firm total took NVIDIA's July-quarter $45bn out of a June total that held its April-quarter $32.4bn. The note also said we had no end-2025 total; four of the five figures were in the repository.
+- **Correct position.** The five-firm total at mid-2026 is $1,090.5bn. The five filings at end-2025 sum to $661.7bn, so Moody's $662bn is the same number: the whole difference is date (`_research/2026-12-18-Moodys-Leases-Reconciliation.md`).
+- **Still standing at:** none. The page never carried either figure.
+
+## C-159 · Five AI spenders cover their capex "by about $33bn" and six firms hold "$672.6bn" of cash
+
+**Mine. The page (three places and a chart), D2, THE_ASK E-034. Out of date on the page from 17 to 22 Dec. Found by an internal review.**
+
+- **What was wrong.** Oracle's 10-Q for the quarter to 30 November was read on 17 December for leases and bonds only; its cash flow was not carried through. The cash pool carried Microsoft's investments at 30 June and Oracle's cash at 31 August while saying "filings to 30 Sep-30 Nov".
+- **Correct position.** The five cover capex by about $18bn (18.30) over the latest twelve months, down from $121bn one quarter earlier; Oracle's shortfall is $43bn, not $29bn. Three of five still cover their own capex (`_research/2026-12-22-AI-Cash-Cover.md`). The six firms hold $658.6bn. The decision to count NVIDIA's equity line is unaffected.
+- **Rule.** A new filing is read for every published number that depends on it, not only for the forecast being scored.
+- **Still standing at:** none.
+
 ## C-158 · The 21 Aug "do not say" list (17 items, 2026-08-21-Singh-And-The-Two-Circuits.md §6), promoted
 
 **The supervisor's, 11 Nov. Closes C-040's outstanding item. Triage by a Sonnet agent (read only); the supervisor read every live hit before acting.**
@@ -2170,6 +2195,7 @@ propagation**, which is the only thing this check exists to catch.
 ```allow
 C-158	2026-08-21-Singh-And-The-Two-Circuits.md	# the source list quotes each forbidden statement in order to forbid it
 C-158	CORRECTIONS.md	# names the dead phrasing to kill it
+C-159	CORRECTIONS.md	# names the dead phrasing to kill it
 C-127	Parcel_R3R_JGB_EGB_Review_For_Grok_Cursor.md	# the review brief quotes R3's claim as an attack target
 C-089	direct-money-creation.md	# dossiers/ -- states the correct position and names the dead claim to kill it. NB allow entries match the BASENAME only (check.sh: base=${f##*/}); a path-style entry never matches, silently.
 C-116	CORRECTIONS.md	# names the dead phrasing to kill it
@@ -2456,6 +2482,7 @@ C-158	Clavero
 C-158	required return rose 266
 C-158	Werner'?s own falsification test fails
 C-158	flat on every measurement system
+C-159	about (<span class="num">)?\$33bn(</span>)?(,| together)
 C-086	P4 (elasticity|multiplier|LATE)
 C-086	rescale.{0,40}Russell
 C-086	rescale.{0,40}P4
