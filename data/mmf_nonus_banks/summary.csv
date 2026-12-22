@@ -1,4 +1,4 @@
-# source: Office of Financial Research, OFR Money Market Fund Monitor (https://www.financialresearch.gov/money-market-funds/); vintage updated 2026-10-15, data as of 2026-09-30; retrieved 2026-10-25 (fetch_log.csv); derived statistics by bin/mmf_nonus_banks.py. Office of Financial Research, "OFR Money Market Fund Monitor", refreshed monthly, https://www.financialresearch.gov/money-market-funds/.
+# source: Office of Financial Research, OFR Money Market Fund Monitor (https://www.financialresearch.gov/money-market-funds/); vintage updated 2026-12-16, data as of 2026-11-30; retrieved 2026-12-22 (fetch_log.csv); derived statistics by bin/mmf_nonus_banks.py. Office of Financial Research, "OFR Money Market Fund Monitor", refreshed monthly, https://www.financialresearch.gov/money-market-funds/.
 question,window,country_group,measure,from_month,to_month,statistic,value,unit,primary,blind
 Q1,,EA,headline,2011-02-28,2011-02-28,level,622401.6,usd_mn,no,no
 Q1,,EA,headline,2011-02-28,2011-02-28,pct_of_mmf_total,20.640,pct,no,no
@@ -3978,4 +3978,7 @@ Q2,,MEMO_FICC,headline,2025-02-28,2026-02-28,change_pp,2.117,pp,no,no
 Q2,,MEMO_FICC,headline,2026-02-28,2026-08-31,change_usd_mn,-239463.1,usd_mn,no,no
 Q2,,MEMO_FICC,headline,2026-02-28,2026-08-31,change_chg_pct,-22.1273,chg_pct,no,no
 Q2,,MEMO_FICC,headline,2026-02-28,2026-08-31,change_pp,-3.107,pp,no,no
+Q6,,,,2026-10-15,2026-12-16,cells_changed,231,count,no,no
+Q6,,,,2026-10-15,2026-12-16,max_abs_change_usd_mn,444791.3,usd_mn,no,no
+Q6,,,,2026-10-15,2026-12-16,old_month_revised,no,yes_no,no,no
 Q7,post_reform,ALL_NONUS,secured,2017-12-31,2025-12-31,hit_rate,1.0000,share,no,no

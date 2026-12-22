@@ -78,7 +78,7 @@ CITATION = ('Office of Financial Research, "OFR Money Market Fund Monitor", refr
             'https://www.financialresearch.gov/money-market-funds/.')
 
 # KIND_TABLE_SHA256: set by the supervisor after reviewing parents.csv (spec 3.7); `build` exits 2 unless the kind table below hashes to it.
-KIND_TABLE_SHA256 = "372706934150e78332604721c1efde76cdd0b07b09015d4ed8159eec6e6c491b"   # reviewed 25 Oct 2026 (supervisor, after stage 1)
+KIND_TABLE_SHA256 = "6f1e79e1eb17bdb81fd2c60ae9ca218744751d94f441f039aebf9be83312d878"   # reviewed 25 Oct 2026 (supervisor, after stage 1); 22 Dec 2026 (NatWest Group plc. added, supervisor)
 # S1's frozen noise N (spec 4.5): the clean-month sd of ALL_NONUS `secured`, post_reform, as computed by the first build; None until the first build.
 S1_N_FROZEN = 6.215782929260888   # frozen from the first build of vintage 2026-10-15 (25 Oct 2026); 6.2158 to four places
 
@@ -566,7 +566,7 @@ KIND_TABLE.update(_kt("bank",
     "Depfa Bank|Germany", "Deutsche Bank|Germany", "Dexia|Belgium", "Erste Bank|Austria", "Groupe BPCE|France", "HSBC|UK", "Hana Financial Group|South Korea",
     "Helaba|Germany", "ING Groep Nv|Netherlands", "Icici Bank Limited|India", "Industrial & Commercial Bank of China Ltd.|China", "Intesa|Italy",
     "Israel Discount Bank of New York|Israel", "KBC Groep Nv|Belgium", "Kookmin Bank|South Korea", "LA BANQUE POSTALE|France", "Landesbank Baden-wuerttemberg|Germany",
-    "Lloyds|UK", "Macquarie|Australia", "Maybank|Malaysia", "Mizuho|Japan", "NatWest Group|UK", "Natexis + Natixis|France",
+    "Lloyds|UK", "Macquarie|Australia", "Maybank|Malaysia", "Mizuho|Japan", "NatWest Group|UK", "NatWest Group plc.|UK", "Natexis + Natixis|France",
     "National Australia Bank|Australia", "National Bank of Abu Dhabi|United Arab Emirates", "National Bank of Canada|Canada", "National Bank of Kuwait|Kuwait",
     "Nationwide Building Society|UK", "Norddeutsche Landesbank|Germany", "Nordea|Sweden", "Norinchukin Bank|Japan",
     "OP Financial Group|Finland", "Oversea Chinese Banking|Singapore", "Rabobank|Netherlands", "Royal Bank of Canada|Canada",
@@ -586,6 +586,7 @@ KIND_TABLE.update(_kt("other_fin",
     "TP ICAP|UK", "Wintek Ltd|China", "Zephyr Financiere Inc.|Canada"))
 # Judgement calls, shown beside the kind table in SOURCES.md for the supervisor's review
 KIND_NOTES = {
+    ("NatWest Group plc.", "UK"): "a second label for NatWest Group, first seen in the 2026-12-16 vintage (one prime retail file, $75.0mn of financial commercial paper, November 2026); a bank like NatWest Group (supervisor, 22 Dec 2026)",
     ("Bank Nederlandse Gemeenten", "Netherlands"): "public development, agency or export-credit lender; other_fin by supervisor ruling (it takes no deposits from the public, whatever its licence)",
     ("Nederlandse Waterschapbank", "Netherlands"): "public development, agency or export-credit lender; other_fin by supervisor ruling (it takes no deposits from the public, whatever its licence)",
     ("NRW.Bank", "Germany"): "public development, agency or export-credit lender; other_fin by supervisor ruling (it takes no deposits from the public, whatever its licence)",

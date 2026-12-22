@@ -2,7 +2,7 @@
 
 This table shows how much US money market funds held at each month-end since January 2011 in claims on banks and other financial institutions whose ultimate parent, the company at the top of the group, is headquartered outside the United States, by that parent's home country and by type of instrument. The figures come from the funds' own monthly holdings reports to the Securities and Exchange Commission, called Form N-MFP, as compiled by the Treasury's Office of Financial Research (OFR), which assigns each security's issuer, or for a repurchase agreement (repo) the firm on the other side of the trade, called the repo counterparty, to its ultimate parent.
 
-It records month-end holdings only; it does not show why they changed, and a change in holdings is not a measure of money moved. The months run from 31 January 2011 to 30 September 2026; this vintage is the OFR release updated 15 October 2026.
+It records month-end holdings only; it does not show why they changed, and a change in holdings is not a measure of money moved. The months run from 31 January 2011 to 30 November 2026; this vintage is the OFR release updated 16 December 2026.
 
 ## Country basis
 
@@ -154,7 +154,7 @@ The OFR monitor has no maturity by country, so nothing here says how long the re
 
 ## Revisions and vintages
 
-Each OFR release revises the complete series, and the monitor's files are overwritten in place. Each complete crawl is kept as a vintage (`vintages.csv`), and `revisions.csv` is rewritten on every build from all adjacent pairs of cached vintages. Vintages held: 1 (2026-10-15). Cells changed in the latest pair: none yet, only one vintage.
+Each OFR release revises the complete series, and the monitor's files are overwritten in place. Each complete crawl is kept as a vintage (`vintages.csv`), and `revisions.csv` is rewritten on every build from all adjacent pairs of cached vintages. Vintages held: 2 (2026-10-15, 2026-12-16). Cells changed in the latest pair: 231.
 
 ## Columns
 

@@ -1,10 +1,10 @@
-# source: Office of Financial Research, OFR Money Market Fund Monitor (https://www.financialresearch.gov/money-market-funds/); vintage updated 2026-10-15, data as of 2026-09-30; retrieved 2026-10-25 (fetch_log.csv); derived statistics by bin/mmf_nonus_banks.py. Office of Financial Research, "OFR Money Market Fund Monitor", refreshed monthly, https://www.financialresearch.gov/money-market-funds/.
+# source: Office of Financial Research, OFR Money Market Fund Monitor (https://www.financialresearch.gov/money-market-funds/); vintage updated 2026-12-16, data as of 2026-11-30; retrieved 2026-12-22 (fetch_log.csv); derived statistics by bin/mmf_nonus_banks.py. Office of Financial Research, "OFR Money Market Fund Monitor", refreshed monthly, https://www.financialresearch.gov/money-market-funds/.
 check_id,description,expected,observed,status
 C01a,sum of the nine root categories: root on 2026-09-30,8396822287018.74,8396822287018.74,PASS
 C01b,sum of the nine root categories: root on 2011-01-31,3011802131036.00,3011802131036.00,PASS
 C01c,sum of the nine root categories equals MMF-MMF_TOT-M on 2026-09-30,within 1.00 USD,"categories 8396822287018.74, API 8396822287018.74",PASS
 C01d,sum of the nine root categories equals MMF-MMF_TOT-M on 2011-01-31,within 1.00 USD,"categories 3011802131036.00, API 3011802131036.0",PASS
-C01e,the nine categories equal MMF-MMF_TOT-M in every month,within 1.00 USD,largest gap 0.00 USD in 189 months,PASS
+C01e,the nine categories equal MMF-MMF_TOT-M in every month,within 1.00 USD,largest gap 0.00 USD in 191 months,PASS
 C02a,"France, Financial Institution sector, government funds: Government/Europe/France / Financial Institution on 2026-09-30",216102500879.82,216102500879.82,PASS
 C02b,"sum of the seven French financial-institution parents, government funds: Government/Europe/France/Financial Institution on 2026-09-30",216102500879.82,216102500879.82,PASS
 C02c,"BNP Paribas, government funds: Government/Europe/France/Financial Institution / BNP Paribas on 2026-09-30",119064967826.42,119064967826.42,PASS
@@ -31,18 +31,18 @@ C05d,"Prime Institutional, region Europe: Prime Institutional / Europe on 2016-0
 C05e,"Government (Fees & Gates), region Europe: Government (Fees & Gates) / Europe on 2016-04-30",63230004856.22,63230004856.22,PASS
 C05f,"Government (Fees & Gates), region North America: Government (Fees & Gates) / North America on 2020-03-31",4528754694.53,4528754694.53,PASS
 C06,"FICC, USA Financial Institution sector, government funds: Government/North America/USA/Financial Institution / FICC on 2026-09-30",909754515958.22,909754515958.22,PASS
-C07,"nonzero month counts of the nine fund categories (Prime, Prime Institutional, Prime Retail, Government, Government No Fees and Gates, Government Fees and Gates, Tax Exempt, Tax Exempt Institutional, Tax Exempt Retail)","63,126,126,91,98,98,63,126,126","63,126,126,91,98,98,63,126,126",PASS
-C08,"root months: calendar month-ends from 2011-01-31 to asof, no gaps",189 months to 2026-09-30,"189 months, 2011-01-31 to 2026-09-30",PASS
-C09,non-US secured (repo) against MMF-MMF_RP_wFFI-M in every month (gap printed; definitions may differ),gap 0,"largest gap 0.00 USD on 2026-09-30; on 2026-09-30 secured 890163548540.15, API 890163548540.15",PASS
+C07,"nonzero month counts of the nine fund categories (Prime, Prime Institutional, Prime Retail, Government, Government No Fees and Gates, Government Fees and Gates, Tax Exempt, Tax Exempt Institutional, Tax Exempt Retail)","63,126,126,91,98,98,63,126,126","63,128,128,93,98,98,63,128,128",WARN
+C08,"root months: calendar month-ends from 2011-01-31 to asof, no gaps",191 months to 2026-11-30,"191 months, 2011-01-31 to 2026-11-30",PASS
+C09,non-US secured (repo) against MMF-MMF_RP_wFFI-M in every month (gap printed; definitions may differ),gap 0,"largest gap 0.00 USD on 2026-11-30; on 2026-11-30 secured 944782985969.06, API 944782985969.06",PASS
 C10,no 'Aggregated small issuers' child,none,none,PASS
 C11,"levels_group FR / government / headline / 2026-09-30, USD millions",216102.5,216102.5,PASS
 C12,a second build leaves every sha256 unchanged,identical,identical,PASS
 C13,"no unknown label (categories, regions, countries, sectors, asset types)",none,no unknown label,PASS
 C13b,relayed asset-type labels seen (mapped as listed),none,"Insurance Company Funding Agreement, Investment Company, Non-Negotiable Time Deposit, Non-U.S. Sovereign, Sub-Sovereign and Supra-National debt, Other Asset Backed Securities, Other Municipal Security, Tender Option Bond, Variable Rate Demand Note",WARN
-C14,MEMO_FICC against MMF-MMF_RP_wFICC-M in every month (gap printed),gap 0,"largest gap 28350000000.00 USD on 2025-08-31; on 2026-09-30 MEMO_FICC 1156504775448.02, API 1137272775448.02",WARN
-C15,"the kind table hashes to KIND_TABLE_SHA256 and every parent has a kind (review date in SOURCES.md, Builder decisions)",372706934150e78332604721c1efde76cdd0b07b09015d4ed8159eec6e6c491b,372706934150e78332604721c1efde76cdd0b07b09015d4ed8159eec6e6c491b,PASS
+C14,MEMO_FICC against MMF-MMF_RP_wFICC-M in every month (gap printed),gap 0,"largest gap 28350000000.00 USD on 2025-08-31; on 2026-11-30 MEMO_FICC 1060461324186.14, API 1060461324186.14",WARN
+C15,"the kind table hashes to KIND_TABLE_SHA256 and every parent has a kind (review date in SOURCES.md, Builder decisions)",6f1e79e1eb17bdb81fd2c60ae9ca218744751d94f441f039aebf9be83312d878,6f1e79e1eb17bdb81fd2c60ae9ca218744751d94f441f039aebf9be83312d878,PASS
 C16,"secured + unsecured + abcp + misc + unallocated = headline, every group, month and lineage",within 1.00 USD,no breach,PASS
-C17,node identities: children sum to the parent's value on every node and month,within 1.00 USD,"996 nodes, no breach",PASS
+C17,node identities: children sum to the parent's value on every node and month,within 1.00 USD,"997 nodes, no breach",PASS
 C18,category lineages: old and new names never both nonzero in one month,none,none,PASS
 C19,"the nine groups sum to ALL_NONUS in every month, measure and lineage; ALL_NONUS equals the sum over countries; every share is within 0-100",none,none,PASS
 C20,vintages: asof never earlier than the previous vintage's; the same key never has a different manifest,none,none,PASS
