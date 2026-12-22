@@ -3,5 +3,5 @@ data/jodi_oil/raw/eia_MCRSTUS1m.xls	https://www.eia.gov/dnav/pet/hist_xls/MCRSTU
 data/jodi_oil/raw/eia_MCESTUS1m.xls	https://www.eia.gov/dnav/pet/hist_xls/MCESTUS1m.xls	2026-11-21T11:53:39Z	93ca8bbe351b23ad30d09348f912e42383b74febc52335370339aba936182589	38912
 data/jodi_oil/raw/eia_MCSSTUS1m.xls	https://www.eia.gov/dnav/pet/hist_xls/MCSSTUS1m.xls	2026-11-21T11:53:44Z	641a0e2851c5b7bcb6a9cffdeb26d16aeaa23934dd93206236cf7e0744217487	53760
 data/jodi_oil/raw/eia_MCRFPUS2m.xls	https://www.eia.gov/dnav/pet/hist_xls/MCRFPUS2m.xls	2026-11-21T11:53:49Z	418abd3b8af316827f9d38b8a3a49eed690691722ff3ff803edfec2c65d61344	84992
-data/jodi_oil/raw/eia_steo_extract.csv	https://www.eia.gov/opendata/bulk/STEO.zip	2026-11-21T11:53:54Z	f23200e24657750d99f71448db7b71cecae28066ec62e90a10d8f7eee4df420e	213617
+data/jodi_oil/raw/eia_steo_extract.csv	https://www.eia.gov/opendata/bulk/STEO.zip	2026-11-21T11:53:54Z	95ca3fd9806cd4e874811e6671a0e43cf1dec7772b51caf9633ecfad98c0fd67	213617
 data/jodi_oil/raw/eia_steo_release.txt	https://www.eia.gov/opendata/bulk/manifest.txt	2026-11-21T11:53:59Z	d4d5fd708efb279b52bca0f5e27c6004ff3aa5d04e6675b8e7650fe9ae5849b8	125

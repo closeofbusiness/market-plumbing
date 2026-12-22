@@ -1,4 +1,4 @@
-Source: International Energy Forum (IEF). Joint Organizations Data Initiative (JODI) Database. JODI Oil and Gas World Databases: www.jodidata.org, Accessed 21 November 2026. Derived statistics only; JODI reserves all rights; no JODI file is redistributed.
+Source: International Energy Forum (IEF). Joint Organizations Data Initiative (JODI) Database. JODI Oil and Gas World Databases: www.jodidata.org, Accessed 22 December 2026. Derived statistics only; JODI reserves all rights; no JODI file is redistributed.
 Source: U.S. Energy Information Administration (Nov 2026): STEO bulk file (release of 10 Nov 2026); Petroleum Supply Monthly series MCRSTUS1, MCESTUS1, MCSSTUS1, MCRFPUS2.
 Vintage: see file_stats.csv for each JODI file's Last-Modified date, sha256, latest month and the preliminary months.
 

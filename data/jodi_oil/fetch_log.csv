@@ -1,6 +1,6 @@
-# source: International Energy Forum (IEF). Joint Organizations Data Initiative (JODI) Database. JODI Oil and Gas World Databases: www.jodidata.org, Accessed 21 November 2026. Derived statistics only; JODI reserves all rights; no JODI file is redistributed.
+# source: International Energy Forum (IEF). Joint Organizations Data Initiative (JODI) Database. JODI Oil and Gas World Databases: www.jodidata.org, Accessed 22 December 2026. Derived statistics only; JODI reserves all rights; no JODI file is redistributed.
 # source: U.S. Energy Information Administration (Nov 2026): STEO bulk file (release of 10 Nov 2026); Petroleum Supply Monthly series MCRSTUS1, MCESTUS1, MCSSTUS1, MCRFPUS2.
-# vintage: JODI files 2015:2025-10-21:08d761f322d8 2016:2025-10-21:e2689657ff55 2017:2025-10-21:e1ec1e41bce3 2018:2025-10-21:eb9bdb984c42 2019:2025-10-21:1013d3351fc7 2020:2025-10-21:fa12a096d21b 2021:2025-10-21:5af388bfe0e5 2022:2025-10-21:e0263b8a3324 2023:2025-10-21:34f170c90f39 2024:2025-10-21:99ffe47ceee1 2025:2026-11-19:54f09a79c098 2026:2026-11-19:50908ded4a46; max TIME_PERIOD and preliminary months: see file_stats.csv.
+# vintage: JODI files 2015:2025-10-21:08d761f322d8 2016:2025-10-21:e2689657ff55 2017:2025-10-21:e1ec1e41bce3 2018:2025-10-21:eb9bdb984c42 2019:2025-10-21:1013d3351fc7 2020:2025-10-21:fa12a096d21b 2021:2025-10-21:5af388bfe0e5 2022:2025-10-21:e0263b8a3324 2023:2025-10-21:34f170c90f39 2024:2025-10-21:99ffe47ceee1 2025:2026-12-21:a7d835484e4a 2026:2026-12-21:4c8e087ae652; max TIME_PERIOD and preliminary months: see file_stats.csv.
 requested_at_utc,host,path,method,http_status,outcome,bytes,sha256,last_modified
 2026-10-18T05:50:18.877Z,www.jodidata.org,/oil/database/data-downloads.aspx,GET,200,saved,32660,44b22af88f7ab8402bae8d35917063ebf6535f66d422ed6a96e0d944a2be13e8,
 2026-10-18T05:50:23.927Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv,GET,200,saved,5542684,909a73300584b877b122659d549033f1eebab9f93d1131157e47ba0d142ca5e2,"Tue, 22 Sep 2026 07:18:47 GMT"
@@ -95,3 +95,20 @@ requested_at_utc,host,path,method,http_status,outcome,bytes,sha256,last_modified
 2026-11-21T11:53:59.397Z,www.eia.gov,/opendata/bulk/manifest.txt,GET,200,saved,28398,4e96513ec26d70406362a9bdc31532698f219d009352463c53e9ca2e28148914,"Sat, 21 Nov 2026 10:38:18 GMT"
 2026-11-21T11:57:08.952Z,www.jodidata.org,/oil/database/data-downloads.aspx,GET,200,saved,32660,025ec1e200e531514091ad9e9970154780295adf85fc405892d92710b7644ee0,
 2026-11-21T11:57:14.005Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv,GET,200,saved,11668879,54f09a79c098975a0912bd55689b33f372335c51677a2f85faa7c2fe0708590a,"Thu, 19 Nov 2026 09:40:04 GMT"
+2026-12-22T05:23:24.812Z,www.jodidata.org,/oil/database/data-downloads.aspx,GET,200,saved,32660,3970219eb69b5faa92970b9c8d2d827bcc2fecb6c7845931cc0816848a630a5f,
+2026-12-22T05:23:29.866Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2015.csv,HEAD,200,head,11856506,,"Tue, 21 Oct 2025 18:35:00 GMT"
+2026-12-22T05:23:34.920Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2016.csv,HEAD,200,head,11778582,,"Tue, 21 Oct 2025 18:37:00 GMT"
+2026-12-22T05:23:39.972Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2017.csv,HEAD,200,head,11659316,,"Tue, 21 Oct 2025 18:40:32 GMT"
+2026-12-22T05:23:45.029Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2018.csv,HEAD,200,head,11656143,,"Tue, 21 Oct 2025 18:43:26 GMT"
+2026-12-22T05:23:50.082Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2019.csv,HEAD,200,head,11641900,,"Tue, 21 Oct 2025 18:46:06 GMT"
+2026-12-22T05:23:55.134Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2020.csv,HEAD,200,head,11656353,,"Tue, 21 Oct 2025 18:48:28 GMT"
+2026-12-22T05:24:00.189Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2021.csv,HEAD,200,head,11649796,,"Tue, 21 Oct 2025 18:50:48 GMT"
+2026-12-22T05:24:05.244Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2022.csv,HEAD,200,head,11649999,,"Tue, 21 Oct 2025 18:53:02 GMT"
+2026-12-22T05:24:10.297Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2023.csv,HEAD,200,head,11637677,,"Tue, 21 Oct 2025 18:55:06 GMT"
+2026-12-22T05:24:15.351Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2024.csv,HEAD,200,head,11603543,,"Tue, 21 Oct 2025 18:57:12 GMT"
+2026-12-22T05:24:20.403Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv,HEAD,200,head,11581601,,"Mon, 21 Dec 2026 09:49:27 GMT"
+2026-12-22T05:24:25.453Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv,HEAD,200,head,9269823,,"Mon, 21 Dec 2026 09:49:49 GMT"
+2026-12-22T05:24:42.583Z,www.jodidata.org,/oil/database/data-downloads.aspx,GET,200,saved,32660,3970219eb69b5faa92970b9c8d2d827bcc2fecb6c7845931cc0816848a630a5f,
+2026-12-22T05:24:47.636Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv,GET,200,saved,11581601,a7d835484e4a45245a0c6071a0e4fc7643440e584bdd8314f8e750cfaef56b57,"Mon, 21 Dec 2026 09:49:27 GMT"
+2026-12-22T05:24:53.084Z,www.jodidata.org,/oil/database/data-downloads.aspx,GET,200,saved,32660,3970219eb69b5faa92970b9c8d2d827bcc2fecb6c7845931cc0816848a630a5f,
+2026-12-22T05:24:58.135Z,www.jodidata.org,/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv,GET,200,saved,9269823,4c8e087ae652d4e161deb80e60690c6b9d6b0b2b8ad3f281b3ea1c946f4e86d6,"Mon, 21 Dec 2026 09:49:49 GMT"
