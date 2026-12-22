@@ -1,6 +1,6 @@
 # Velocity bracket refreshed to 2026Q3 (numbers and sources only)
 
-Built 18 Dec 2026 in worktree mp-wt-singh. Not committed. Every ratio below is Singh's global pledged pool in the numerator ($13trn, fixed, Jan 2026) over the stated denominator. "Singh estimates" about 2.0; the figures here are this project's recomputation, not his.
+Built 18 Dec 2026; corrected 22 Dec 2026 after an internal review (section 8). Every ratio below is Singh's global pledged pool in the numerator ($13trn, fixed, Jan 2026) over the stated denominator. "Singh estimates" about 2.0; the figures here are this project's recomputation, not his.
 
 ## 1. Formulas as the documents state them
 
@@ -34,7 +34,7 @@ Reading B (bracket, "most of the bracket is source"):
 | W, wedge: CCP ceiling $0.300trn and PB cash allowance $0.500trn | ISDA YE2025 and a stated allowance (N3 lines 227-229); assumptions, not measured | 0.300 / 0.500 | MISSING | MISSING |
 | Bank repledged / permitted, five banks ($bn) | CALENDAR.tsv line 48 (30 Jun 4,849.6 / 5,990.3; 30 Sep 4,724.6 / 5,827.0) | not an input | not an input | not an input |
 
-OFR values were read from the API on 18 Dec 2026 (series last_update 2026-12-09). The two Form PF dates cover 31 Mar, 30 Jun and 30 Sep 2026.
+OFR values were read from the API on 18 Dec 2026 (series last_update 2026-12-09). The three Form PF dates cover 31 Mar, 30 Jun and 30 Sep 2026.
 
 ## 3. Readings (numerator $13trn in every cell)
 
@@ -60,7 +60,7 @@ Sensitivity of Q3 to the two carried inputs, each on its own: each $0.1trn added
 | B, L = 1.6 | 1.46 (N3 line 232) | 1.446 (API now); 1.455 on the 11 Sep vintage | HF + 1.6 = 8.992 (now) |
 | B, L = 2.7 | 1.30 (N3 line 232) | 1.288 (API now); 1.295 on the 11 Sep vintage | HF + 2.7 = 10.092 (now) |
 
-All within rounding of the documented values (A to 0.01, B to 0.012).
+All within rounding of the documented values (A to 0.013, B to 0.014).
 
 ## 5. What changed since Q1
 
@@ -83,9 +83,22 @@ All within rounding of the documented values (A to 0.01, B to 0.012).
 ## 7. Files
 
 - Raw API responses: `data/vintages/ofr_hf/ofr_hf_<MNEMONIC>_2026-12-18.json` (seven files, full history).
-- ISLA page as read: `data/vintages/isla/isla_market_data_page_read_2026-12-18.html`.
+- ISLA page: read on 18 Dec, but no copy was kept (a third-party page is not republished here), so the "as of 31 March 2026" reading rests on this note alone.
 
 
 ## Outside check (18 Dec)
 
 Muse Spark 1.3 (orchestrator_muse, 108 s, 8 fetches, fence clean) re-read all 21 OFR inputs from the API (all match), recomputed every reading (no difference above 0.005) and found none of five method objections survived (series choice, double counting, carried inputs, dates, scope of the $13trn). It found Singh's Risk.net piece of 12 Jan 2026; the supervisor re-fetched it and read both quoted lines there: the "$13 trillion market" and velocity "near 2.0 for the past decade". Not checked by Muse: the 11 Sep vintage reproduction and the N3/J4 line references (outside its staged file).
+
+## 8. Correction and reading notes (22 Dec 2026)
+
+- **Bank of America at 30 Sep 2026 is in `data/series.tsv`** (read 8 Nov: about 1,300 permitted, 1,200 repledged, both rounded by the
+  bank). Section 5 uses the five unrounded banks. With Bank of America the re-use share is 83.1%, against 83.2% at 30 June.
+- **The width comes from two choices, not one:** how the cash-like bucket is treated, and whether the lending leg is 1.6 or 2.7.
+  Securities only gives 1.83 with the smaller leg and 1.59 with the larger. No 30 September reading reaches 2.0; that would need a
+  lending leg of about $1.0trn.
+- **Assumptions, not data:** the $1.6trn leg is a haircut on the ISLA-based $2.7trn with no written formula, and the $0.88trn
+  deduction is this project's allowance.
+- **Evidence against the securities-only end:** OFR's note says cash collateral includes Treasury and agency securities, and Singh's
+  2017 hedge-fund source ($2.2trn) is above Form PF's securities line for that year ($1.824trn). He seems to count part of the bucket.
+- **Coverage:** only qualifying hedge funds file these lines, so sources are understated by an unknown amount.

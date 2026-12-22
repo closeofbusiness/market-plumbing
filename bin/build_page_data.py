@@ -125,8 +125,8 @@ D['sell'] = dict(csv=p, cls=[n for _, n in cl], spx=[g[('13874A', k)] for k, _ i
 assert sum(D['sell']['spx']) == 0 and sum(D['sell']['ndx']) == 0  # futures net to zero across all classes
 
 # 10. company figures as stated in section 04 of the page
-D['ai'] = dict(csv='_research/2026-11-07-Q3-Leases-And-Bonds-Score.md',
-               firms=['Microsoft', 'Meta', 'Alphabet', 'Oracle', 'Amazon'], free=[60, 29, 20, -29, -47])
+D['ai'] = dict(csv='_research/2026-12-22-AI-Cash-Cover.md',
+               firms=['Microsoft', 'Meta', 'Alphabet', 'Oracle', 'Amazon'], free=[60, 29, 20, -43, -47])
 
 with open('docs/assets/data.js', 'w', encoding='utf-8') as o:
     o.write('/* built by bin/build_page_data.py from the file named in each "csv" field; do not edit by hand */\nwindow.MP=')

@@ -51,8 +51,10 @@ $672.6bn with it), he replied:
 > *"Nvidia, we use the larger number"*
 
 **Reading notes.** D2's six-firm cash and short-term investments uses $672.6bn: NVIDIA's marketable debt and marketable equity
-securities both count. A dated update beside D2's sentence records it. Mixed dates (30 Sep to 30 Nov 2026), and Microsoft's and
-Oracle's marketable securities are carried from August.
+securities both count. A dated update beside D2's sentence records it.
+
+**[22 Dec 2026, correction.]** The decision (count NVIDIA's equity line) stands; the total does not. $672.6bn carried Microsoft's
+investments from 30 June and Oracle's cash from 31 August. On each firm's latest filing it is $658.6bn (D2, update of 22 Dec).
 
 ---
 

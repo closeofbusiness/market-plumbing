@@ -659,3 +659,8 @@ pulled_at	series_key	as_of	value	unit	source	note
 2026-12-11T19:41Z	nvidia_cash_equivalents_bn	2026-10-25	29.1	$bn	SEC XBRL companyfacts CIK1045810 CashAndCashEquivalentsAtCarryingValue	10-Q
 2026-12-11T19:41Z	nvidia_marketable_securities_current_bn	2026-10-25	24.4	$bn	SEC XBRL companyfacts CIK1045810 DebtSecuritiesCurrent	10-Q
 2026-12-11T19:41Z	nvidia_marketable_equity_securities_current_bn	2026-10-25	44.2	$bn	SEC XBRL companyfacts CIK1045810 EquitySecuritiesFvNi	10-Q
+2026-12-22T06:30Z	microsoft_marketable_securities_current_bn	2026-09-30	44.2	$bn	SEC XBRL companyfacts CIK789019 ShortTermInvestments	10-Q; 55.9 at 2026-06-30. New key: D2 had carried the June figure
+2026-12-22T06:30Z	oracle_cash_equivalents_bn	2026-11-30	33.9	$bn	SEC XBRL companyfacts CIK1341439 CashAndCashEquivalentsAtCarryingValue	10-Q
+2026-12-22T06:30Z	oracle_marketable_securities_current_bn	2026-11-30	0.9	$bn	SEC XBRL companyfacts CIK1341439 AvailableForSaleSecuritiesDebtSecuritiesCurrent	10-Q; 0.6 at 2026-05-31
+2026-12-22T06:30Z	hyperscaler5_cfo_less_capex_ttm_bn	2026-11-30	18.3	$bn/TTM	_research/2026-12-22-AI-Cash-Cover.md	four firms to 2026-09-30, Oracle to 2026-11-30; 120.9 one quarter earlier
+2026-12-22T06:30Z	collateral_velocity_range	2026-09-30	1.2-1.8	ratio	_research/2026-12-18-Velocity-Bracket-2026Q3.md	unsigned (C-135). SUPERSEDES the 29-Aug 1.3-1.5 mechanism-signed row. Pool fixed at Singh Jan 2026; 1.3-2.0 on 31 Mar 2026 data
